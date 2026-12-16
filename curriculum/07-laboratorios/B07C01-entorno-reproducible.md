@@ -16,9 +16,6 @@ Reproducibilidad computacional implica que datos, código y entorno permiten obt
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-El laboratorio Python usa CSV sintético y un cálculo determinista sin paquetes externos.
-
 ## Laboratorio guiado
 Ejecuta el laboratorio en dos entornos si es posible; registra Python, comando y salida.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 En marzo, una estudiante entrega un informe cuyo resultado principal es «la brecha media del grupo es 4,2 puntos». En septiembre, su tutor le pide repetir el análisis para incorporarlo a un trabajo mayor. Ella abre la misma carpeta, ejecuta el mismo script y obtiene 4,6. No hay mensaje de error. Desde marzo cambió de computador, actualizó Python, volvió a exportar la planilla desde otra aplicación y corrigió «una tontería» en el código que no anotó.
 
 La decisión difícil es qué informar. Puede reportar 4,6 porque es lo que sale hoy, pero entonces el informe de marzo queda sin respaldo. Puede reportar 4,2 porque ya está escrito, pero entonces firma un número que no sabe producir. O puede detener la entrega y averiguar cuál de los cuatro cambios movió el resultado, sin tener registro de ninguno. Ninguna salida es buena, y las tres se habrían evitado con veinte minutos de trabajo en marzo. Esta clase trata de esos veinte minutos: qué se anota, cómo se comprueba y qué puede prometerse después.
+
+> 💡 **Ejemplo breve.** El laboratorio Python usa CSV sintético y un cálculo determinista sin paquetes externos.
 
 ## Conceptos clave en detalle
 

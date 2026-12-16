@@ -16,11 +16,6 @@ Fuentes primarias presentan investigación; secundarias sintetizan; una prepubli
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Busca una técnica en arXiv y comprueba si existe publicación posterior o retractación.
-
-![Cinco registros de dos índices agrupados en dos obras por DOI normalizado y un registro enviado a revisión manual](../../assets/diagramas/clases/B06C01.svg)
-
 ## Caso de apertura
 
 Una estudiante encuentra en un servidor de prepublicaciones un artículo que describe exactamente la técnica que necesita para su tesis. Tiene código, resultados llamativos y está citado en varios blogs. Le quedan diez días para entregar el capítulo de métodos.
@@ -28,6 +23,10 @@ Una estudiante encuentra en un servidor de prepublicaciones un artículo que des
 Antes de construir sobre él, su tutor le pide tres cosas: que compruebe si existe una versión publicada posterior, que mire si hay correcciones o retractación y que busque quién ha intentado reproducirlo. La primera comprobación revela que sí hay versión en revista, con otro título y con una tabla de resultados distinta de la del preprint.
 
 La decisión ahora no es trivial. Citar el preprint es citar lo que leyó, pero no lo que los autores sostienen hoy. Citar la versión publicada sin leerla es atribuirse una lectura que no hizo. Rehacer el capítulo con la versión nueva cuesta tres de sus diez días. Elegir bien exige tratar «el artículo» como lo que es: una obra con varias versiones, cada una con fecha, identificador y estado.
+
+> 💡 **Ejemplo breve.** Busca una técnica en arXiv y comprueba si existe publicación posterior o retractación.
+
+![Cinco registros de dos índices agrupados en dos obras por DOI normalizado y un registro enviado a revisión manual](../../assets/diagramas/clases/B06C01.svg)
 
 ## Conceptos clave en detalle
 

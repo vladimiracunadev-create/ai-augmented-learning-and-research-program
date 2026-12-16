@@ -155,16 +155,12 @@ Ejemplo: «El código de análisis está disponible bajo licencia MIT en [depós
 - Stodden, V. (2009). *The Legal Framework for Reproducible Scientific Research: Licensing and Copyright*. Computing in Science & Engineering. [DOI](https://doi.org/10.1109/MCSE.2009.19) — Sostiene por qué código, datos y texto necesitan tratamientos de licencia distintos.
 - Morin, A., Urban, J. y Sliz, P. (2012). *A Quick Guide to Software Licensing for the Scientist-Programmer*. PLoS Computational Biology. [DOI](https://doi.org/10.1371/journal.pcbi.1002598) — Apoya la tabla de familias de licencias; lee la comparación entre permisivas y copyleft.
 - Sweeney, L. (2002). *k-anonymity: a model for protecting privacy*. International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems. [DOI](https://doi.org/10.1142/S0218488502001648) — Base del cálculo de k en el ejemplo trabajado; empieza por el planteamiento de reidentificación.
+- HAL. *Open archive and policies*. [Página oficial](https://about.hal.science/en/) — Condiciones de depósito en un archivo abierto público.
 
 ## Para seguir
 
 - [B14C02 — Privacidad, permisos y seguridad](../14-etica-seguridad-y-gobernanza/B14C02-privacidad-permisos-y-seguridad.md).
 - [B27C03 — Empaquetado y depósito preparado](../27-laboratorio-autonomo-de-produccion-cientifica/B27C03-empaquetado-y-deposito-preparado.md).
-
-## Lecturas y fuentes de partida
-
-- [HAL, open archive and policies](https://about.hal.science/en/). Consulta la sección aplicable y registra su vigencia.
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 4 del bloque | Siguiente ➡️ |

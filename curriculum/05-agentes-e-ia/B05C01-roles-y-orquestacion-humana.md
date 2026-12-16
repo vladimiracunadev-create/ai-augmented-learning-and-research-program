@@ -16,11 +16,6 @@ Un agente usa instrucciones, contexto y herramientas para una tarea; una respues
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Tutor plantea preguntas, verificador revisa fuentes y humano autoriza el avance.
-
-![Secuencia de los ocho perfiles que genera el comando workflow, con revisión humana en cada traspaso](../../assets/diagramas/clases/B05C01.svg)
-
 ## Caso de apertura
 
 Una investigadora independiente prepara un informe sobre práctica espaciada para docentes de su región. Ha repartido el trabajo entre varios perfiles de IA: uno busca literatura, otro critica, otro verifica y un último, con nombre de «comité», da el visto bueno. A las once de la noche tiene ocho documentos coherentes entre sí y una recomendación final: implantar repasos semanales obligatorios.
@@ -28,6 +23,10 @@ Una investigadora independiente prepara un informe sobre práctica espaciada par
 Al releer, nota que la cifra central del informe apareció por primera vez en el segundo documento, sin fuente. El crítico la discutió, el especialista la contextualizó, el verificador comprobó que era «consistente con lo anterior» y el comité la aprobó. Nadie la sacó de ninguna parte, y sin embargo llegó al final con cuatro sellos.
 
 Tiene que decidir qué hacer antes de enviar a la mañana siguiente. Puede pedir otra ronda de revisión a los agentes, que es barata y probablemente producirá otro sello. Puede borrar la cifra y debilitar la recomendación. O puede detener el envío y buscar el dato ella misma. El problema no fue que un agente fallara: fue que ningún rol tenía escrita la obligación de bloquear, y que «aprobado» no significaba nada definido.
+
+> 💡 **Ejemplo breve.** Tutor plantea preguntas, verificador revisa fuentes y humano autoriza el avance.
+
+![Secuencia de los ocho perfiles que genera el comando workflow, con revisión humana en cada traspaso](../../assets/diagramas/clases/B05C01.svg)
 
 ## Conceptos clave en detalle
 

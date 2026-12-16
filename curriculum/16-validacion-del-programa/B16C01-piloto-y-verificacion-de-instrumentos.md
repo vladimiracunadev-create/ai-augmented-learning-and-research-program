@@ -16,11 +16,6 @@ Un piloto evalúa viabilidad y calidad de instrumentos; no prueba eficacia gener
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Cinco participantes pueden revelar instrucciones ambiguas, pero no demostrar superioridad estadística.
-
-![Probabilidad de observar al menos una vez un problema según el tamaño del piloto](../../assets/diagramas/clases/B16C01.svg)
-
 ## Caso de apertura
 
 Un equipo construyó una prueba de 12 preguntas para medir si la gente sabe verificar una cita bibliográfica. La pilotaron con cinco colegas y el resultado fue magnífico: promedio 11,4 de 12. El borrador del informe dice «el instrumento fue validado».
@@ -28,6 +23,10 @@ Un equipo construyó una prueba de 12 preguntas para medir si la gente sabe veri
 Miras las grabaciones. En la pregunta 3, cuatro de los cinco preguntaron en voz alta «¿puedo usar internet?» y alguien del equipo les contestó que sí. En la 9, dos acertaron porque la opción correcta era la más larga. Y los cinco trabajan en la oficina de al lado y ayudaron a discutir el temario.
 
 El piloto no salió bien: salió inútil, porque no tuvo ocasión de salir mal. La decisión es qué se hace con dos semanas disponibles antes de la aplicación real: ¿se corrige lo visto y se sigue, se repite el piloto con otra gente o se reformula la pregunta del estudio? Y, sobre todo, qué frase puede escribirse en el informe. El caso es ficticio.
+
+> 💡 **Ejemplo breve.** Cinco participantes pueden revelar instrucciones ambiguas, pero no demostrar superioridad estadística.
+
+![Probabilidad de observar al menos una vez un problema según el tamaño del piloto](../../assets/diagramas/clases/B16C01.svg)
 
 ## Conceptos clave en detalle
 

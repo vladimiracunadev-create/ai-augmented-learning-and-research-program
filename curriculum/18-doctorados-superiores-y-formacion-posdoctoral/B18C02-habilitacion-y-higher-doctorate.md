@@ -162,11 +162,6 @@ Campos: denominación original; institución y año; vía verificada (examen, ob
 | Barreras | Ignoradas | Identificadas | Distingue barreras formales, económicas y de red |
 | Comunicación | Glosa que infla o borra | Denominación original y glosa fiel | Declara incertidumbre residual |
 
-## Lecturas y fuentes de partida
-
-- [University of Cambridge, Higher Doctorates](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/higher-doctorates). Consulta la sección aplicable y registra su vigencia.
-- [DFG, Guidance for pursuing an academic career](https://www.dfg.de/en/research-funding/funding-opportunities/research-careers/guidance-for-pursuing-an-academic-career-). Consulta la sección aplicable y registra su vigencia.
-
 ## Fuentes de apoyo
 
 - University of Cambridge (s. f.). *Higher Doctorates*. Cambridge Students. [cambridgestudents.cam.ac.uk](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/higher-doctorates) — Sostiene la existencia de grados superiores evaluados por obra; lee elegibilidad y forma de evaluación vigentes.

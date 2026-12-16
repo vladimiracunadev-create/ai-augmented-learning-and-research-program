@@ -16,11 +16,6 @@ Un contraste justo requiere grupos comparables, medidas equivalentes y registro 
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-La asignación aleatoria reduce desequilibrios en promedio, pero una muestra pequeña puede seguir desequilibrada.
-
-![Desequilibrio inicial posible con sorteo simple frente a sorteo por pares en doce estudiantes ficticios](../../assets/diagramas/clases/B13C02.svg)
-
 ## Caso de apertura
 
 Una profesora de química quiere saber si un tutor de IA configurado para hacer preguntas (modo socrático) ayuda a aprender estequiometría mejor que la guía impresa de siempre. Tiene dos cursos: el de la mañana, con 24 estudiantes, y el vespertino, con 19, donde la mayoría trabaja de día. Lo cómodo es evidente: tutor en la mañana, guía en la tarde, prueba común al final.
@@ -28,6 +23,10 @@ Una profesora de química quiere saber si un tutor de IA configurado para hacer 
 Si la mañana saca mejores notas, ¿qué habrá aprendido ella sobre el tutor? Casi nada. El resultado también es compatible con que quienes no trabajan duerman más, con que el horario importe o con que ese curso ya supiera más. La alternativa, sortear modalidad dentro de cada curso, es metodológicamente mejor y trae otros problemas: compañeros que se prestan el tutor, una versión del modelo que puede cambiar a mitad de semestre y la pregunta de si es justo negar a la mitad un recurso que parece útil.
 
 Esta clase trata de qué diseño responde qué pregunta, qué amenazas quedan en pie en cada caso y qué debe estar escrito antes de que la primera persona abra el material. Los números son ficticios.
+
+> 💡 **Ejemplo breve.** La asignación aleatoria reduce desequilibrios en promedio, pero una muestra pequeña puede seguir desequilibrada.
+
+![Desequilibrio inicial posible con sorteo simple frente a sorteo por pares en doce estudiantes ficticios](../../assets/diagramas/clases/B13C02.svg)
 
 ## Conceptos clave en detalle
 

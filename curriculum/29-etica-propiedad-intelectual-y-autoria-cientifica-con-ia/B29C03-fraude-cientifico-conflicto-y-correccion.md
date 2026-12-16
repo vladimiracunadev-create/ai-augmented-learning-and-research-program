@@ -162,11 +162,6 @@ Ejemplo: «Versión 2 (fecha). La versión 1 incluía las referencias 14 y 27, q
 - [B26C01 — Estudio de la ciencia y reproducibilidad](../26-metaciencia-y-transformacion-del-sistema-academico/B26C01-estudio-de-la-ciencia-y-reproducibilidad.md).
 - [B27C02 — Laboratorio de citas y fuentes verificables](../27-laboratorio-autonomo-de-produccion-cientifica/B27C02-laboratorio-de-citas-y-fuentes-verificables.md).
 
-## Lecturas y fuentes de partida
-
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
-
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 4 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|

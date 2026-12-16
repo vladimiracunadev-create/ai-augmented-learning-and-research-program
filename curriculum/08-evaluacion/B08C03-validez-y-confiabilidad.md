@@ -16,9 +16,6 @@ Validez concierne a la interpretación y uso de resultados; confiabilidad es con
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un examen de memorización puede ser consistente pero inadecuado para medir investigación original.
-
 ## Laboratorio guiado
 Diseña tabla de especificaciones, revisión de ítems y acuerdo entre evaluadores; no declares una escala validada sin estudio.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 Un programa de formación tiene un test de opción múltiple sobre método científico. Se aplica dos veces con diez días de diferencia y los puntajes apenas cambian. Con ese dato, la dirección propone usarlo para decidir quién puede conducir un proyecto de investigación sin supervisión. «Está comprobado que es confiable».
 
 Lo está, en un sentido preciso: da resultados parecidos al repetirlo. Pero una persona puede saber qué es una variable de confusión y ser incapaz de encontrarla en sus propios datos, y lo que se quiere autorizar es lo segundo. La decisión difícil es qué contestarle a la dirección sin descartar un instrumento útil ni permitir que se use para algo que nadie ha comprobado que pueda hacer.
+
+> 💡 **Ejemplo breve.** Un examen de memorización puede ser consistente pero inadecuado para medir investigación original.
 
 ## Conceptos clave en detalle
 

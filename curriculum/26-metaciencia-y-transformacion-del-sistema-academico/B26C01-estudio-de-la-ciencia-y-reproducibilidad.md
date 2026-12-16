@@ -204,17 +204,13 @@ Rival 1: selección de autores; quien ya trabaja de forma ordenada envía a revi
 - Open Science Collaboration (2015). *Estimating the reproducibility of psychological science*. Science. [doi:10.1126/science.aac4716](https://doi.org/10.1126/science.aac4716) — Caso de referencia de replicación coordinada; leer el diseño y los distintos criterios de éxito.
 - Franco, A., Malhotra, N. y Simonovits, G. (2014). *Publication bias in the social sciences: Unlocking the file drawer*. Science. [doi:10.1126/science.1255484](https://doi.org/10.1126/science.1255484) — Sostiene el mecanismo de selección; leer cómo se obtuvo el denominador.
 - Ioannidis, J. P. A. (2005). *Why Most Published Research Findings Are False*. PLoS Medicine. [doi:10.1371/journal.pmed.0020124](https://doi.org/10.1371/journal.pmed.0020124) — Modelo detrás del valor predictivo positivo; leer los supuestos antes que las conclusiones.
+- DORA. *San Francisco Declaration on Research Assessment*. [Texto oficial](https://sfdora.org/read/) — Recomendaciones para no evaluar personas ni artículos por el factor de impacto de la revista.
 
 ## Para seguir
 
 - [B26C02 — Disrupción, acceso y nuevas barreras](B26C02-disrupcion-acceso-y-nuevas-barreras.md): qué parte de este trabajo abarata la IA y cuál no.
 - [B27C01 — Protocolo, datos y análisis reproducible](../27-laboratorio-autonomo-de-produccion-cientifica/B27C01-protocolo-datos-y-analisis-reproducible.md): la práctica de entregar algo reejecutable.
 - [B25C03 — Bibliometría, redes y sesgos](../25-metricas-bibliometricas-citas-e-indice-h/B25C03-bibliometria-redes-y-sesgos.md): otros filtros que deforman lo que se ve de la literatura.
-
-## Lecturas y fuentes de partida
-
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
-- [San Francisco Declaration on Research Assessment](https://sfdora.org/read/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |

@@ -16,11 +16,6 @@ Integración combina saber disciplinario, metodología y aplicación justificada
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Comparar tres arquitecturas de almacenamiento con requisitos, mediciones y límites aporta una solución documentada.
-
-![Matriz de decisión ponderada de tres alternativas de almacenamiento y punto en que cambia la ganadora](../../assets/diagramas/clases/B10C01.svg)
-
 ## Caso de apertura
 
 Una coordinadora de un centro de tutorías quiere dejar de llevar en hojas de cálculo el seguimiento de 1.200 estudiantes (cifra ficticia). Te encarga «elegir la base de datos». Tienes seis semanas parciales, ningún equipo de operaciones y un servidor modesto. Un colega propone PostgreSQL porque es lo que se usa en producción; otro propone SQLite porque es un archivo y no hay nada que administrar; un tercero propone guardar todo en archivos Parquet porque el uso principal serán informes.
@@ -28,6 +23,10 @@ Una coordinadora de un centro de tutorías quiere dejar de llevar en hojas de c�
 La decisión difícil no es cuál de las tres tecnologías es mejor, porque esa pregunta no tiene respuesta. Es qué debes averiguar antes de recomendar, qué vas a medir, qué peso tendrá cada criterio y quién decide esos pesos. Si eliges primero y justificas después, el informe saldrá impecable y no demostrará nada: cualquier opción admite una defensa retrospectiva. Si intentas medirlo todo, se te acaban las seis semanas antes de escribir la primera conclusión.
 
 Un proyecto integrador de nivel avanzado se distingue justamente ahí. No por la dificultad de la tecnología, sino por la cadena visible que une problema, requisitos, alternativas, mediciones, decisión y condiciones bajo las cuales la decisión dejaría de ser correcta.
+
+> 💡 **Ejemplo breve.** Comparar tres arquitecturas de almacenamiento con requisitos, mediciones y límites aporta una solución documentada.
+
+![Matriz de decisión ponderada de tres alternativas de almacenamiento y punto en que cambia la ganadora](../../assets/diagramas/clases/B10C01.svg)
 
 ## Conceptos clave en detalle
 

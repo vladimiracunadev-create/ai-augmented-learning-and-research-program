@@ -16,11 +16,6 @@ Integridad científica exige trazabilidad, atribución y transparencia sobre mé
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Una cita inventada debe sustituirse por una fuente comprobada o eliminarse.
-
-![Cadena de auditoría de una cita: existe, corresponde, sostiene la afirmación](../../assets/diagramas/clases/B14C01.svg)
-
 ## Caso de apertura
 
 Faltan dos días para entregar un capítulo de revisión sobre práctica espaciada. Con ayuda de un asistente de IA lograste un borrador fluido de doce páginas y 31 referencias. Revisas cinco al azar: tres están bien, una existe pero dice lo contrario de lo que le atribuye tu párrafo y la quinta no aparece en ninguna base de datos, aunque tiene autores plausibles, una revista real y un número de páginas.
@@ -28,6 +23,10 @@ Faltan dos días para entregar un capítulo de revisión sobre práctica espacia
 Nadie te pidió cometer fraude y no tenías intención de hacerlo. Pero si entregas, tu nombre firma una fuente fabricada y una atribución falsa. Si revisas solo las cinco que miraste, sabes que quedan 26 sin mirar. Si revisas todas, probablemente no llegas al plazo. Y hay una tercera salida tentadora: borrar la referencia fantasma y dejar la afirmación que sostenía, ahora sin fuente.
 
 La decisión difícil es qué se entrega, con qué declaración y qué se le dice a quien fijó el plazo. El caso es ficticio; el problema no.
+
+> 💡 **Ejemplo breve.** Una cita inventada debe sustituirse por una fuente comprobada o eliminarse.
+
+![Cadena de auditoría de una cita: existe, corresponde, sostiene la afirmación](../../assets/diagramas/clases/B14C01.svg)
 
 ## Conceptos clave en detalle
 

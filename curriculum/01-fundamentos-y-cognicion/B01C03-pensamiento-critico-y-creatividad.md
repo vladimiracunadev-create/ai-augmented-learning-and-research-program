@@ -16,17 +16,16 @@ El pensamiento crítico evalúa razones y evidencia; la creatividad genera alter
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un proceso lento puede depender de disco, consultas, red o carga; una hipótesis alternativa evita una conclusión apresurada.
-
-![Matriz de predicciones de cuatro hipótesis frente a tres pruebas](../../assets/diagramas/clases/B01C03.svg)
-
 ## Caso de apertura
 El cierre contable nocturno de una cooperativa (caso ficticio) tardaba 40 minutos y desde hace dos semanas tarda tres horas. La persona de guardia le describe el síntoma a un asistente de IA y recibe una respuesta fluida: falta un índice en la tabla de movimientos. Encaja. La tabla creció, los índices ausentes producen lentitud y crear uno cuesta una línea.
 
 Antes de ejecutarla nota algo. El proceso no se fue degradando: el 14 tardó 41 minutos y el 15 tardó 178. Una tabla que crece poco a poco no explica bien un escalón. Y el 15 ocurrieron al menos tres cosas: se actualizó el motor de base de datos, se movió la copia de seguridad a la madrugada y se incorporó una sucursal.
 
 Tiene una ventana de mantenimiento esta noche y puede probar una sola cosa en producción. Si aplica la primera idea y el proceso sigue lento, habrá gastado la ventana y añadido un cambio más a un sistema que ya tiene demasiados. Si se dedica a enumerar posibilidades hasta el amanecer, tampoco habrá arreglado nada. Necesita generar alternativas de verdad distintas y elegir la observación más barata que elimine la mayor cantidad de ellas.
+
+> 💡 **Ejemplo breve.** Un proceso lento puede depender de disco, consultas, red o carga; una hipótesis alternativa evita una conclusión apresurada.
+
+![Matriz de predicciones de cuatro hipótesis frente a tres pruebas](../../assets/diagramas/clases/B01C03.svg)
 
 ## Conceptos clave en detalle
 

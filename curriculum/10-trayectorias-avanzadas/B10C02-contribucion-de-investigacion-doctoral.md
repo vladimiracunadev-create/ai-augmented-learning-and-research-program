@@ -16,11 +16,6 @@ Originalidad exige contrastar el aporte con antecedentes, no simplemente redacta
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un algoritmo nuevo debe compararse con una referencia apropiada, explicar novedad y límites.
-
-![Diferencia de F1 entre el método y la referencia ajustada, con su intervalo frente al umbral de relevancia](../../assets/diagramas/clases/B10C02.svg)
-
 ## Caso de apertura
 
 Llevas cuatro meses trabajando en un método para detectar respuestas copiadas en ejercicios de programación introductoria. Ayer obtuviste un F1 de 0,81 frente al 0,76 del detector que todos citan. Tienes una sección de resultados casi escrita y una frase lista para el resumen: «proponemos un método que supera el estado del arte».
@@ -28,6 +23,10 @@ Llevas cuatro meses trabajando en un método para detectar respuestas copiadas e
 Antes de enviarla, una compañera te hace tres preguntas. ¿Ajustaste los parámetros del detector de referencia con el mismo esfuerzo que los de tu método, o lo usaste con su configuración por defecto? ¿Buscaste trabajos de los últimos tres años que no usen la palabra «plagio» sino «similitud de código» o «clones»? ¿Qué resultado te habría hecho concluir que tu idea no funciona?
 
 La decisión difícil es que contestar con honestidad puede costarte el titular. Si ajustas la referencia, la ventaja quizá se reduzca a un punto. Si amplías la búsqueda, quizá alguien publicó la idea. Si fijas ahora un criterio de refutación, te expones a incumplirlo. Y, sin embargo, esas tres operaciones son las que convierten un resultado en una contribución: una afirmación de novedad que ha tenido oportunidad real de resultar falsa.
+
+> 💡 **Ejemplo breve.** Un algoritmo nuevo debe compararse con una referencia apropiada, explicar novedad y límites.
+
+![Diferencia de F1 entre el método y la referencia ajustada, con su intervalo frente al umbral de relevancia](../../assets/diagramas/clases/B10C02.svg)
 
 ## Conceptos clave en detalle
 

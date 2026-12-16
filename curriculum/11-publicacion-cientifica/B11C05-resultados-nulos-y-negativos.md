@@ -16,11 +16,6 @@ Un resultado nulo es uno en el que no se detecta el efecto o la diferencia busca
 
 **En palabras sencillas:** no encontrar las llaves después de mirar diez segundos no significa que no estén en la casa. **Glosario:** intervalo de confianza es un rango de valores compatibles con los datos bajo un procedimiento y unos supuestos; potencia es la probabilidad de detectar un efecto de cierto tamaño si existe; margen de equivalencia es la diferencia máxima que se consideraría irrelevante.
 
-## Caso introductorio
-Dos estudios informan que un recordatorio por correo «no tuvo efecto significativo» en la entrega de tareas. Uno tenía 18 estudiantes y es compatible con un efecto enorme. El otro tenía miles y acota el efecto a menos de un punto. La misma frase describe dos estados de conocimiento opuestos.
-
-![Cuatro intervalos de confianza frente a un margen de equivalencia de más menos cinco puntos y la conclusión que autoriza cada uno](../../assets/diagramas/clases/B11C05.svg)
-
 ## Caso de apertura
 
 Tu equipo pasó un semestre probando un tutor con IA para ejercicios de álgebra. La hipótesis era que mejoraría la prueba final. Los datos, sintéticos en esta clase, dan una diferencia de 3 puntos sobre 100 a favor del tutor, con un intervalo de confianza del 95 % que va de −9 a 15.
@@ -28,6 +23,10 @@ Tu equipo pasó un semestre probando un tutor con IA para ejercicios de álgebra
 Hay que escribir el informe para quien financió. Alguien propone la frase «el tutor no tiene efecto». Otra persona propone «el tutor muestra una tendencia prometedora». Una tercera sugiere mirar por subgrupos hasta encontrar dónde funciona; ya vio que en la sección de los martes la diferencia es de 14 puntos.
 
 Las tres salidas son malas por razones distintas. La primera afirma una ausencia que los datos no establecen. La segunda viste de hallazgo una estimación compatible con un perjuicio. La tercera fabrica un resultado por selección. La decisión difícil es escribir un informe que diga exactamente cuánto se aprendió, que puede ser poco, y que siga siendo útil para decidir qué hacer con el próximo semestre.
+
+> 💡 **Ejemplo breve.** Dos estudios informan que un recordatorio por correo «no tuvo efecto significativo» en la entrega de tareas. Uno tenía 18 estudiantes y es compatible con un efecto enorme. El otro tenía miles y acota el efecto a menos de un punto. La misma frase describe dos estados de conocimiento opuestos.
+
+![Cuatro intervalos de confianza frente a un margen de equivalencia de más menos cinco puntos y la conclusión que autoriza cada uno](../../assets/diagramas/clases/B11C05.svg)
 
 ## Conceptos clave en detalle
 

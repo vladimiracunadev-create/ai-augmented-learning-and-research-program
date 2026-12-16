@@ -16,17 +16,16 @@ Una afirmación requiere justificación; una hipótesis puede ser plausible sin 
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un modelo responde que una técnica mejora el rendimiento. La respuesta es una afirmación; el ensayo comparativo sería evidencia.
-
-![Barras de aprobación con y sin asistente, por preparación previa y en total](../../assets/diagramas/clases/B01C01.svg)
-
 ## Caso de apertura
 Un equipo de soporte de una universidad (caso ficticio) revisa si debe mantener un asistente de IA para estudiantes de primer año. La coordinadora tiene sobre la mesa cuatro frases. La primera: «Entre quienes usaron el asistente, aprobó el 82 %; entre quienes no, el 64 %». La segunda: «Un artículo demuestra que los tutores automáticos mejoran el aprendizaje». La tercera: «Los estudiantes dicen que aprenden más rápido». La cuarta, escrita por ella misma: «Conviene renovar la licencia».
 
 Todas llegan con igual certeza. La primera es un dato de registro que puede ser exacto y, aun así, no decir nada sobre el asistente: quizá lo usaron quienes ya estudiaban más. La segunda es un testimonio sobre un documento que nadie en la sala ha leído. La tercera es evidencia de que existe una creencia, no de que la creencia sea verdadera. La cuarta es una decisión, que depende además de costos y prioridades que ningún dato fija por sí solo.
 
 La decisión difícil es qué escribir en el acta. Si anota «la evidencia muestra que el asistente funciona», convierte una correlación en una causa. Si anota «no hay evidencia», descarta información que sí existe. Esta clase te entrena para producir la tercera redacción: qué se observó, qué se infiere, con qué supuestos y qué observación haría cambiar la conclusión.
+
+> 💡 **Ejemplo breve.** Un modelo responde que una técnica mejora el rendimiento. La respuesta es una afirmación; el ensayo comparativo sería evidencia.
+
+![Barras de aprobación con y sin asistente, por preparación previa y en total](../../assets/diagramas/clases/B01C01.svg)
 
 ## Conceptos clave en detalle
 

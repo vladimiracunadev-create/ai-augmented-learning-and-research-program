@@ -171,12 +171,6 @@ El intervalo es 3,0 ± 3,92, de −0,92 a 6,92. Frase: «La diferencia estimada 
 - [B27C03 — Empaquetado y depósito preparado](../27-laboratorio-autonomo-de-produccion-cientifica/B27C03-empaquetado-y-deposito-preparado.md): manifest y paquete final.
 - Plantillas: [protocolo](../../templates/PROTOCOL.md), [evidencia](../../templates/EVIDENCE.md) y [defensa](../../templates/DEFENSE.md).
 
-## Lecturas y fuentes de partida
-
-- [Biblioteca del Congreso Nacional de Chile, DFL 2 de Educación, art. 54](https://www.bcn.cl/leychile/navegar?idNorma=1014974). Consulta la sección aplicable y registra su vigencia.
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
-- [University of Cambridge, PhD under Special Regulations](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/phd-under-special-regulations). Consulta la sección aplicable y registra su vigencia.
-
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 3 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|

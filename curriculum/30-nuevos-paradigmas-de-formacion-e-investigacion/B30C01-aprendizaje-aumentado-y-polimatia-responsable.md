@@ -155,17 +155,13 @@ Medicina: orientarse; listar cinco consultas que deben ir a personal clínico; t
 
 - Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. y Mariman, R. (2025). *Generative AI without guardrails can harm learning: Evidence from high school mathematics*. PNAS. [DOI](https://doi.org/10.1073/pnas.2422633122) — Sostiene la distinción entre desempeño asistido y aprendizaje; lee el diseño y la población antes de generalizar.
 - Sparrow, B., Liu, J. y Wegner, D. M. (2011). *Google Effects on Memory: Cognitive Consequences of Having Information at Our Fingertips*. Science. [DOI](https://doi.org/10.1126/science.1207745) — Antecedente sobre acceso esperado a información y memoria; trata de búsqueda en línea, no de IA generativa.
+- UNESCO. *Guidance for generative AI in education and research*. [Página oficial](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research) — Orientaciones sobre el uso de IA generativa en docencia e investigación.
 
 ## Para seguir
 
 - [B09C01 — Auditoría de dependencia](../09-independencia-cognitiva/B09C01-auditoria-de-dependencia.md): cómo medir qué haces sin asistencia.
 - [B12C02 — Traducción entre disciplinas](../12-investigacion-interdisciplinaria/B12C02-traduccion-entre-disciplinas.md): técnica para no importar categorías a ciegas.
 - [B30C02 — Investigación continua y capital intelectual](B30C02-investigacion-continua-y-capital-intelectual.md): cómo sostener esta ruta en el tiempo.
-
-## Lecturas y fuentes de partida
-
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
-- [European Higher Education Area, Qualification Frameworks](https://ehea.info/bologna-policy/qualification-frameworks/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 3 del bloque | Siguiente ➡️ |

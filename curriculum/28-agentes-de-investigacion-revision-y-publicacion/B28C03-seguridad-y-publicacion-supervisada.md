@@ -208,17 +208,13 @@ Concedes: leer solo una lista de DOI extraída por un paso previo, consultar sol
 
 - Greshake, K. et al. (2023). *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection*. Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security. [doi:10.1145/3605764.3623985](https://doi.org/10.1145/3605764.3623985) — Sostiene el riesgo de inyección indirecta; leer la taxonomía de ataques.
 - Saltzer, J. H. y Schroeder, M. D. (1975). *The protection of information in computer systems*. Proceedings of the IEEE. [doi:10.1109/PROC.1975.9939](https://doi.org/10.1109/PROC.1975.9939) — Origen de los principios de mínimo privilegio y denegar por defecto; leer la lista de principios de diseño.
+- UNESCO. *Guidance for generative AI in education and research*. [Página oficial](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research) — Orientaciones sobre el uso de IA generativa en docencia e investigación.
 
 ## Para seguir
 
 - [B28C01 — Orquestación multiagente y contratos](B28C01-orquestacion-multiagente-y-contratos.md): los contratos de los que salen estos permisos.
 - [B27C03 — Empaquetado y depósito preparado](../27-laboratorio-autonomo-de-produccion-cientifica/B27C03-empaquetado-y-deposito-preparado.md): la puerta de liberación que precede a cualquier envío.
 - [B29C02 — Licencias, derechos, privacidad y permisos](../29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C02-licencias-derechos-privacidad-y-permisos.md): qué puede salir aunque sea técnicamente posible sacarlo.
-
-## Lecturas y fuentes de partida
-
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 4 del bloque | Siguiente ➡️ |

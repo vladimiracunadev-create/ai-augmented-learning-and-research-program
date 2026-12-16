@@ -16,11 +16,6 @@ Reproducir cálculos con mismos insumos difiere de replicar un hallazgo con dato
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Publicar código sin versión de datos impide reconstruir resultados aunque el repositorio sea público.
-
-![Cadena de reproducción desde los datos de origen hasta las cifras del texto, con el control de cada eslabón](../../assets/diagramas/clases/B11C02.svg)
-
 ## Caso de apertura
 
 Publicaste hace ocho meses un análisis de calificaciones de un curso, con el código en un repositorio público. Hoy una docente de otra ciudad te escribe: ejecutó tu script y obtiene un promedio de 5,1 donde tu artículo dice 5,3. Pregunta, con cortesía, cuál de los dos números está mal.
@@ -28,6 +23,10 @@ Publicaste hace ocho meses un análisis de calificaciones de un curso, con el c�
 Revisas. El repositorio descarga los datos desde una hoja compartida que alguien corrigió en marzo. Una dependencia cambió de versión mayor. Y recuerdas haber eliminado a mano tres filas duplicadas antes de ejecutar, algo que no quedó escrito en ninguna parte.
 
 La decisión difícil tiene dos capas. La inmediata: qué le respondes y qué corriges públicamente, sabiendo que no puedes reconstruir con certeza tu propio resultado. La de fondo: qué debería haber contenido el paquete para que esta conversación durara cinco minutos, dado que parte de los datos describe a estudiantes reales y no puede publicarse sin más. Abrir todo no es una opción; no abrir nada deja el resultado sostenido por tu palabra.
+
+> 💡 **Ejemplo breve.** Publicar código sin versión de datos impide reconstruir resultados aunque el repositorio sea público.
+
+![Cadena de reproducción desde los datos de origen hasta las cifras del texto, con el control de cada eslabón](../../assets/diagramas/clases/B11C02.svg)
 
 ## Conceptos clave en detalle
 

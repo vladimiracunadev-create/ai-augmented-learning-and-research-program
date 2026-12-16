@@ -188,18 +188,14 @@ Supuestos: (1) producir artículos válidos se vuelve trivial; pero puede abarat
 
 - Börjeson, L., Höjer, M., Dreborg, K.-H., Ekvall, T. y Finnveden, G. (2006). *Scenario types and techniques: Towards a user's guide*. Futures. [doi:10.1016/j.futures.2005.12.002](https://doi.org/10.1016/j.futures.2005.12.002) — Sostiene la distinción entre escenarios predictivos, exploratorios y normativos; leer la tipología.
 - Bradfield, R., Wright, G., Burt, G., Cairns, G. y Van Der Heijden, K. (2005). *The origins and evolution of scenario techniques in long range business planning*. Futures. [doi:10.1016/j.futures.2005.01.003](https://doi.org/10.1016/j.futures.2005.01.003) — Contexto sobre las escuelas del método; leer la comparación entre técnicas.
+- Biblioteca del Congreso Nacional de Chile. *DFL 2 de Educación, artículo 54*. [Texto oficial](https://www.bcn.cl/leychile/navegar?idNorma=1014974) — Definición legal de títulos y grados en Chile; comprueba la versión vigente.
+- University of Cambridge. *PhD under Special Regulations*. [Página oficial](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/phd-under-special-regulations) — Un ejemplo concreto de doctorado a partir de trabajo ya publicado, con sus condiciones de elegibilidad.
 
 ## Para seguir
 
 - [B26C02 — Disrupción, acceso y nuevas barreras](B26C02-disrupcion-acceso-y-nuevas-barreras.md): la base de costos que alimenta los escenarios.
 - [B27C01 — Protocolo, datos y análisis reproducible](../27-laboratorio-autonomo-de-produccion-cientifica/B27C01-protocolo-datos-y-analisis-reproducible.md): cómo sería, en la práctica, una pieza auditable de un portafolio.
 - [B30C01 — Aprendizaje aumentado y polimatía responsable](../30-nuevos-paradigmas-de-formacion-e-investigacion/B30C01-aprendizaje-aumentado-y-polimatia-responsable.md): el bloque 30 retoma nuevos paradigmas de formación.
-
-## Lecturas y fuentes de partida
-
-- [Biblioteca del Congreso Nacional de Chile, DFL 2 de Educación, art. 54](https://www.bcn.cl/leychile/navegar?idNorma=1014974). Consulta la sección aplicable y registra su vigencia.
-- [University of Cambridge, PhD under Special Regulations](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/phd-under-special-regulations). Consulta la sección aplicable y registra su vigencia.
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 4 del bloque | Siguiente ➡️ |

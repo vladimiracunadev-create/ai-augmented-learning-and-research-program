@@ -16,11 +16,6 @@ Un grafo representa entidades y relaciones; dos afirmaciones contradictorias deb
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-A mejora B en población X, pero no en Y; el contexto evita una generalización indebida.
-
-![Grafo de cinco relaciones ficticias sobre pistas, retención y velocidad, con su población y la clasificación de cada par opuesto](../../assets/diagramas/clases/B06C03.svg)
-
 ## Caso de apertura
 
 Una estudiante de doctorado mantiene notas sobre ayudas graduadas en la resolución de problemas. En marzo apuntó «las pistas mejoran la retención (F1)». En octubre apunta «las pistas empeoran la retención (F2)». Su asistente, al que pidió consolidar el cuaderno, fusionó ambas en una frase: «la evidencia sobre pistas es mixta».
@@ -28,6 +23,10 @@ Una estudiante de doctorado mantiene notas sobre ayudas graduadas en la resoluci
 La frase no es falsa y le acaba de destruir su mejor pregunta de tesis. F1 estudiaba principiantes y F2, personas con experiencia. Puestas con sus condiciones, las dos notas no dicen que la evidencia sea mixta: sugieren que el efecto podría depender del nivel previo, que es una hipótesis contrastable.
 
 Ahora tiene que decidir cómo guardar su conocimiento. Un documento corrido es rápido de escribir y colapsa matices en cada reescritura. Un grafo con fuente y condiciones por relación conserva la diferencia, a cambio de disciplina en cada entrada y de un esquema que habrá que mantener. La clase trata de ese segundo camino y de cuándo vale lo que cuesta.
+
+> 💡 **Ejemplo breve.** A mejora B en población X, pero no en Y; el contexto evita una generalización indebida.
+
+![Grafo de cinco relaciones ficticias sobre pistas, retención y velocidad, con su población y la clasificación de cada par opuesto](../../assets/diagramas/clases/B06C03.svg)
 
 ## Conceptos clave en detalle
 

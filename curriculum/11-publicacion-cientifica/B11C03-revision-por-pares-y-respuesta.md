@@ -16,11 +16,6 @@ Revisión por pares es evaluación por especialistas; una simulación IA no sust
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un revisor señala que faltan baselines: responder con análisis adicional o reconocer el límite.
-
-![Matriz de confusión del caso y comparación del clasificador con la línea base mayoritaria](../../assets/diagramas/clases/B11C03.svg)
-
 ## Caso de apertura
 
 Enviaste un trabajo sobre un clasificador que detecta foros de curso con preguntas sin responder. Reporta 91 % de exactitud. Vuelven dos informes. La revisora 1 escribe una línea que te irrita: «No se reporta ninguna línea base». El revisor 2 pide replicar todo en cinco universidades, algo imposible con tus recursos, y afirma además que no citas un trabajo que sí está citado en tu página 3.
@@ -28,6 +23,10 @@ Enviaste un trabajo sobre un clasificador que detecta foros de curso con pregunt
 Calculas la línea base esa misma tarde. De 1.000 hilos, 880 estaban respondidos. Un programa que diga siempre «respondido» acierta el 88 %. Tu resultado estrella supera en tres puntos a no hacer nada.
 
 Tienes tres caminos. Responder que la exactitud es la métrica habitual y no tocar el fondo. Cambiar silenciosamente a otra métrica que te favorezca. O escribir: «La revisora tiene razón; añadimos la línea base, el resultado es más modesto y reformulamos la conclusión». El tercero puede costar la aceptación en esta convocatoria. Es también el único que deja un registro del que no tendrás que avergonzarte. Y queda pendiente cómo decirle que no al revisor 2 sin tratarlo como a un adversario.
+
+> 💡 **Ejemplo breve.** Un revisor señala que faltan baselines: responder con análisis adicional o reconocer el límite.
+
+![Matriz de confusión del caso y comparación del clasificador con la línea base mayoritaria](../../assets/diagramas/clases/B11C03.svg)
 
 ## Conceptos clave en detalle
 

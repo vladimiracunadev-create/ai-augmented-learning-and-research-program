@@ -16,17 +16,16 @@ La tutoría socrática plantea preguntas para explicitar el razonamiento; el and
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-En vez de generar una función, el tutor pregunta cuáles son entradas, invariantes y casos límite.
-
-![Escalera de tres pistas graduadas después de un intento sin ayuda](../../assets/diagramas/clases/B03C02.svg)
-
 ## Caso de apertura
 Un estudiante (caso ficticio) debe escribir una función que fusione intervalos de reservas de una sala: recibe `[9,11], [10,12], [14,15]` y debe devolver `[9,12], [14,15]`. Lleva veinte minutos atascado y abre un asistente de IA con la instrucción: «Sé mi tutor, no me des la solución».
 
 El asistente empieza bien: «¿Qué tendría que ser cierto para que dos intervalos se unan?». El estudiante responde a medias. Segunda pregunta. Responde «no sé». Tercera: «Piensa qué pasaría si los ordenaras por hora de inicio y compararas cada uno con el anterior, quedándote con el máximo de los finales». Eso ya es la solución entera con signos de interrogación. El estudiante la transcribe, pasa las pruebas y cierra la sesión convencido de haberla resuelto. Al día siguiente no puede fusionar rangos de fechas de vacaciones, que es el mismo problema.
 
 La decisión difícil es del tutor, humano o máquina: cuánta ayuda dar cuando la persona está atascada. Poca, y abandona. Mucha, y el trabajo lo hace otro. Esta clase propone decidir de antemano una escala de pistas, registrar cuál se usó y comprobar al final sin ninguna.
+
+> 💡 **Ejemplo breve.** En vez de generar una función, el tutor pregunta cuáles son entradas, invariantes y casos límite.
+
+![Escalera de tres pistas graduadas después de un intento sin ayuda](../../assets/diagramas/clases/B03C02.svg)
 
 ## Conceptos clave en detalle
 

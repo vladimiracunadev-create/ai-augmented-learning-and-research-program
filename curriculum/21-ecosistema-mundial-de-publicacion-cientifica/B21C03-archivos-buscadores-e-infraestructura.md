@@ -182,18 +182,13 @@ Añadir fuentes con cobertura regional (SciELO, repositorios institucionales, ac
 - Gusenbauer y Haddaway (2020). *Which academic search systems are suitable for systematic reviews or meta-analyses?*. Research Synthesis Methods. [doi:10.1002/jrsm.1378](https://doi.org/10.1002/jrsm.1378) — Sostiene la sección de cobertura; lee la comparación entre sistemas.
 - HAL. *Open archive*. [Página oficial](https://about.hal.science/en/) — Ejemplo de archivo abierto; revisa condiciones de depósito.
 - Zenodo. *Reserve a DOI*. [Página oficial](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/) — Diferencia práctica entre reservar un DOI y publicar el registro.
+- ORCID. *What is an ORCID iD and how do I use it?*. [Página oficial](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it) — Qué es el identificador y cómo se usa.
 
 ## Para seguir
 
 - [B22C01 — ORCID, DOI y afiliación](../22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md): identificadores aplicados a tu propia ficha.
 - [B20C04 — Revisión sistemática paso a paso](../20-tipologia-de-articulos-tesis-y-publicaciones/B20C04-revision-sistematica-paso-a-paso.md): búsqueda reproducible sobre esta infraestructura.
 - [B25C03 — Bibliometría, redes y sesgos](../25-metricas-bibliometricas-citas-e-indice-h/B25C03-bibliometria-redes-y-sesgos.md): sesgos de cobertura en los datos de citas.
-
-## Lecturas y fuentes de partida
-
-- [Zenodo, Digital Object Identifier](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/). Consulta la sección aplicable y registra su vigencia.
-- [HAL, open archive and policies](https://about.hal.science/en/). Consulta la sección aplicable y registra su vigencia.
-- [ORCID, What is an ORCID iD?](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 5 del bloque | Siguiente ➡️ |

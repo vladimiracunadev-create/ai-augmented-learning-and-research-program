@@ -166,11 +166,6 @@ Una ruta posible: (1) memoria técnica, «el sistema cumple X requisitos», con 
 - [B20C03 — Preprints, informes, datos y software](B20C03-preprints-informes-datos-y-software.md) muestra los productos que acompañan a una tesis o a un artículo.
 - [B17C02 — Marcos internacionales y equivalencias](../17-sistemas-y-grados-academicos-internacionales/B17C02-marcos-internacionales-y-equivalencias.md) y [B17C03 — Variedades de magíster y doctorado](../17-sistemas-y-grados-academicos-internacionales/B17C03-variedades-de-magister-y-doctorado.md) sitúan estos documentos dentro de los sistemas de grados.
 
-## Lecturas y fuentes de partida
-
-- [Biblioteca del Congreso Nacional de Chile, DFL 2 de Educación, art. 54](https://www.bcn.cl/leychile/navegar?idNorma=1014974). Consulta la sección aplicable y registra su vigencia.
-- [European Higher Education Area, Qualification Frameworks](https://ehea.info/bologna-policy/qualification-frameworks/). Consulta la sección aplicable y registra su vigencia.
-
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|

@@ -180,17 +180,14 @@ El dígito es 9: se recorre la base sumando cada cifra al acumulado y duplicando
 - Haak et al. (2012). *ORCID: a system to uniquely identify researchers*. Learned Publishing. [doi:10.1087/20120404](https://doi.org/10.1087/20120404) — Problema de desambiguación y diseño de ORCID.
 - Lammey (2020). *Solutions for identification problems: a look at the Research Organization Registry*. Science Editing. [doi:10.6087/kcse.192](https://doi.org/10.6087/kcse.192) — Identificadores de organizaciones; sostiene la parte de afiliación.
 - DOI Foundation. *What is a DOI?*. [Página oficial](https://www.doi.org/the-identifier/what-is-a-doi/) — Qué identifica y cómo resuelve un DOI.
+- ORCID. *What is an ORCID iD and how do I use it?*. [Página oficial](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it) — Qué es el identificador y cómo se usa.
+- Zenodo. *Reserve a DOI*. [Página oficial](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/) — Cómo se obtiene un DOI para datos, código o documentos antes de publicar el depósito.
 
 ## Para seguir
 
 - [B22C02 — Portafolio, contribuciones y trayectoria](B22C02-portafolio-contribuciones-y-trayectoria.md): qué poner detrás de la identidad.
 - [B19C01 — Carrera sin afiliación universitaria](../19-investigacion-cientifica-independiente/B19C01-carrera-sin-afiliacion-universitaria.md): el contexto de investigar por cuenta propia.
 - [B21C03 — Archivos, buscadores e infraestructura](../21-ecosistema-mundial-de-publicacion-cientifica/B21C03-archivos-buscadores-e-infraestructura.md): los servicios donde viven estos identificadores.
-
-## Lecturas y fuentes de partida
-
-- [ORCID, What is an ORCID iD?](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it). Consulta la sección aplicable y registra su vigencia.
-- [Zenodo, Digital Object Identifier](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 3 del bloque | Siguiente ➡️ |

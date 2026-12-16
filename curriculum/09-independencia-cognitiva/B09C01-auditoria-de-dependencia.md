@@ -16,9 +16,6 @@ La brecha asistido-autónomo es una diferencia de puntajes; tareas desiguales co
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-88 asistido y 72 autónomo implican 16 puntos de brecha, no 16% de pérdida relativa.
-
 ## Laboratorio guiado
 Calcula la brecha del dataset e identifica diferencias por modalidad; controla dificultad y práctica.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 Una analista lleva seis meses escribiendo consultas SQL con un asistente y su productividad es excelente. Le ofrecen un puesto que incluye atender incidentes de madrugada en un entorno sin acceso a herramientas externas. Antes de aceptar quiere saber algo que sus entregas no le pueden decir: cuánto de ese desempeño se va con ella cuando se apaga el asistente.
 
 Hace una prueba casera. Resuelve con IA un ejercicio de unir dos tablas y obtiene 95; al día siguiente resuelve sin IA uno de funciones de ventana y obtiene 55. Cuarenta puntos de brecha. Está por concluir que se ha vuelto dependiente. Pero cambió dos cosas a la vez: quitó la ayuda y subió la dificultad. La decisión difícil es diseñar una comparación que pueda contestar su pregunta, porque sobre el resultado va a decidir un cambio de trabajo.
+
+> 💡 **Ejemplo breve.** 88 asistido y 72 autónomo implican 16 puntos de brecha, no 16% de pérdida relativa.
 
 ## Conceptos clave en detalle
 

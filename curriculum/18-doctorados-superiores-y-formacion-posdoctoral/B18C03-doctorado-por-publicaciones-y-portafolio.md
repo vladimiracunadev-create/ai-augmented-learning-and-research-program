@@ -163,16 +163,12 @@ Una respuesta fuerte nombra la contradicción en lugar de diluirla: «El trabajo
 | Permisos | No revisados | Estado por pieza | Licencia o contrato citado y versión reutilizable |
 | Integridad | Se atribuye estados | Separa preparación de reconocimiento | Declara uso de IA y riesgos de selección |
 
-## Lecturas y fuentes de partida
-
-- [University of Cambridge, PhD under Special Regulations](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/phd-under-special-regulations). Consulta la sección aplicable y registra su vigencia.
-- [University of Cambridge, Higher Doctorates](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/higher-doctorates). Consulta la sección aplicable y registra su vigencia.
-
 ## Fuentes de apoyo
 
 - University of Cambridge (s. f.). *PhD under Special Regulations*. Cambridge Students. [cambridgestudents.cam.ac.uk](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/phd-under-special-regulations) — Ejemplo de vía basada en obra con elegibilidad propia; lee primero quién puede postular.
 - Mason, S. y Merga, M. (2018). *A Current View of the Thesis by Publication in the Humanities and Social Sciences*. International Journal of Doctoral Studies. [doi:10.28945/3983](https://doi.org/10.28945/3983) — Sostiene que la tesis por publicaciones tiene formas y exigencias variables; lee la discusión, acotada a esas áreas.
 - NISO (s. f.). *CRediT, Contributor Role Taxonomy*. [credit.niso.org](https://credit.niso.org/) — Vocabulario para declarar la contribución individual por pieza.
+- University of Cambridge. *Higher Doctorates*. [Página oficial](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/higher-doctorates) — Un ejemplo concreto de requisitos para un doctorado superior.
 
 ## Para seguir
 

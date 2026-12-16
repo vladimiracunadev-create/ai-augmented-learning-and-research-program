@@ -183,10 +183,6 @@ Electricidad: 0,30 × 80 × 0,25 = 6,00 USD. Puesta a punto: 180. Un proyecto lo
 | Incertidumbre | Un solo número | Contingencia declarada | Escenarios y punto de inversión |
 | Seguimiento | Ninguno | Registro de tiempo real | Compara estimado con real y corrige |
 
-## Lecturas y fuentes de partida
-
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
-
 ## Fuentes de apoyo
 
 - Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L. y Teal, T. K. (2017). *Good enough practices in scientific computing*. PLOS Computational Biology. [doi:10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510) — Sostiene el registro de datos, pasos y versiones; lee gestión de datos y organización del proyecto.

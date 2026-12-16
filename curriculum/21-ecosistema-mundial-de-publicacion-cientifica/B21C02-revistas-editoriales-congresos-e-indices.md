@@ -168,17 +168,13 @@ Un protocolo válido: (1) no pulsar enlaces ni abrir adjuntos; (2) localizar el 
 - Grudniewicz et al. (2019). *Predatory journals: no definition, no defence*. Nature. [doi:10.1038/d41586-019-03759-y](https://doi.org/10.1038/d41586-019-03759-y) — Sostiene qué se entiende por revista depredadora y por qué se disputa.
 - Shen y Björk (2015). *'Predatory' open access: a longitudinal study of article volumes and market characteristics*. BMC Medicine. [doi:10.1186/s12916-015-0469-2](https://doi.org/10.1186/s12916-015-0469-2) — Evidencia sobre la existencia y escala de ese mercado.
 - Think. Check. Submit. [Sitio oficial](https://thinkchecksubmit.org/) — Lista pública de preguntas para evaluar un canal antes de enviar.
+- DOAJ. *Directory of Open Access Journals*. [Sitio oficial](https://doaj.org/) — Comprobar si una revista de acceso abierto figura en el directorio.
 
 ## Para seguir
 
 - [B21C04 — Revistas y congresos depredadores](B21C04-revistas-y-congresos-depredadores.md): el protocolo completo ante un canal engañoso.
 - [B21C03 — Archivos, buscadores e infraestructura](B21C03-archivos-buscadores-e-infraestructura.md): cómo se comprueban identificadores e indexación.
 - [B25C02 — Evaluación responsable y métricas editoriales](../25-metricas-bibliometricas-citas-e-indice-h/B25C02-evaluacion-responsable-y-metricas-editoriales.md): qué dicen y qué no las métricas de una revista.
-
-## Lecturas y fuentes de partida
-
-- [Directory of Open Access Journals](https://doaj.org/). Consulta la sección aplicable y registra su vigencia.
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 5 del bloque | Siguiente ➡️ |

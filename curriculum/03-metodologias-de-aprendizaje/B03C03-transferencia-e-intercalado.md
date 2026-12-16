@@ -16,17 +16,16 @@ Transferencia significa utilizar una habilidad en una situación distinta; inter
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Una regla de consistencia de base de datos se adapta a control de inventario y a un registro de experimentos.
-
-![Secuencias de nueve problemas en práctica por bloques y en práctica intercalada](../../assets/diagramas/clases/B03C03.svg)
-
 ## Caso de apertura
 Una analista (caso ficticio) terminó un curso de estadística con notas excelentes. Cada semana tenía un método y una hoja de ejercicios de ese método: semana 4, prueba t para muestras independientes; semana 5, prueba t pareada; semana 6, ji cuadrado.
 
 En su primer mes de trabajo recibe una hoja con el tiempo de atención de 40 agentes antes y después de una capacitación y la pregunta «¿sirvió?». Aplica una prueba t para muestras independientes. Sabe ejecutar la pareada a la perfección; lo que nunca tuvo que hacer fue decidir que este era un caso pareado, porque en el curso el título de la semana decidía por ella. Y hay una segunda pregunta que ninguna de las dos pruebas responde: sin un grupo que no recibiera la capacitación, «sirvió» es una afirmación causal poco defendible.
 
 Quien diseña la formación del equipo tiene que elegir entre seguir enseñando por bloques, que produce buenas notas y alumnos satisfechos, o mezclar problemas, que bajará los aciertos durante el curso y generará quejas. Esta clase da razones para decidirlo y un modo de comprobar si la mezcla produce lo que promete.
+
+> 💡 **Ejemplo breve.** Una regla de consistencia de base de datos se adapta a control de inventario y a un registro de experimentos.
+
+![Secuencias de nueve problemas en práctica por bloques y en práctica intercalada](../../assets/diagramas/clases/B03C03.svg)
 
 ## Conceptos clave en detalle
 

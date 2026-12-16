@@ -176,11 +176,6 @@ Exigencias: (1) consultas literales, fuentes, fecha y resultados por fuente; (2)
 
 - [B20C04 — Revisión sistemática paso a paso](B20C04-revision-sistematica-paso-a-paso.md) y [B20C05 — Metaanálisis](B20C05-metanalisis.md): la ejecución completa de lo que aquí se introduce.
 
-## Lecturas y fuentes de partida
-
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
-- [European Higher Education Area, Qualification Frameworks](https://ehea.info/bologna-policy/qualification-frameworks/). Consulta la sección aplicable y registra su vigencia.
-
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|

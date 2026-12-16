@@ -16,11 +16,6 @@ Preregistro documenta hipótesis y análisis antes de observar resultados; cambi
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Excluir registros solo después de ver que contradicen la hipótesis sesga la evaluación.
-
-![Línea de tiempo de un preregistro con el punto en que se abren los datos](../../assets/diagramas/clases/B16C02.svg)
-
 ## Caso de apertura
 
 Terminaste de analizar un estudio sobre tarjetas de repaso generadas con IA. La diferencia principal es pequeña y ambigua. Entonces notas algo: si excluyes a las siete personas que completaron la prueba en menos de cuatro minutos, la diferencia se vuelve clara y a favor de tu hipótesis. Y el argumento es bueno: nadie puede contestar en serio en cuatro minutos.
@@ -28,6 +23,10 @@ Terminaste de analizar un estudio sobre tarjetas de repaso generadas con IA. La 
 El problema es que no sabes si habrías propuesto ese corte en caso de que, al aplicarlo, el efecto hubiera desaparecido. Nadie lo sabe, incluida la versión de ti que escribe el informe de buena fe.
 
 Tienes tres caminos: reportar el análisis con exclusión como si fuera el plan; descartarlo por haber surgido después; o reportar ambos, rotulando cuál estaba previsto, y llevar el corte de cuatro minutos a una réplica donde quede fijado antes de ver datos. Esta clase trata de por qué el tercero es el defendible y de cómo dejar las cosas preparadas para no depender de tu memoria. El caso es ficticio.
+
+> 💡 **Ejemplo breve.** Excluir registros solo después de ver que contradicen la hipótesis sesga la evaluación.
+
+![Línea de tiempo de un preregistro con el punto en que se abren los datos](../../assets/diagramas/clases/B16C02.svg)
 
 ## Conceptos clave en detalle
 

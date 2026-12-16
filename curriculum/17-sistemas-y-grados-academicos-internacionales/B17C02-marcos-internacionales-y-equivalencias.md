@@ -163,17 +163,13 @@ Una buena versión: «Para la convocatoria [año] del programa [nombre], poseo [
 | Fuentes | Sitios de terceros | Autoridades e instituciones, con fecha | Cita artículo o sección aplicable |
 | Conclusión | Promete equivalencia | Condiciona la conclusión | Indica qué documento o resolución la cerraría |
 
-## Lecturas y fuentes de partida
-
-- [European Higher Education Area, Qualification Frameworks](https://ehea.info/bologna-policy/qualification-frameworks/). Consulta la sección aplicable y registra su vigencia.
-- [Biblioteca del Congreso Nacional de Chile, DFL 2 de Educación, art. 54](https://www.bcn.cl/leychile/navegar?idNorma=1014974). Consulta la sección aplicable y registra su vigencia.
-
 ## Fuentes de apoyo
 
 - European Higher Education Area (s. f.). *Qualification Frameworks*. EHEA. [ehea.info](https://ehea.info/bologna-policy/qualification-frameworks/) — Sostiene la descripción por ciclos; lee los descriptores antes que los rangos de créditos.
 - Comisión Europea (s. f.). *European Credit Transfer and Accumulation System (ECTS)*. European Education Area. [education.ec.europa.eu](https://education.ec.europa.eu/education-levels/higher-education/inclusive-and-connected-higher-education/european-credit-transfer-and-accumulation-system) — Sostiene qué mide un crédito ECTS; lee la definición antes de comparar cargas.
 - UNESCO Institute for Statistics (s. f.). *International Standard Classification of Education (ISCED)*. UIS. [uis.unesco.org](https://www.uis.unesco.org/en/methods-and-tools/isced) — Sostiene los niveles 6, 7 y 8 y su propósito estadístico.
 - ENIC-NARIC (s. f.). *Gateway to recognition of qualifications*. [enic-naric.net](https://www.enic-naric.net/) — Puerta de entrada a centros de información sobre reconocimiento; útil para distinguir reconocer de describir.
+- Biblioteca del Congreso Nacional de Chile. *DFL 2 de Educación, artículo 54*. [Texto oficial](https://www.bcn.cl/leychile/navegar?idNorma=1014974) — Definición legal de títulos y grados en Chile; comprueba la versión vigente.
 
 ## Para seguir
 

@@ -166,17 +166,14 @@ Pasos: (1) conservar evidencia de la contribución (commits, fechas, conversaci�
 | Atribución | Al final, de memoria | Roles explícitos | Registro continuo y criterios de autoría citados |
 | Apertura | Todo o nada | Materiales con licencia | Reproducido por un tercero desde cero |
 
-## Lecturas y fuentes de partida
-
-- [NISO, Contributor Role Taxonomy](https://credit.niso.org/). Consulta la sección aplicable y registra su vigencia.
-- [ORCID, What is an ORCID iD?](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it). Consulta la sección aplicable y registra su vigencia.
-
 ## Fuentes de apoyo
 
 - Brand, A., Allen, L., Altman, M., Hlava, M. y Scott, J. (2015). *Beyond authorship: attribution, contribution, collaboration, and credit*. Learned Publishing. [doi:10.1087/20150211](https://doi.org/10.1087/20150211) — Sostiene la atribución por roles; lee la motivación de CRediT.
 - Nosek, B. A. et al. (2015). *Promoting an open research culture*. Science. [doi:10.1126/science.aab2374](https://doi.org/10.1126/science.aab2374) — Sostiene prácticas de transparencia que facilitan la verificación; lee los estándares propuestos.
 - Wilkinson, M. D. et al. (2016). *The FAIR Guiding Principles for scientific data management and stewardship*. Scientific Data. [doi:10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18) — Sostiene la sección sobre abrir con criterio; lee el significado de «accessible».
 - International Committee of Medical Journal Editors (s. f.). *Recommendations*. ICMJE. [icmje.org](https://www.icmje.org/recommendations/) — Ejemplo de criterios de autoría y agradecimiento en biomedicina; lee la sección sobre autores y contribuyentes.
+- NISO. *CRediT, Contributor Role Taxonomy*. [Página oficial](https://credit.niso.org/) — Los catorce roles para declarar quién hizo qué.
+- ORCID. *What is an ORCID iD and how do I use it?*. [Página oficial](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it) — Qué es el identificador y cómo se usa.
 
 ## Para seguir
 

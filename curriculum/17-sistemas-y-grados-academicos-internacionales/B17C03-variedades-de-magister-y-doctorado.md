@@ -162,16 +162,12 @@ DrPH = 4w + 3(0,8 − w) + 0,4 = w + 2,8. PhD = 3w + 0 + 0,8 = 3w + 0,8. PhD > D
 | Riesgos | No aparecen | Nombra los principales | Propone mitigación o criterio de salida |
 | Neutralidad | Jerarquiza por prestigio | Compara por exigencias | Formula qué evidencia cambiaría su juicio |
 
-## Lecturas y fuentes de partida
-
-- [European Higher Education Area, Qualification Frameworks](https://ehea.info/bologna-policy/qualification-frameworks/). Consulta la sección aplicable y registra su vigencia.
-- [University of Cambridge, Higher Doctorates](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/higher-doctorates). Consulta la sección aplicable y registra su vigencia.
-
 ## Fuentes de apoyo
 
 - Park, C. (2005). *New Variant PhD: The changing nature of the doctorate in the UK*. Journal of Higher Education Policy and Management. [doi:10.1080/13600800500120068](https://doi.org/10.1080/13600800500120068) — Sostiene que el doctorado tiene variantes en evolución; lee la discusión sobre modalidades, con foco en Reino Unido.
 - Quality Assurance Agency for Higher Education (s. f.). *Qualifications frameworks*. QAA. [qaa.ac.uk](https://www.qaa.ac.uk/the-quality-code/qualifications-frameworks) — Ejemplo nacional de cómo se describen magísteres y doctorados por resultados.
 - European Higher Education Area (s. f.). *Qualification Frameworks*. EHEA. [ehea.info](https://ehea.info/bologna-policy/qualification-frameworks/) — Sitúa segundo y tercer ciclo; no clasifica siglas individuales.
+- University of Cambridge. *Higher Doctorates*. [Página oficial](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/higher-doctorates) — Un ejemplo concreto de requisitos para un doctorado superior.
 
 ## Para seguir
 

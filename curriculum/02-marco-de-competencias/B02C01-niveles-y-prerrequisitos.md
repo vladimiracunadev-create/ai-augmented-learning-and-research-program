@@ -16,17 +16,16 @@ Una competencia integra conocimiento, habilidades y juicio; un prerrequisito es 
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Para analizar series temporales primero se comprende variabilidad y sesgo de selección.
-
-![Grafo de prerrequisitos con cinco competencias y sus dependencias](../../assets/diagramas/clases/B02C01.svg)
-
 ## Caso de apertura
 Una ONG (caso ficticio) contrata un curso interno con un objetivo de una línea: «que el personal de programas sepa usar datos para decidir». Quien lo diseña tiene seis semanas y doce personas. La primera versión del temario empieza por tableros de visualización, porque es lo que la dirección pidió ver.
 
 En la semana tres, la mitad del grupo produce gráficos impecables que comparan el promedio de beneficiarios de dos sedes, una con 14 registros y otra con 900, y recomienda cerrar la primera. Nadie había comprobado si distinguían una diferencia real de una fluctuación por tamaño de muestra. El temario asumió ese prerrequisito sin escribirlo.
 
 La decisión difícil: detener el curso dos semanas para enseñar variabilidad, con el costo político de «retroceder», o seguir y entregar a tiempo personas capaces de producir conclusiones erróneas con mejor presentación. Con un grafo de prerrequisitos y una prueba de dominio por nodo, la discusión habría ocurrido antes de la semana uno y con otros términos: qué se puede prometer en seis semanas a partir de lo que el grupo ya sabe.
+
+> 💡 **Ejemplo breve.** Para analizar series temporales primero se comprende variabilidad y sesgo de selección.
+
+![Grafo de prerrequisitos con cinco competencias y sus dependencias](../../assets/diagramas/clases/B02C01.svg)
 
 ## Conceptos clave en detalle
 

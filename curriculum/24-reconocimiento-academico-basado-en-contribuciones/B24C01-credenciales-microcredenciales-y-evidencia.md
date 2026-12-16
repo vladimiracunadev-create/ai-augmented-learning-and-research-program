@@ -186,6 +186,7 @@ Una respuesta defendible ofrece tres vías equivalentes hacia la misma prueba: a
 - European Higher Education Area. *Qualification Frameworks*. [Sitio oficial](https://ehea.info/bologna-policy/qualification-frameworks/) — Sostiene la descripción de niveles por resultados de aprendizaje; lee la presentación del marco y sus ciclos.
 - 1EdTech. *Open Badges*. [Sitio oficial](https://www.1edtech.org/standards/open-badges) — Especificación de insignias digitales verificables; lee qué información empaqueta una insignia.
 - Gulikers, J. T. M., Bastiaens, T. J., y Kirschner, P. A. (2004). *A five-dimensional framework for authentic assessment*. Educational Technology Research and Development. [DOI](https://doi.org/10.1007/BF02504676) — Sostiene preferir tareas cercanas a la práctica para inferir capacidad; lee las cinco dimensiones.
+- Biblioteca del Congreso Nacional de Chile. *DFL 2 de Educación, artículo 54*. [Texto oficial](https://www.bcn.cl/leychile/navegar?idNorma=1014974) — Definición legal de títulos y grados en Chile; comprueba la versión vigente.
 
 ## Para seguir
 
@@ -193,11 +194,6 @@ Una respuesta defendible ofrece tres vías equivalentes hacia la misma prueba: a
 - [B24C03 — Escala alternativa de aportes científicos](B24C03-escala-alternativa-de-aportes-cientificos.md): qué cambia cuando lo evaluado es un aporte y no una persona.
 - [B22C02 — Portafolio, contribuciones y trayectoria](../22-identidad-reputacion-y-trayectoria-cientifica/B22C02-portafolio-contribuciones-y-trayectoria.md): cómo se arma la evidencia por artefactos.
 - [Solución orientativa de esta clase](../../solutions/B24C01.md): ábrela solo después de tu intento.
-
-## Lecturas y fuentes de partida
-
-- [Biblioteca del Congreso Nacional de Chile, DFL 2 de Educación, art. 54](https://www.bcn.cl/leychile/navegar?idNorma=1014974). Consulta la sección aplicable y registra su vigencia.
-- [European Higher Education Area, Qualification Frameworks](https://ehea.info/bologna-policy/qualification-frameworks/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 3 del bloque | Siguiente ➡️ |

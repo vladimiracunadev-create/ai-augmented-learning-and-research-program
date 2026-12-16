@@ -16,11 +16,6 @@ Coincidencia entre modelos no es evidencia independiente; verificación exige fu
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Tres modelos pueden repetir la misma fecha errónea debido a datos similares.
-
-![Barras de la tasa de fallo simultáneo de tres evaluadores: 0,8, 5,3 y 14,9 por ciento según la causa común](../../assets/diagramas/clases/B05C03.svg)
-
 ## Caso de apertura
 
 Un equipo de divulgación prepara una línea de tiempo sobre la historia de un instrumento de laboratorio. Para ahorrar, adopta una regla: una fecha se publica si tres modelos de proveedores distintos la confirman por separado. Con esa regla aprueban 140 fechas en una tarde.
@@ -28,6 +23,10 @@ Un equipo de divulgación prepara una línea de tiempo sobre la historia de un i
 Una lectora envía la fotografía de un catálogo de época que contradice una de ellas. Los tres modelos habían dado el mismo año equivocado, que es también el que repiten numerosas páginas web. La editora tiene que decidir qué hace con las otras 139. Verificarlas todas contra fuentes originales cuesta unas tres semanas. Retirar la línea de tiempo desperdicia un trabajo en su mayor parte probablemente correcto. Corregir solo la fecha denunciada supone que el fallo fue un accidente aislado.
 
 Lo que necesita es un razonamiento sobre el *mecanismo* del error. Si los tres votos hubieran sido independientes, una coincidencia errónea sería muy rara. Si comparten origen, tres votos valen poco más que uno, y las 139 restantes tienen un nivel de garantía muy inferior al que la regla parecía ofrecer.
+
+> 💡 **Ejemplo breve.** Tres modelos pueden repetir la misma fecha errónea debido a datos similares.
+
+![Barras de la tasa de fallo simultáneo de tres evaluadores: 0,8, 5,3 y 14,9 por ciento según la causa común](../../assets/diagramas/clases/B05C03.svg)
 
 ## Conceptos clave en detalle
 

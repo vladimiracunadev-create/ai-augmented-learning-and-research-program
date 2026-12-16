@@ -16,11 +16,6 @@ Un prompt especifica objetivo, contexto, restricciones y salida; trazabilidad co
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Solicitar DOI sin acceso a fuentes puede inventar referencias: exigir marca pendiente reduce falsas certezas.
-
-![Comparación caso a caso de dos versiones de un prompt sobre doce casos ficticios, con una mejora total y una regresión](../../assets/diagramas/clases/B05C02.svg)
-
 ## Caso de apertura
 
 Un docente pide a un asistente sin acceso a internet: «dame cinco artículos con DOI sobre tutoría socrática con IA». Recibe cinco referencias de aspecto impecable. Las pega en la guía de su curso. Tres semanas después, una alumna le escribe que dos DOI no abren y que un tercero lleva a un artículo sobre otra cosa.
@@ -28,6 +23,10 @@ Un docente pide a un asistente sin acceso a internet: «dame cinco artículos co
 Ahora tiene que rehacer el material y decidir cómo. Puede endurecer la instrucción («no inventes referencias»), que es lo primero que se le ocurre y que no le da ninguna forma de saber si funcionó. Puede prohibirse usar el asistente para bibliografía, renunciando a lo que sí hace bien: proponer términos de búsqueda. O puede rediseñar la entrada y la salida para que el modelo entregue cadenas de búsqueda y candidatos marcados como no verificados, y dejar la verificación a un paso externo que se pueda auditar.
 
 La tercera opción cambia la pregunta. Deja de ser «¿cómo logro que no se equivoque?» y pasa a ser «¿cómo diseño la tarea para que sus errores sean visibles antes de que lleguen a una alumna?».
+
+> 💡 **Ejemplo breve.** Solicitar DOI sin acceso a fuentes puede inventar referencias: exigir marca pendiente reduce falsas certezas.
+
+![Comparación caso a caso de dos versiones de un prompt sobre doce casos ficticios, con una mejora total y una regresión](../../assets/diagramas/clases/B05C02.svg)
 
 ## Conceptos clave en detalle
 

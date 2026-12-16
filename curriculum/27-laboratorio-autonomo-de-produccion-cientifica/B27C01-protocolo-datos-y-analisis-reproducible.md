@@ -186,17 +186,13 @@ Ganancias originales: 70-48 = 22, 73-49 = 24, 66-41 = 25; media 23,67. Sin S06 q
 
 - Sandve, G. K., Nekrutenko, A., Taylor, J. y Hovig, E. (2013). *Ten Simple Rules for Reproducible Computational Research*. PLoS Computational Biology. [doi:10.1371/journal.pcbi.1003285](https://doi.org/10.1371/journal.pcbi.1003285) — Sostiene la cadena de trazabilidad; leer las reglas sobre pasos manuales y registro de resultados.
 - Nosek, B. A., Ebersole, C. R., DeHaven, A. C. y Mellor, D. T. (2018). *The preregistration revolution*. PNAS. [doi:10.1073/pnas.1708274114](https://doi.org/10.1073/pnas.1708274114) — Sostiene el papel del protocolo previo; leer la distinción entre predicción y posdicción.
+- Zenodo. *Reserve a DOI*. [Página oficial](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/) — Cómo se obtiene un DOI para datos, código o documentos antes de publicar el depósito.
 
 ## Para seguir
 
 - [B27C02 — Laboratorio de citas y fuentes verificables](B27C02-laboratorio-de-citas-y-fuentes-verificables.md): la misma trazabilidad, aplicada a las afirmaciones.
 - [B27C03 — Empaquetado y depósito preparado](B27C03-empaquetado-y-deposito-preparado.md): qué acompaña a este expediente antes de salir de tu equipo.
 - [B26C01 — Estudio de la ciencia y reproducibilidad](../26-metaciencia-y-transformacion-del-sistema-academico/B26C01-estudio-de-la-ciencia-y-reproducibilidad.md): el problema general que este procedimiento atiende en parte.
-
-## Lecturas y fuentes de partida
-
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
-- [Zenodo, Digital Object Identifier](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |

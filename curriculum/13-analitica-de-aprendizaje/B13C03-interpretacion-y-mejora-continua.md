@@ -16,11 +16,6 @@ Un resultado nulo o incierto puede informar cambios; no se debe seleccionar solo
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-La IA reduce tiempo pero también retención: un ahorro no justifica por sí solo adoptar el método.
-
-![Árbol de decisión para ampliar, repetir, ajustar o detener una intervención](../../assets/diagramas/clases/B13C03.svg)
-
 ## Caso de apertura
 
 Terminó el piloto de un módulo de redacción técnica asistida por IA. El informe tiene cuatro líneas: las horas por entrega bajaron de 6 a 4; la nota de los textos entregados subió de 72 a 84; la nota en una redacción sin asistencia quedó en 71, contra 73 de la cohorte anterior; y 5 de 18 participantes dejaron de entregar en la segunda mitad. Los números son ficticios.
@@ -28,6 +23,10 @@ Terminó el piloto de un módulo de redacción técnica asistida por IA. El info
 A las tres de la tarde hay reunión. Una persona del equipo quiere extender el módulo a todo el programa y ya redactó el titular: «33 % menos de tiempo y 12 puntos más». Otra quiere cancelarlo: «no aprendieron nada y perdimos a más de un cuarto del grupo». Ambas están leyendo la misma tabla y ambas están dejando líneas fuera.
 
 Tu tarea es llevar a la reunión algo mejor que una tercera opinión: una regla de decisión que habría servido igual si los números hubieran salido al revés, y una propuesta de próxima prueba cuyo resultado pueda hacerte cambiar de posición.
+
+> 💡 **Ejemplo breve.** La IA reduce tiempo pero también retención: un ahorro no justifica por sí solo adoptar el método.
+
+![Árbol de decisión para ampliar, repetir, ajustar o detener una intervención](../../assets/diagramas/clases/B13C03.svg)
 
 ## Conceptos clave en detalle
 

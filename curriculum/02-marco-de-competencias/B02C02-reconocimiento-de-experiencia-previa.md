@@ -16,17 +16,16 @@ El diagnóstico de desempeño permite adaptar una ruta; experiencia declarada no
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un desarrollador sénior puede omitir sintaxis básica si resuelve un caso nuevo, pero necesita demostrar estadística para investigar.
-
-![Diagnóstico de cinco componentes y horas de formación asignadas a cada uno](../../assets/diagramas/clases/B02C02.svg)
-
 ## Caso de apertura
 Ingresan dos personas (ficticias) a la misma ruta de investigación aplicada. La primera trae doce años como desarrolladora y pide saltarse todo lo relativo a datos y programación. La segunda es enfermera, nunca ha programado y pide empezar «desde cero».
 
 El diagnóstico de cinco tareas desordena ambas peticiones. La desarrolladora construye en veinte minutos un proceso de carga de datos impecable y luego interpreta como mejora una diferencia entre dos grupos autoseleccionados de 9 personas. La enfermera no sabe escribir un bucle, pero detecta de inmediato que un indicador de reingresos hospitalarios es engañoso porque excluye a quienes fallecieron.
 
 Quien coordina tiene que decidir qué eximir. Si reconoce por currículum, ahorra tiempo a la primera y la envía a diseñar un estudio con una brecha que no sabe que tiene. Si no reconoce nada, obliga a ambas a repetir cosas que dominan y es probable que abandonen. La salida es eximir por componente, con evidencia actual, y dejar abierta la posibilidad de revocar la exención si aparece un fallo después.
+
+> 💡 **Ejemplo breve.** Un desarrollador sénior puede omitir sintaxis básica si resuelve un caso nuevo, pero necesita demostrar estadística para investigar.
+
+![Diagnóstico de cinco componentes y horas de formación asignadas a cada uno](../../assets/diagramas/clases/B02C02.svg)
 
 ## Conceptos clave en detalle
 

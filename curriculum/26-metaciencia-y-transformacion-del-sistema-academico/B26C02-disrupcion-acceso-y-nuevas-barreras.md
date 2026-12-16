@@ -176,17 +176,13 @@ Fallos: la variable se midió con ayuda, así que no informa de aprendizaje aut�
 
 - Bastani, H. et al. (2025). *Generative AI without guardrails can harm learning: Evidence from high school mathematics*. PNAS. [doi:10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122) — Sostiene la distinción entre desempeño con ayuda y aprendizaje; leer diseño y condiciones comparadas.
 - Park, M., Leahey, E. y Funk, R. J. (2023). *Papers and patents are becoming less disruptive over time*. Nature. [doi:10.1038/s41586-022-05543-x](https://doi.org/10.1038/s41586-022-05543-x) — Argumento sobre producción y disrupción; leer cómo se construye el índice antes de citar la conclusión.
+- UNESCO. *Guidance for generative AI in education and research*. [Página oficial](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research) — Orientaciones sobre el uso de IA generativa en docencia e investigación.
 
 ## Para seguir
 
 - [B26C01 — Estudio de la ciencia y reproducibilidad](B26C01-estudio-de-la-ciencia-y-reproducibilidad.md): por qué la verificación es un problema anterior a la IA.
 - [B26C03 — Escenarios de evolución del doctorado](B26C03-escenarios-de-evolucion-del-doctorado.md): qué pueden hacer las instituciones con estos cambios de costo.
 - [B28C01 — Orquestación multiagente y contratos](../28-agentes-de-investigacion-revision-y-publicacion/B28C01-orquestacion-multiagente-y-contratos.md): cómo dividir el trabajo acelerado sin perder los puntos de control.
-
-## Lecturas y fuentes de partida
-
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 4 del bloque | Siguiente ➡️ |

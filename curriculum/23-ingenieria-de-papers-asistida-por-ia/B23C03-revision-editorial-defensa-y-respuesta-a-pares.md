@@ -189,11 +189,6 @@ Con los cinco sitios, el cambio medio es (8 + 6 + 4 − 5 − 8) / 5 = +1 punto.
 - [B28C02 — Agentes revisores y adversariales](../28-agentes-de-investigacion-revision-y-publicacion/B28C02-agentes-revisores-y-adversariales.md): el uso de agentes en revisión y sus controles.
 - [Solución orientativa de esta clase](../../solutions/B23C03.md): ábrela solo después de tu intento.
 
-## Lecturas y fuentes de partida
-
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
-
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|

@@ -16,17 +16,16 @@ Recuperar una idea de memoria permite comprobar dominio; espaciar repeticiones e
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Alterna preguntas sobre normalización a intervalos crecientes y registra aciertos sin consulta.
-
-![Evolución de aciertos en ítems practicados y resultado con ítems nuevos el día 14](../../assets/diagramas/clases/B03C01.svg)
-
 ## Caso de apertura
 Una estudiante de administración de bases de datos (caso ficticio) prepara una certificación interna que será dentro de seis semanas. Su método es subrayar el manual y releer lo subrayado cada domingo. Al cuarto domingo, todo le suena conocido: tercera forma normal, dependencia transitiva, clave candidata.
 
 Un compañero le pone delante una tabla de pedidos que no ha visto y le pide: «Llévala a tercera forma normal». Tarda quince minutos y deja una dependencia transitiva intacta. Podía reconocer la definición y no podía producir su aplicación.
 
 Le quedan catorce días y unas diez horas. La decisión difícil es cómo gastarlas. Releer es agradable y le da sensación de avance. Ponerse a prueba es desagradable, le mostrará fallos y le parecerá más lento. Además debe decidir cuándo repasar cada cosa: si todo en una sesión larga la víspera, o repartido, sabiendo que repartido llegará a algunas sesiones habiendo olvidado parte. Esta clase trata de cómo diseñar pruebas que informen sobre retención y de cómo colocarlas en el calendario.
+
+> 💡 **Ejemplo breve.** Alterna preguntas sobre normalización a intervalos crecientes y registra aciertos sin consulta.
+
+![Evolución de aciertos en ítems practicados y resultado con ítems nuevos el día 14](../../assets/diagramas/clases/B03C01.svg)
 
 ## Conceptos clave en detalle
 

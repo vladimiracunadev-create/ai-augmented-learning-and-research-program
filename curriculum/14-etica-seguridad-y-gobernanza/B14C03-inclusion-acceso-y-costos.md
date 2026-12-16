@@ -16,11 +16,6 @@ Accesibilidad elimina obstáculos de uso; equidad requiere reconocer distintos r
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Una ruta local con Python evita dependencias pagadas, pero necesita alternativa para quien no programa.
-
-![Desglose del costo ficticio por estudiante en tres modalidades de acceso](../../assets/diagramas/clases/B14C03.svg)
-
 ## Caso de apertura
 
 Una biblioteca municipal quiere ofrecer este programa a 40 personas durante un semestre. La primera propuesta asume notebook propio, conexión estable y una suscripción a un asistente de IA. En la reunión de inscripción aparecen: un señor que usa lector de pantalla, seis personas que solo tienen teléfono con datos prepago, dos madres que pueden estudiar de diez a once de la noche y una persona sorda cuya primera lengua es la lengua de señas.
@@ -28,6 +23,10 @@ Una biblioteca municipal quiere ofrecer este programa a 40 personas durante un s
 El presupuesto es fijo. Se puede gastar en suscripciones para todos, y entonces no queda para préstamo de equipos ni para horas de tutoría. Se puede diseñar una ruta mínima sin IA, y entonces alguien dirá que se les está dando una versión de segunda. O se puede preguntar a cada persona qué necesita, con el riesgo de prometer adaptaciones que después no se sostienen.
 
 La decisión difícil es qué se garantiza a todos, qué se adapta a pedido y qué se declara honestamente como no disponible todavía. Las personas y cifras de esta clase son ficticias.
+
+> 💡 **Ejemplo breve.** Una ruta local con Python evita dependencias pagadas, pero necesita alternativa para quien no programa.
+
+![Desglose del costo ficticio por estudiante en tres modalidades de acceso](../../assets/diagramas/clases/B14C03.svg)
 
 ## Conceptos clave en detalle
 

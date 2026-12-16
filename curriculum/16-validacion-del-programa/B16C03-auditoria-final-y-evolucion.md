@@ -16,11 +16,6 @@ La mejora continua exige observar resultados, detectar daños y versionar cambio
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Si una IA acelera producción pero disminuye autonomía, hay que rediseñar las pistas y repetir las pruebas.
-
-![Priorización de seis hallazgos de auditoría por gravedad y esfuerzo](../../assets/diagramas/clases/B16C03.svg)
-
 ## Caso de apertura
 
 Faltan tres semanas para dar por terminada la construcción inicial de un programa de formación. Le pediste a un asistente de IA que lo auditara y devolvió un informe impecable: 94 sobre 100, «listo para su publicación», con elogios a la coherencia del material que el mismo asistente ayudó a redactar.
@@ -28,6 +23,10 @@ Faltan tres semanas para dar por terminada la construcción inicial de un progra
 En paralelo, una estudiante de prueba intentó completar un bloque y te mandó cuatro líneas: un comando de una clase no corría tal como estaba escrito, dos ejercicios tenían la respuesta a la vista, no supo cuándo había terminado y le tomó siete horas lo que se anunciaba como tres.
 
 Tienes tiempo para resolver quizá tres cosas. La decisión difícil es qué entra en esas tres semanas, qué va al backlog y qué se declara como incertidumbre sin resolver, sabiendo que la evidencia más halagadora proviene de la fuente menos independiente. El caso es ficticio.
+
+> 💡 **Ejemplo breve.** Si una IA acelera producción pero disminuye autonomía, hay que rediseñar las pistas y repetir las pruebas.
+
+![Priorización de seis hallazgos de auditoría por gravedad y esfuerzo](../../assets/diagramas/clases/B16C03.svg)
 
 ## Conceptos clave en detalle
 

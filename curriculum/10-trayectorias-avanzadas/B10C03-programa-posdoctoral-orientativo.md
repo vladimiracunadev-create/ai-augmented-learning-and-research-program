@@ -16,11 +16,6 @@ Una línea de investigación conecta proyectos y preguntas sucesivas; un posdoct
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Una serie de estudios explora primero precisión, luego eficiencia y luego generalización.
-
-![Comparación entre un programa en cadena y uno en abanico, con probabilidad de éxito y ruta crítica](../../assets/diagramas/clases/B10C03.svg)
-
 ## Caso de apertura
 
 Terminaste un estudio razonable: un sistema que sugiere pistas graduadas mejora la resolución de problemas de estadística en un curso universitario. Te ofrecen dos años de financiación parcial (escenario ficticio) y debes proponer qué hacer con ellos.
@@ -28,6 +23,10 @@ Terminaste un estudio razonable: un sistema que sugiere pistas graduadas mejora 
 Tienes tres impulsos. El primero es repetir el estudio en química, física y economía: tres artículos relativamente seguros. El segundo es preguntar por qué funcionan las pistas, lo que exige un diseño de laboratorio más lento y puede terminar en «no lo sabemos». El tercero es construir una plataforma abierta con todo lo aprendido, visible y citable, que puede absorber los dos años en mantenimiento.
 
 La decisión difícil es de arquitectura. Tres artículos pueden no sumar ninguna comprensión si cada uno responde la misma pregunta con otro material. Una cadena muy ambiciosa puede quedarse sin ningún resultado si el primer eslabón falla. Diseñar una línea acumulativa consiste en elegir qué depende de qué, qué se aprende incluso cuando un proyecto sale mal y en qué fecha abandonarás una rama.
+
+> 💡 **Ejemplo breve.** Una serie de estudios explora primero precisión, luego eficiencia y luego generalización.
+
+![Comparación entre un programa en cadena y uno en abanico, con probabilidad de éxito y ruta crítica](../../assets/diagramas/clases/B10C03.svg)
 
 ## Conceptos clave en detalle
 
@@ -56,7 +55,7 @@ Una línea puede crecer de maneras distintas, y conviene nombrar cuál se está 
 | Medición | ¿Lo estamos midiendo bien? | Instrumentos | Poco visible |
 | Integración | ¿Cómo se relaciona con otro resultado? | Teoría | Sobreajuste retrospectivo |
 
-El caso introductorio de la clase (precisión, después eficiencia, después generalización) combina frontera y medición. Ninguna forma es superior; lo débil es no poder decir cuál es.
+El ejemplo breve de la clase (precisión, después eficiencia, después generalización) combina frontera y medición. Ninguna forma es superior; lo débil es no poder decir cuál es.
 
 ### Dibujar dependencias antes que calendarios
 

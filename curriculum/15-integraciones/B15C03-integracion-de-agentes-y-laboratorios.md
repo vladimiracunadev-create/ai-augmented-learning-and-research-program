@@ -16,11 +16,6 @@ Un adaptador separa lógica de proveedor; un flujo humano puede funcionar aunque
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un tutor manual puede convertirse en cliente Ollama sin cambiar la rúbrica ni el registro de evidencia.
-
-![Arquitectura de un adaptador con validación, reintento acotado y modo manual](../../assets/diagramas/clases/B15C03.svg)
-
 ## Caso de apertura
 
 Construiste un tutor que entrega pistas para ejercicios de estadística llamando directamente a la API de un proveedor. Funciona. La llamada está en la misma función que carga la rúbrica, registra la evidencia del estudiante y calcula si hubo dominio.
@@ -28,6 +23,10 @@ Construiste un tutor que entrega pistas para ejercicios de estadística llamando
 Llega el semestre siguiente con tres noticias: la institución exige que ciertos cursos usen un modelo local (por ejemplo, servido con Ollama), el proveedor anunció el retiro de la versión que usabas y una sede rural quiere el mismo ejercicio sin ningún modelo, con una tutora humana leyendo una guía de pistas.
 
 Puedes copiar la función tres veces y editar cada copia, lo que se termina hoy y triplica cada corrección futura. O puedes separar lo que cambia de lo que no, lo que toma una semana. Y en esa separación hay una pregunta incómoda: ¿quién decide que una respuesta del modelo es aceptable para mostrársela a un estudiante? El caso es ficticio.
+
+> 💡 **Ejemplo breve.** Un tutor manual puede convertirse en cliente Ollama sin cambiar la rúbrica ni el registro de evidencia.
+
+![Arquitectura de un adaptador con validación, reintento acotado y modo manual](../../assets/diagramas/clases/B15C03.svg)
 
 ## Conceptos clave en detalle
 

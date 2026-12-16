@@ -16,11 +16,6 @@ Una analogía ayuda a formular preguntas, pero no prueba que dos fenómenos comp
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un modelo de colas ayuda a observar espera en servicios; los supuestos pueden no ajustarse a decisiones humanas.
-
-![Tres niveles de transferencia de la teoría de colas a un servicio de tesis, con lo que exige cada uno](../../assets/diagramas/clases/B12C02.svg)
-
 ## Caso de apertura
 
 Coordinas un servicio de retroalimentación sobre borradores de tesis. Los estudiantes se quejan: esperan semanas. Una ingeniera industrial te dice que es un problema de colas y que se resuelve en una tarde: mide llegadas, mide capacidad, aplica el modelo. Una docente con veinte años dirigiendo tesis te dice que eso es absurdo, porque un borrador no es un cliente en una ventanilla: vuelve tres veces, los estudiantes aceleran o frenan según cómo ven la fila y la profesora lee distinto cuando tiene cuarenta pendientes.
@@ -28,6 +23,10 @@ Coordinas un servicio de retroalimentación sobre borradores de tesis. Los estud
 Con cifras ficticias: la capacidad es de 15 revisiones por semana y llegan 12. La ingeniera propone aceptar dos más por semana, ya que «sobra capacidad». El modelo más simple que ella conoce predice que ese cambio, de 12 a 14, triplicaría el tiempo de espera. Y si la docente tiene razón sobre los reenvíos, podría ser peor aún.
 
 La decisión difícil no es elegir entre las dos personas. Es averiguar qué parte del modelo se traslada intacta, qué parte se traslada con supuestos que hay que comprobar y qué parte no se traslada. Rechazar la analogía entera desperdicia una advertencia valiosa; aceptarla entera importa conclusiones que nadie verificó en este lugar.
+
+> 💡 **Ejemplo breve.** Un modelo de colas ayuda a observar espera en servicios; los supuestos pueden no ajustarse a decisiones humanas.
+
+![Tres niveles de transferencia de la teoría de colas a un servicio de tesis, con lo que exige cada uno](../../assets/diagramas/clases/B12C02.svg)
 
 ## Conceptos clave en detalle
 

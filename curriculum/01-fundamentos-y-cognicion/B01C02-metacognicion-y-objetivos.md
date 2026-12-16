@@ -16,17 +16,16 @@ La metacognición es planificar, vigilar y adaptar el propio aprendizaje; la con
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Antes de consultar IA, intenta explicar un índice SQL y anota confianza; luego verifica con un plan de ejecución.
-
-![Confianza declarada en ocho ítems, coloreada según acierto o fallo](../../assets/diagramas/clases/B01C02.svg)
-
 ## Caso de apertura
 Faltan diez días para que una analista (caso ficticio) entregue un informe que exige escribir consultas SQL con funciones de ventana. Dispone de seis horas de estudio. Ha leído la documentación dos veces, ha seguido un tutorial y ha conversado con un asistente de IA que le resolvió cada duda al instante. Si le preguntas cuánto domina el tema, responde «un 85 %».
 
 Esa noche cierra todo e intenta escribir, en una hoja, la consulta que devuelve la segunda venta más reciente de cada cliente. No consigue empezar: reconoce `ROW_NUMBER` cuando lo ve, pero no recuerda qué va dentro de `OVER`, ni qué diferencia hay con `RANK` cuando hay empates.
 
 Tiene que decidir en qué gastar las seis horas. Si se fía del 85 %, las dedicará a temas «avanzados» y llegará al informe sin poder producir lo básico. Si se fía del bloqueo de esa noche, releerá todo desde el principio y gastará horas en cosas que sí sabe. Lo que necesita es un diagnóstico por componente, obtenido de lo que puede hacer y no de lo que siente, y barato: no puede invertir cuatro de sus seis horas en averiguar qué estudiar con las otras dos.
+
+> 💡 **Ejemplo breve.** Antes de consultar IA, intenta explicar un índice SQL y anota confianza; luego verifica con un plan de ejecución.
+
+![Confianza declarada en ocho ítems, coloreada según acierto o fallo](../../assets/diagramas/clases/B01C02.svg)
 
 ## Conceptos clave en detalle
 

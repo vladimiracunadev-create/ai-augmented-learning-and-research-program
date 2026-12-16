@@ -16,11 +16,6 @@ Una variable operacional tiene una regla de medición; una hipótesis relaciona 
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-¿La tutoría socrática reduce horas hasta 80 puntos sin disminuir retención a 30 días?
-
-![Cadena de operacionalización y regla de decisión con los números ficticios del ejemplo](../../assets/diagramas/clases/B04C01.svg)
-
 ## Caso de apertura
 
 Una coordinadora de un curso introductorio de estadística observa que quienes estudian con un tutor socrático dicen «entender mejor». Tiene un semestre, dos secciones y presupuesto para una sola comparación. El departamento le pide una respuesta antes de decidir si extiende la tutoría a todo el curso.
@@ -28,6 +23,10 @@ Una coordinadora de un curso introductorio de estadística observa que quienes e
 Su primera versión de la pregunta es «¿sirve la tutoría socrática?». Con esa redacción cualquier resultado le daría la razón: si suben las notas, sirve; si no suben pero la satisfacción es alta, sirve para motivar; si bajan, faltó tiempo de adaptación. La segunda versión es incómoda: «entre estudiantes de primera matrícula, ¿la tutoría socrática reduce las horas necesarias para obtener 80 puntos sobre 100 en la prueba B, sin que la puntuación en una prueba equivalente a los 30 días caiga más de 5 puntos respecto de la sección de comparación?».
 
 La decisión difícil está en lo que esa segunda versión deja fuera. Ya no habla de «entender», que era lo que a ella le interesaba. Si elige un indicador estrecho, podrá equivocarse de manera detectable; si conserva la palabra amplia, no podrá equivocarse nunca. Operacionalizar es pagar ese precio a sabiendas y escribir qué parte del concepto se perdió en el camino.
+
+> 💡 **Ejemplo breve.** ¿La tutoría socrática reduce horas hasta 80 puntos sin disminuir retención a 30 días?
+
+![Cadena de operacionalización y regla de decisión con los números ficticios del ejemplo](../../assets/diagramas/clases/B04C01.svg)
 
 ## Conceptos clave en detalle
 

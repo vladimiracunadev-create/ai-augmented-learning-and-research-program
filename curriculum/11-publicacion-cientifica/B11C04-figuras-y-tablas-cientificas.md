@@ -16,11 +16,6 @@ Una figura o una tabla científica es un argumento comprimido: selecciona qué c
 
 **En palabras sencillas:** si alguien recibe una foto de tu figura en el teléfono, sin el artículo, ¿entiende lo que muestra y no concluye algo falso? **Glosario:** codificación es la propiedad visual (posición, longitud, color) que representa un valor; leyenda o pie es el texto que hace autónomo al elemento; dispersión es cuánto varían los datos; incertidumbre es cuánto podría variar la estimación.
 
-## Caso introductorio
-Dos grupos de práctica tienen el mismo puntaje promedio. Un gráfico de dos barras sugiere que da igual cuál usar. Un gráfico con los puntos individuales muestra que en uno todos rondan el promedio y en el otro la mitad domina el contenido y la mitad no entendió nada.
-
-![Proceso para componer una figura: comparación, forma, datos visibles, pie autónomo y prueba con un lector](../../assets/diagramas/clases/B11C04.svg)
-
 ## Caso de apertura
 
 Debes presentar mañana a la jefatura de carrera los resultados de dos modalidades de ayudantía, con datos sintéticos en esta clase: diez estudiantes en cada una. Preparaste en un minuto un gráfico de barras: modalidad A, promedio 70; modalidad B, promedio 70. Conclusión evidente, «no hay diferencia», y por tanto se quedará la modalidad más barata, que es B.
@@ -28,6 +23,10 @@ Debes presentar mañana a la jefatura de carrera los resultados de dos modalidad
 Al abrir la tabla ves que en A todas las notas están entre 66 y 74, mientras que en B hay cinco estudiantes cerca de 45 y cinco cerca de 95. La decisión institucional que se iba a tomar sobre ese gráfico dejaría sin apoyo efectivo a la mitad de quienes usan B.
 
 La dificultad es real: la jefatura tiene cinco minutos, el gráfico de barras es el formato que espera y una figura más rica puede parecer una complicación. Tienes que decidir qué comparación debe sobrevivir a una mirada de diez segundos, qué puede ir a una tabla y qué debe decir el pie para que el elemento no mienta cuando alguien lo reenvíe sin ti.
+
+> 💡 **Ejemplo breve.** Dos grupos de práctica tienen el mismo puntaje promedio. Un gráfico de dos barras sugiere que da igual cuál usar. Un gráfico con los puntos individuales muestra que en uno todos rondan el promedio y en el otro la mitad domina el contenido y la mitad no entendió nada.
+
+![Proceso para componer una figura: comparación, forma, datos visibles, pie autónomo y prueba con un lector](../../assets/diagramas/clases/B11C04.svg)
 
 ## Conceptos clave en detalle
 

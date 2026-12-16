@@ -168,6 +168,9 @@ Evalúa de 0 a 4: comprensión conceptual, calidad de evidencia, aplicación, ra
 - Smith, Katz, Niemeyer y FORCE11 Software Citation Working Group (2016). *Software citation principles*. PeerJ Computer Science. [doi:10.7717/peerj-cs.86](https://doi.org/10.7717/peerj-cs.86) — Por qué se cita una versión concreta del software.
 - Gebru et al. (2021). *Datasheets for datasets*. Communications of the ACM. [doi:10.1145/3458723](https://doi.org/10.1145/3458723) — Preguntas para documentar un dataset; útil para el manifiesto.
 - Kratz y Strasser (2014). *Data publication consensus and controversies*. F1000Research. [doi:10.12688/f1000research.3979.3](https://doi.org/10.12688/f1000research.3979.3) — Qué significa publicar datos y qué se discute, incluidos los data papers.
+- arXiv. *Endorsement*. [Página oficial](https://info.arxiv.org/help/endorsement.html) — Cuándo se necesita aval para enviar y qué significa ese aval.
+- Zenodo. *Reserve a DOI*. [Página oficial](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/) — Cómo se obtiene un DOI para datos, código o documentos antes de publicar el depósito.
+- OSF. *Preprint moderation policies*. [Página oficial](https://help.osf.io/article/691-preprint-moderation-policies) — Qué revisa un servidor de preprints antes de hacer público un manuscrito.
 
 ## Para seguir
 
@@ -175,12 +178,6 @@ Evalúa de 0 a 4: comprensión conceptual, calidad de evidencia, aplicación, ra
 - [B21C03 — Archivos, buscadores e infraestructura](../21-ecosistema-mundial-de-publicacion-cientifica/B21C03-archivos-buscadores-e-infraestructura.md): dónde se deposita cada objeto y cómo se encuentra.
 - [B11C02 — Replicación y artefactos abiertos](../11-publicacion-cientifica/B11C02-replicacion-y-artefactos-abiertos.md): preparación de paquetes reproducibles.
 - [B29C02 — Licencias, derechos, privacidad y permisos](../29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C02-licencias-derechos-privacidad-y-permisos.md): profundiza en los bloqueos del manifiesto.
-
-## Lecturas y fuentes de partida
-
-- [arXiv, endorsement](https://info.arxiv.org/help/endorsement.html). Consulta la sección aplicable y registra su vigencia.
-- [Zenodo, Digital Object Identifier](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/). Consulta la sección aplicable y registra su vigencia.
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 6 del bloque | Siguiente ➡️ |

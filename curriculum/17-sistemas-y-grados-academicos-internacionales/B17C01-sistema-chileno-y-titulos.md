@@ -162,15 +162,12 @@ Evalúa de 0 a 4: comprensión conceptual, calidad de evidencia, aplicación, ra
 | Aplicación | Decide por prestigio | Decide por la condición exigida | Muestra qué documento adicional cambiaría la decisión |
 | Alcance | Generaliza a todo uso | Delimita uso y fecha | Señala cuándo corresponde consultar a una autoridad |
 
-## Lecturas y fuentes de partida
-
-- [Biblioteca del Congreso Nacional de Chile, DFL 2 de Educación, art. 54](https://www.bcn.cl/leychile/navegar?idNorma=1014974). Consulta la sección aplicable y registra su vigencia.
-- [European Higher Education Area, Qualification Frameworks](https://ehea.info/bologna-policy/qualification-frameworks/). Consulta la sección aplicable y registra su vigencia.
-
 ## Fuentes de apoyo
 
 - Subsecretaría de Educación Superior (s. f.). *Sitio oficial*. Ministerio de Educación de Chile. [educacionsuperior.mineduc.cl](https://educacionsuperior.mineduc.cl/) — Autoridad desde la cual rastrear normativa, instituciones y trámites vigentes; úsala para la columna «quién confiere».
 - Ministerio de Educación de Chile (s. f.). *Mi Futuro*. MINEDUC. [mifuturo.cl](https://www.mifuturo.cl/) — Portal público de información sobre instituciones y carreras; sirve para contrastar denominaciones en la matriz, no para probar un grado individual.
+- Biblioteca del Congreso Nacional de Chile. *DFL 2 de Educación, artículo 54*. [Texto oficial](https://www.bcn.cl/leychile/navegar?idNorma=1014974) — Definición legal de títulos y grados en Chile; comprueba la versión vigente.
+- Espacio Europeo de Educación Superior. *Qualification frameworks*. [Página oficial](https://ehea.info/bologna-policy/qualification-frameworks/) — Cómo se describen y comparan los ciclos de grado, magíster y doctorado.
 
 ## Para seguir
 

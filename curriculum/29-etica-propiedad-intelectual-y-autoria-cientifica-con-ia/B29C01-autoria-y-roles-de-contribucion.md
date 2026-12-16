@@ -152,17 +152,13 @@ Primero, hablar con L. M. en privado: puede haber un acuerdo o una razón para n
 - Brand, A., Allen, L., Altman, M., Hlava, M. y Scott, J. (2015). *Beyond authorship: attribution, contribution, collaboration, and credit*. Learned Publishing. [DOI](https://doi.org/10.1087/20150211) — Explica para qué se creó CRediT; lee la presentación de la taxonomía antes del ejemplo trabajado.
 - Allen, L., Scott, J., Brand, A., Hlava, M. y Altman, M. (2014). *Publishing: Credit where credit is due*. Nature. [DOI](https://doi.org/10.1038/508312a) — Texto breve sobre por qué la lista de firmas no basta para describir contribuciones; apoya la separación entre rol y autoría.
 - ICMJE (página vigente; comprueba la fecha). *Defining the Role of Authors and Contributors*. International Committee of Medical Journal Editors. [Página oficial](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) — Criterios de autoría y tratamiento de herramientas de IA; lee ambos apartados y contrástalos con la política de tu canal.
+- NISO. *CRediT, Contributor Role Taxonomy*. [Página oficial](https://credit.niso.org/) — Los catorce roles para declarar quién hizo qué.
 
 ## Para seguir
 
 - [B14C01 — Integridad, autoría y datos](../14-etica-seguridad-y-gobernanza/B14C01-integridad-autoria-y-datos.md).
 - [B29C03 — Fraude científico, conflicto y corrección](B29C03-fraude-cientifico-conflicto-y-correccion.md).
 - Plantillas de trabajo: [roles de contribución](../../templates/CONTRIBUTOR-ROLES.md) y [declaración de uso de IA](../../templates/AI-DISCLOSURE.md).
-
-## Lecturas y fuentes de partida
-
-- [NISO, Contributor Role Taxonomy](https://credit.niso.org/). Consulta la sección aplicable y registra su vigencia.
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |

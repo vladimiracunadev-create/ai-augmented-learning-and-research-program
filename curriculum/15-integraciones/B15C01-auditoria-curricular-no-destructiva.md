@@ -16,11 +16,6 @@ Un mapeo curricular relaciona módulos y competencias, identificando brechas ant
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un programa de IA ya cubre embeddings; se integra trazabilidad y evaluación avanzada sin duplicar fundamentos.
-
-![Matriz de mapeo de seis competencias con estado cubierta, parcial o ausente](../../assets/diagramas/clases/B15C01.svg)
-
 ## Caso de apertura
 
 Te encargan «agregar metodología de investigación» a una academia de ciencia de datos que ya tiene 48 clases, mantenidas por tres personas durante cuatro años. Con un asistente de IA podrías generar esta tarde doce clases nuevas sobre hipótesis, muestreo, validez y reproducibilidad. Se verían bien.
@@ -28,6 +23,10 @@ Te encargan «agregar metodología de investigación» a una academia de ciencia
 Antes de hacerlo abres el índice. Hay una clase 17 llamada «Validación cruzada», una 31 llamada «Experimentos A/B» y una 44 sobre notebooks reproducibles. Si creas tus doce clases, un estudiante leerá tres explicaciones distintas de lo mismo, con notación diferente, y los mantenedores heredarán el doble de material. Si, en cambio, das por cubierta la validez porque existe una clase con «validación» en el título, dejarás una brecha grande: validación cruzada y validez de un instrumento son cosas distintas.
 
 La decisión difícil es, competencia por competencia, reutilizar, ampliar o crear, con evidencia que un mantenedor pueda discutir antes de que se toque un solo archivo. El caso es ficticio.
+
+> 💡 **Ejemplo breve.** Un programa de IA ya cubre embeddings; se integra trazabilidad y evaluación avanzada sin duplicar fundamentos.
+
+![Matriz de mapeo de seis competencias con estado cubierta, parcial o ausente](../../assets/diagramas/clases/B15C01.svg)
 
 ## Conceptos clave en detalle
 

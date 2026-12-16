@@ -16,11 +16,6 @@ Un contrato de datos fija campos y semántica; el versionado permite evolución 
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un ID de lección no debe cambiar al renombrar el archivo; una nueva competencia necesita un nuevo identificador.
-
-![Cambios compatibles e incompatibles en un contrato de datos de evidencias](../../assets/diagramas/clases/B15C02.svg)
-
 ## Caso de apertura
 
 Un equipo exporta cada noche las evidencias de aprendizaje de su curso a un panel que usan los tutores. Cada registro tiene un campo `score` de 0 a 100. Alguien, ordenando el código, decide que es más limpio expresarlo de 0 a 1. Cambia una línea, las pruebas pasan y el archivo sigue siendo JSON válido con los mismos campos.
@@ -28,6 +23,10 @@ Un equipo exporta cada noche las evidencias de aprendizaje de su curso a un pane
 A la mañana siguiente, el panel marca a los 60 estudiantes «en riesgo»: su regla era alertar bajo 50. Tres tutores escribieron a familias antes de que alguien notara el problema.
 
 Nadie borró nada y ningún programa se cayó. Esa es la clase de ruptura difícil: la que conserva la forma y cambia el significado. La decisión que este caso obliga a tomar es qué promete exactamente un productor de datos, cómo se enteran sus consumidores de que la promesa cambió y qué prueba habría detenido ese cambio el día anterior. El caso es ficticio.
+
+> 💡 **Ejemplo breve.** Un ID de lección no debe cambiar al renombrar el archivo; una nueva competencia necesita un nuevo identificador.
+
+![Cambios compatibles e incompatibles en un contrato de datos de evidencias](../../assets/diagramas/clases/B15C02.svg)
 
 ## Conceptos clave en detalle
 

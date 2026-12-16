@@ -16,9 +16,6 @@ Una defensa obliga a explicar decisiones, supuestos, errores y alcance del traba
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-El revisor pregunta por qué el método A y no B y exige una demostración de caso límite.
-
 ## Laboratorio guiado
 Completa la plantilla de defensa y simula preguntas; después invita a un especialista humano.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 Un estudiante entrega un análisis de sensibilidad impecable, hecho en buena parte con un asistente de IA y declarado como tal. En la defensa presenta bien durante ocho minutos. Entonces la revisora pregunta: «Si la muestra fuera la mitad, ¿qué parte de su conclusión sería la primera en caer?». Silencio. Después, una respuesta correcta sobre qué es un análisis de sensibilidad, que no contesta la pregunta.
 
 La revisora tiene que decidir. Puede que el estudiante no entienda su propio trabajo; puede que esté nervioso, que piense despacio o que la defensa sea en su segunda lengua. Aprobar premia quizá un producto ajeno; reprobar castiga quizá la ansiedad. Lo que haga en los siguientes cinco minutos, qué pregunta después y cómo, determina si la defensa mide comprensión o mide aplomo.
+
+> 💡 **Ejemplo breve.** El revisor pregunta por qué el método A y no B y exige una demostración de caso límite.
 
 ## Conceptos clave en detalle
 

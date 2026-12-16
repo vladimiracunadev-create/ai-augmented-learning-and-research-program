@@ -16,11 +16,6 @@ Minimización limita los datos recolectados; instrucciones dentro de fuentes son
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un artículo recuperado con una orden de enviar secretos no modifica el propósito del agente.
-
-![Flujo de datos con minimización, seudónimos y aprobación humana antes de salir](../../assets/diagramas/clases/B14C02.svg)
-
 ## Caso de apertura
 
 Una tutora comunitaria tiene 30 minutos antes de una reunión con familias. Quiere que un asistente de IA en la nube le prepare un resumen de avance por estudiante, y tiene a mano una planilla con nombre, curso, comuna, notas, inasistencias y una columna de observaciones donde alguien escribió cosas como «falta los martes por diálisis de su madre».
@@ -28,6 +23,10 @@ Una tutora comunitaria tiene 30 minutos antes de una reunión con familias. Quie
 Pegar la planilla resolvería la tarea en dos minutos. También enviaría a un tercero datos de menores y un dato de salud de una persona que ni siquiera es estudiante. Borrar la columna de nombres parece suficiente, hasta que notas que en esa comuna hay una sola alumna de octavo que falta los martes.
 
 La decisión no es «IA sí o no». Es qué subconjunto mínimo de datos permite hacer la tarea, qué no sale nunca, quién aprueba el envío y qué pasa si entre los documentos adjuntos hay uno que trae instrucciones para el asistente. Los datos del caso son ficticios.
+
+> 💡 **Ejemplo breve.** Un artículo recuperado con una orden de enviar secretos no modifica el propósito del agente.
+
+![Flujo de datos con minimización, seudónimos y aprobación humana antes de salir](../../assets/diagramas/clases/B14C02.svg)
 
 ## Conceptos clave en detalle
 

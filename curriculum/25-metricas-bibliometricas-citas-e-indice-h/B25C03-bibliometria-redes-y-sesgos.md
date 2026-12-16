@@ -206,6 +206,8 @@ Cinco bloques. Pregunta que sí se responde: qué grupos han publicado conjuntam
 - Newman, M. E. J. (2001). *The structure of scientific collaboration networks*. Proceedings of the National Academy of Sciences. [DOI](https://doi.org/10.1073/pnas.98.2.404) — Sostiene la construcción y lectura de redes de coautoría; lee cómo define nodos y enlaces.
 - Small, H. (1973). *Co-citation in the scientific literature: A new measure of the relationship between two documents*. Journal of the American Society for Information Science. [DOI](https://doi.org/10.1002/asi.4630240406) — Definición original de cocitación y su contraste con el acoplamiento bibliográfico.
 - Mongeon, P., y Paul-Hus, A. (2015). *The journal coverage of Web of Science and Scopus: a comparative analysis*. Scientometrics. [DOI](https://doi.org/10.1007/s11192-015-1765-5) — Sostiene la advertencia sobre cobertura; lee diferencias por país e idioma.
+- ORCID. *What is an ORCID iD and how do I use it?*. [Página oficial](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it) — Qué es el identificador y cómo se usa.
+- DORA. *San Francisco Declaration on Research Assessment*. [Texto oficial](https://sfdora.org/read/) — Recomendaciones para no evaluar personas ni artículos por el factor de impacto de la revista.
 
 ## Para seguir
 
@@ -213,11 +215,6 @@ Cinco bloques. Pregunta que sí se responde: qué grupos han publicado conjuntam
 - [B25C04 — Manipulación de métricas](B25C04-manipulacion-de-metricas.md): redes aplicadas a buscar anillos de citas, con sus límites.
 - [B22C01 — ORCID, DOI y afiliación](../22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md): identificadores para desambiguar.
 - [Solución orientativa de esta clase](../../solutions/B25C03.md): ábrela solo después de tu intento.
-
-## Lecturas y fuentes de partida
-
-- [ORCID, What is an ORCID iD?](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it). Consulta la sección aplicable y registra su vigencia.
-- [San Francisco Declaration on Research Assessment](https://sfdora.org/read/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 4 del bloque | Siguiente ➡️ |

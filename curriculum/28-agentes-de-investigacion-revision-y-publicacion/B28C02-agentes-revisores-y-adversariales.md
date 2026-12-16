@@ -199,11 +199,6 @@ Severidad: bloqueante. Evidencia: sección de procedimiento donde consta la asig
 - [B28C03 — Seguridad y publicación supervisada](B28C03-seguridad-y-publicacion-supervisada.md): qué permisos no debe tener nunca un revisor.
 - [B29C03 — Fraude científico, conflicto y corrección](../29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C03-fraude-cientifico-conflicto-y-correccion.md): cuando el hallazgo deja de ser un error y hay que escalarlo.
 
-## Lecturas y fuentes de partida
-
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
-
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 4 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|

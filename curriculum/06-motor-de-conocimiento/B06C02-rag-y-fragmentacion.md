@@ -16,11 +16,6 @@ RAG recupera documentos relevantes antes de generar una respuesta; un embedding 
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un fragmento con ID y sección permite localizar el contexto cuando una respuesta cita la clase.
-
-![Tabla de cuatro consultas sintéticas con sus tres pasajes recuperados, los relevantes resaltados y las métricas resultantes](../../assets/diagramas/clases/B06C02.svg)
-
 ## Caso de apertura
 
 Un equipo monta un asistente sobre el reglamento de prácticas de su facultad. En la demostración alguien pregunta: «¿puedo convalidar las prácticas con experiencia laboral?». El asistente responde que sí y cita el reglamento. La cita existe. Lo que no llegó al modelo fue el párrafo siguiente, que empieza por «No obstante, quedan excluidos…», porque el fragmentador cortaba cada 500 caracteres.
@@ -28,6 +23,10 @@ Un equipo monta un asistente sobre el reglamento de prácticas de su facultad. E
 El lanzamiento está previsto para la semana que viene. Hay tres propuestas sobre la mesa: cambiar a un modelo más potente, añadir una base de datos vectorial o detenerse a construir veinte preguntas con los pasajes correctos marcados a mano. Las dos primeras son más vistosas. Ninguna permite saber si el problema quedará resuelto.
 
 El fallo ocurrió antes de generar una sola palabra: la evidencia necesaria no estaba en el contexto. Por eso la clase empieza por la recuperación y por cómo evaluarla, y deja los vectores para después.
+
+> 💡 **Ejemplo breve.** Un fragmento con ID y sección permite localizar el contexto cuando una respuesta cita la clase.
+
+![Tabla de cuatro consultas sintéticas con sus tres pasajes recuperados, los relevantes resaltados y las métricas resultantes](../../assets/diagramas/clases/B06C02.svg)
 
 ## Conceptos clave en detalle
 

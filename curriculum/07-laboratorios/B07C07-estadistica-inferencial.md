@@ -16,9 +16,6 @@ La inferencia estadística usa una muestra para decir algo, con incertidumbre de
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un grupo que estudió con pistas obtuvo 5 puntos más que otro. Dos grupos formados al azar casi nunca empatan, incluso si la intervención no hace nada: la pregunta es cuánto pesa esa diferencia.
-
 ## Laboratorio guiado
 Predice si el intervalo del ejemplo incluirá el cero, ejecuta el script y repítelo con otra semilla.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 Un equipo docente asignó al azar a 30 estudiantes: 15 practicaron como siempre y 15 con un asistente de IA que da pistas. En la prueba final, sin IA, promediaron 71,3 y 76,3 puntos, con p = 0,09 (datos ficticios).
 
 Un informe dice: «No hubo diferencia significativa, el asistente no sirve». Otro: «Hay 91% de probabilidad de que funcione». Los dos se equivocan. El primero convierte la falta de evidencia fuerte en evidencia de ausencia; el segundo le atribuye al valor p algo que no calcula. Para decidir si ampliar, adoptar o abandonar hace falta saber qué diferencias son compatibles con lo observado y si importarían en el aula.
+
+> 💡 **Ejemplo breve.** Un grupo que estudió con pistas obtuvo 5 puntos más que otro. Dos grupos formados al azar casi nunca empatan, incluso si la intervención no hace nada: la pregunta es cuánto pesa esa diferencia.
 
 ## Conceptos clave en detalle
 

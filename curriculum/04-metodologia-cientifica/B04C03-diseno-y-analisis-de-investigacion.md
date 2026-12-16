@@ -16,11 +16,6 @@ Un diseño descriptivo caracteriza; uno experimental busca estimar efectos con c
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Entrevistas sobre frustración responden preguntas distintas a un ensayo de rendimiento.
-
-![Barras de aprobación por grupo: la diferencia bruta de 35 puntos baja a 5 al estratificar (datos sintéticos)](../../assets/diagramas/clases/B04C03.svg)
-
 ## Caso de apertura
 
 Una plataforma ofrece tutoría con IA de uso voluntario. Al cierre del semestre, el 80 % de quienes la usaron aprobó el examen frente al 45 % de quienes no la usaron. La dirección quiere anunciar que la tutoría sube la aprobación en 35 puntos y hacerla obligatoria.
@@ -28,6 +23,10 @@ Una plataforma ofrece tutoría con IA de uso voluntario. Al cierre del semestre,
 La investigadora encargada tiene tres opciones. Puede reportar la diferencia tal cual: es rápida y es verdadera como descripción. Puede ajustar por el rendimiento previo, que sí está registrado, sabiendo que no tiene la motivación ni las horas de trabajo remunerado de cada estudiante. O puede proponer un diseño nuevo, asignando al azar el orden de acceso el semestre siguiente, lo que retrasa la decisión seis meses y plantea una cuestión ética sobre quién espera.
 
 Ninguna opción domina. La elección depende de qué afirmación se quiere sostener: «quienes la usan aprueban más» no necesita experimento; «obligar a usarla hará aprobar más» sí necesita algo que separe la herramienta de las personas que eligieron usarla. El diseño se escoge después de escribir la frase que se quiere poder decir al final.
+
+> 💡 **Ejemplo breve.** Entrevistas sobre frustración responden preguntas distintas a un ensayo de rendimiento.
+
+![Barras de aprobación por grupo: la diferencia bruta de 35 puntos baja a 5 al estratificar (datos sintéticos)](../../assets/diagramas/clases/B04C03.svg)
 
 ## Conceptos clave en detalle
 

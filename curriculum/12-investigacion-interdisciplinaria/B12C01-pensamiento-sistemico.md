@@ -16,11 +16,6 @@ Un sistema contiene componentes relacionados; un bucle de retroalimentación pue
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Más práctica puede aumentar dominio, pero frustración y fatiga pueden alterar el tiempo efectivo.
-
-![Trayectorias del puntaje con la misma regla de ajuste, sin demora y con dos semanas de demora](../../assets/diagramas/clases/B12C01.svg)
-
 ## Caso de apertura
 
 Una estudiante prepara un examen de certificación y se ha fijado una meta: rendir 70 puntos en los simulacros semanales (números ficticios). Parte en 50. Su regla es sensata: cada semana añade o quita estudio en proporción a lo que le falta o le sobra. El problema es que los resultados de los simulacros le llegan con dos semanas de atraso.
@@ -28,6 +23,10 @@ Una estudiante prepara un examen de certificación y se ha fijado una meta: rend
 Ve 50 y aprieta. Sigue viendo 50 y aprieta más, porque el esfuerzo de la semana anterior todavía no aparece en el dato. Cuando por fin le llega la noticia de que alcanzó la meta, ya se pasó largamente, está agotada y decide aflojar. Dos semanas después recibe un resultado que la alarma y vuelve a apretar. Su tutora concluye que le falta constancia.
 
 La decisión difícil es de diagnóstico. Si el problema es la persona, la intervención es motivarla o disciplinarla. Si el problema es la estructura, una regla razonable actuando sobre información retrasada, motivarla empeorará la oscilación, y la intervención correcta es acortar la demora o corregir con menos fuerza. Ambas historias producen la misma curva vista desde fuera. El pensamiento sistémico sirve para formular la segunda hipótesis con suficiente precisión como para poder equivocarse.
+
+> 💡 **Ejemplo breve.** Más práctica puede aumentar dominio, pero frustración y fatiga pueden alterar el tiempo efectivo.
+
+![Trayectorias del puntaje con la misma regla de ajuste, sin demora y con dos semanas de demora](../../assets/diagramas/clases/B12C01.svg)
 
 ## Conceptos clave en detalle
 

@@ -16,11 +16,6 @@ Una revisión organiza qué se conoce, cómo se estudió y qué problemas quedan
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Dos estudios pueden discrepar porque usan instrumentos o poblaciones diferentes; no se resuelve contando votos.
-
-![Embudo de revisión: de 420 registros a 9 estudios incluidos, con las exclusiones de cada etapa](../../assets/diagramas/clases/B04C02.svg)
-
 ## Caso de apertura
 
 Un estudiante de posgrado quiere proponer un estudio sobre retroalimentación generada por IA en cursos de programación. Ha pedido a un asistente «un resumen del estado del arte» y recibió cuatro párrafos fluidos que terminan con la frase habitual: faltan estudios longitudinales. Su directora le hace tres preguntas: ¿qué buscaste?, ¿qué descartaste y por qué?, ¿qué estudio concreto te haría retirar la palabra «faltan»?
@@ -28,6 +23,10 @@ Un estudiante de posgrado quiere proponer un estudio sobre retroalimentación ge
 No puede contestar ninguna. Tiene dos semanas antes de entregar el anteproyecto y dos caminos. El primero es pulir los cuatro párrafos y añadirles citas que los respalden, es decir, buscar literatura para una conclusión ya escrita. El segundo es tirar el texto, escribir un protocolo de búsqueda y aceptar que la brecha puede no existir, con lo que perdería su tema.
 
 El segundo camino es más caro ahora y más barato después: descubrir en la defensa que la «brecha» fue cubierta por tres artículos con otro vocabulario cuesta un año. La clase trata de cómo producir una afirmación de ausencia que otra persona pueda auditar.
+
+> 💡 **Ejemplo breve.** Dos estudios pueden discrepar porque usan instrumentos o poblaciones diferentes; no se resuelve contando votos.
+
+![Embudo de revisión: de 420 registros a 9 estudios incluidos, con las exclusiones de cada etapa](../../assets/diagramas/clases/B04C02.svg)
 
 ## Conceptos clave en detalle
 

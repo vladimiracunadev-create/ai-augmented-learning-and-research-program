@@ -165,16 +165,13 @@ Una versión: «En 120 ejercicios de un conjunto público de problemas con prueb
 | Identidad y firma | Credenciales ambiguas | Afiliación veraz | Declaraciones completas de financiamiento, IA y materiales |
 | Rendición de cuentas | Solo un PDF | Materiales disponibles | Revisor externo y política de correcciones |
 
-## Lecturas y fuentes de partida
-
-- [ORCID, What is an ORCID iD?](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it). Consulta la sección aplicable y registra su vigencia.
-- [Biblioteca del Congreso Nacional de Chile, DFL 2 de Educación, art. 54](https://www.bcn.cl/leychile/navegar?idNorma=1014974). Consulta la sección aplicable y registra su vigencia.
-
 ## Fuentes de apoyo
 
 - Haak, L. L., Fenner, M., Paglione, L., Pentz, E. y Ratner, H. (2012). *ORCID: a system to uniquely identify researchers*. Learned Publishing. [doi:10.1087/20120404](https://doi.org/10.1087/20120404) — Sostiene qué problema de identificación resuelve ORCID; lee motivación y alcance.
 - ORCID (s. f.). *What is ORCID?* [info.orcid.org](https://info.orcid.org/what-is-orcid/) — Descripción oficial y vigente del servicio; úsala antes de crear o citar un registro.
 - ALLEA (s. f.). *The European Code of Conduct for Research Integrity*. All European Academies. [allea.org](https://allea.org/code-of-conduct/) — Sostiene las obligaciones de integridad que no dependen de tener afiliación; lee principios y buenas prácticas.
+- ORCID. *What is an ORCID iD and how do I use it?*. [Página oficial](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it) — Qué es el identificador y cómo se usa.
+- Biblioteca del Congreso Nacional de Chile. *DFL 2 de Educación, artículo 54*. [Texto oficial](https://www.bcn.cl/leychile/navegar?idNorma=1014974) — Definición legal de títulos y grados en Chile; comprueba la versión vigente.
 
 ## Para seguir
 

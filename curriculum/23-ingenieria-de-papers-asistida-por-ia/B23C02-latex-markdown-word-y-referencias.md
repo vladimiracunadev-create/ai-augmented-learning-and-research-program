@@ -203,11 +203,6 @@ Fuente canónica en Markdown o LaTeX dentro del repositorio; la tabla 2 la gener
 - [B22C01 — ORCID, DOI y afiliación](../22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md): qué identifica un DOI y qué no.
 - [Solución orientativa de esta clase](../../solutions/B23C02.md): ábrela solo después de tu intento.
 
-## Lecturas y fuentes de partida
-
-- [Zenodo, Digital Object Identifier](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/). Consulta la sección aplicable y registra su vigencia.
-- [ORCID, What is an ORCID iD?](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it). Consulta la sección aplicable y registra su vigencia.
-
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|

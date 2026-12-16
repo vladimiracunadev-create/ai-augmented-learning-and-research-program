@@ -169,17 +169,13 @@ X = 3,2; Y = 3,4; Z = 3,2. Gana Y. Para el empate X-Y con peso de audiencia w: 4
 - Bourne, Polka, Vale y Kiley (2017). *Ten simple rules to consider regarding preprint submission*. PLOS Computational Biology. [doi:10.1371/journal.pcbi.1005473](https://doi.org/10.1371/journal.pcbi.1005473) — Decisiones previas al envío; úsalo junto a tu matriz.
 - Sarabipour et al. (2019). *On the value of preprints: An early career researcher perspective*. PLOS Biology. [doi:10.1371/journal.pbio.3000151](https://doi.org/10.1371/journal.pbio.3000151) — Beneficios y preocupaciones desde investigadores en etapa temprana.
 - arXiv. *Endorsement*. [Página oficial](https://info.arxiv.org/help/endorsement.html) — Política de aval; consulta la versión vigente antes de planificar un envío.
+- OSF. *Preprint moderation policies*. [Página oficial](https://help.osf.io/article/691-preprint-moderation-policies) — Qué revisa un servidor de preprints antes de hacer público un manuscrito.
 
 ## Para seguir
 
 - [B21C02 — Revistas, editoriales, congresos e índices](B21C02-revistas-editoriales-congresos-e-indices.md): qué cambia cuando el destino tiene evaluación editorial.
 - [B21C04 — Revistas y congresos depredadores](B21C04-revistas-y-congresos-depredadores.md): verificación de un canal antes de enviar o pagar.
 - [B20C03 — Preprints, informes, datos y software](../20-tipologia-de-articulos-tesis-y-publicaciones/B20C03-preprints-informes-datos-y-software.md): los objetos que acompañan al preprint.
-
-## Lecturas y fuentes de partida
-
-- [arXiv, endorsement](https://info.arxiv.org/help/endorsement.html). Consulta la sección aplicable y registra su vigencia.
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |

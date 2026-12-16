@@ -159,17 +159,13 @@ Ejemplo. Viabilidad: si al 31 de mayo hay menos de 12 entrevistas con consentimi
 
 - Franco, A., Malhotra, N. y Simonovits, G. (2014). *Publication bias in the social sciences: Unlocking the file drawer*. Science. [DOI](https://doi.org/10.1126/science.1255484) — Sostiene la sección sobre resultados nulos; lee cómo se conoció el conjunto inicial de estudios.
 - Hicks, D., Wouters, P., Waltman, L., de Rijcke, S. y Rafols, I. (2015). *Bibliometrics: The Leiden Manifesto for research metrics*. Nature. [DOI](https://doi.org/10.1038/520429a) — Sostiene que los indicadores apoyan y no sustituyen el juicio; lee los diez principios.
+- DORA. *San Francisco Declaration on Research Assessment*. [Texto oficial](https://sfdora.org/read/) — Recomendaciones para no evaluar personas ni artículos por el factor de impacto de la revista.
 
 ## Para seguir
 
 - [B19C02 — Recursos, tiempo y costo de investigación](../19-investigacion-cientifica-independiente/B19C02-recursos-tiempo-y-costo-de-investigacion.md): presupuesto detallado de una línea propia.
 - [B22C03 — Ciencia como trayectoria acumulativa](../22-identidad-reputacion-y-trayectoria-cientifica/B22C03-ciencia-como-trayectoria-acumulativa.md): cómo se encadenan trabajos en años.
 - [B25C02 — Evaluación responsable y métricas editoriales](../25-metricas-bibliometricas-citas-e-indice-h/B25C02-evaluacion-responsable-y-metricas-editoriales.md): el problema de los indicadores a escala institucional.
-
-## Lecturas y fuentes de partida
-
-- [San Francisco Declaration on Research Assessment](https://sfdora.org/read/). Consulta la sección aplicable y registra su vigencia.
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 3 del bloque | Siguiente ➡️ |

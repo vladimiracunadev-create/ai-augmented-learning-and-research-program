@@ -207,17 +207,13 @@ Una respuesta defendible usa un solo asistente o ninguno. Pasos: una persona loc
 
 - Kleinberg, J. y Raghavan, M. (2021). *Algorithmic monoculture and social welfare*. PNAS. [doi:10.1073/pnas.2018340118](https://doi.org/10.1073/pnas.2018340118) — Sostiene la preocupación por decisores que comparten algoritmo; leer el planteamiento del modelo.
 - Wang, L. et al. (2024). *A survey on large language model based autonomous agents*. Frontiers of Computer Science. [doi:10.1007/s11704-024-40231-1](https://doi.org/10.1007/s11704-024-40231-1) — Panorama de arquitecturas de agentes; leer construcción de agentes y evaluación.
+- UNESCO. *Guidance for generative AI in education and research*. [Página oficial](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research) — Orientaciones sobre el uso de IA generativa en docencia e investigación.
 
 ## Para seguir
 
 - [B28C02 — Agentes revisores y adversariales](B28C02-agentes-revisores-y-adversariales.md): qué se le pide al paso de crítica y cómo se prioriza lo que encuentra.
 - [B28C03 — Seguridad y publicación supervisada](B28C03-seguridad-y-publicacion-supervisada.md): la columna de permisos, desarrollada.
 - [B27C02 — Laboratorio de citas y fuentes verificables](../27-laboratorio-autonomo-de-produccion-cientifica/B27C02-laboratorio-de-citas-y-fuentes-verificables.md): el registro que materializa el estado `pending`.
-
-## Lecturas y fuentes de partida
-
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |

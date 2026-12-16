@@ -190,17 +190,14 @@ Detiene. Razones: `verified: true` solo dice que el contenido coincide con un ma
 
 - Wilkinson, M. D. et al. (2016). *The FAIR Guiding Principles for scientific data management and stewardship*. Scientific Data. [doi:10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18) — Sostiene qué hace reutilizable un depósito; leer la tabla de principios.
 - Stodden, V. et al. (2016). *Enhancing reproducibility for computational methods*. Science. [doi:10.1126/science.aah6168](https://doi.org/10.1126/science.aah6168) — Recomendaciones sobre compartir datos, código y flujos; leer las recomendaciones para acompañar publicaciones.
+- Zenodo. *Reserve a DOI*. [Página oficial](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/) — Cómo se obtiene un DOI para datos, código o documentos antes de publicar el depósito.
+- arXiv. *Endorsement*. [Página oficial](https://info.arxiv.org/help/endorsement.html) — Cuándo se necesita aval para enviar y qué significa ese aval.
 
 ## Para seguir
 
 - [B27C02 — Laboratorio de citas y fuentes verificables](B27C02-laboratorio-de-citas-y-fuentes-verificables.md): la auditoría que debe estar cerrada antes de empaquetar.
 - [B28C03 — Seguridad y publicación supervisada](../28-agentes-de-investigacion-revision-y-publicacion/B28C03-seguridad-y-publicacion-supervisada.md): la misma puerta cuando quien prepara el paquete es un agente.
 - [B29C02 — Licencias, derechos, privacidad y permisos](../29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C02-licencias-derechos-privacidad-y-permisos.md): desarrollo de derechos y datos personales.
-
-## Lecturas y fuentes de partida
-
-- [Zenodo, Digital Object Identifier](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/). Consulta la sección aplicable y registra su vigencia.
-- [arXiv, endorsement](https://info.arxiv.org/help/endorsement.html). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 5 del bloque | Siguiente ➡️ |

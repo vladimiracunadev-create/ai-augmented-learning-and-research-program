@@ -16,11 +16,6 @@ Quien lee un artículo decide su ritmo; quien escucha una ponencia depende del t
 
 **En palabras sencillas:** un póster es una conversación con apoyo visual y una ponencia es un recorrido guiado. **Glosario:** convocatoria es el documento que invita a enviar trabajos y fija las condiciones; resumen de envío es el texto breve con que se evalúa si tu trabajo entra; actas son la publicación que recoge lo presentado, si existe; moderación es quien controla tiempos y turnos de palabra.
 
-## Caso introductorio
-Dos personas presentan estudios parecidos. A la primera se le acaban los diez minutos en la diapositiva 13 de 24, sin haber dicho qué encontró. La segunda dice el resultado en el primer minuto, termina a los nueve y medio y recibe una pregunta que le cambia el siguiente estudio.
-
-![Un mismo estudio convertido en un póster de cuatro zonas y en una ponencia de diez minutos dividida en cinco tramos y un margen, con el mismo mensaje central en ambos](../../assets/diagramas/clases/B11C06.svg)
-
 ## Caso de apertura
 
 Retomas el estudio de [B11C05](B11C05-resultados-nulos-y-negativos.md): un tutor con IA para álgebra, con datos sintéticos, una diferencia de 3 puntos sobre 100 y un intervalo de confianza del 95 % de −9 a 15. El resultado no es concluyente.
@@ -28,6 +23,10 @@ Retomas el estudio de [B11C05](B11C05-resultados-nulos-y-negativos.md): un tutor
 Unas jornadas ficticias de investigación educativa aceptan resúmenes de 250 palabras, para póster A0 o para ponencia de 10 minutos más 5 de preguntas. Alguien de tu equipo propone enviarlo con el título «Un tutor con IA mejora el aprendizaje del álgebra», porque «con “no concluyente” no nos aceptan». Otra persona prefiere no presentar nada hasta tener un efecto.
 
 La primera salida compra la aceptación con una afirmación falsa. La segunda desperdicia el lugar donde alguien podría ayudarte a diseñar el estudio que resuelva la duda. Lo difícil es hacer interesante lo que de verdad hay: una pregunta, una estimación imprecisa y un plan.
+
+> 💡 **Ejemplo breve.** Dos personas presentan estudios parecidos. A la primera se le acaban los diez minutos en la diapositiva 13 de 24, sin haber dicho qué encontró. La segunda dice el resultado en el primer minuto, termina a los nueve y medio y recibe una pregunta que le cambia el siguiente estudio.
+
+![Un mismo estudio convertido en un póster de cuatro zonas y en una ponencia de diez minutos dividida en cinco tramos y un margen, con el mismo mensaje central en ambos](../../assets/diagramas/clases/B11C06.svg)
 
 ## Conceptos clave en detalle
 

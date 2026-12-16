@@ -182,6 +182,7 @@ Caso 1, claramente investigación: se aplica regresión logística estándar a u
 - Brand, A., Allen, L., Altman, M., Hlava, M., y Scott, J. (2015). *Beyond authorship: attribution, contribution, collaboration, and credit*. Learned Publishing. [DOI](https://doi.org/10.1087/20150211) — Sostiene describir roles de contribución sin convertirlos en rangos.
 - Wang, J., Veugelers, R., y Stephan, P. (2017). *Bias against novelty in science: A cautionary tale for users of bibliometric indicators*. Research Policy. [DOI](https://doi.org/10.1016/j.respol.2017.06.006) — Sostiene la cautela con cortes tempranos por citas en trabajos novedosos; lee resultados sobre rezago.
 - Park, M., Leahey, E., y Funk, R. J. (2023). *Papers and patents are becoming less disruptive over time*. Nature. [DOI](https://doi.org/10.1038/s41586-022-05543-x) — Ejemplo de índice de disrupción usado sobre grandes agregados; lee métodos antes de aplicarlo a casos individuales.
+- DORA. *San Francisco Declaration on Research Assessment*. [Texto oficial](https://sfdora.org/read/) — Recomendaciones para no evaluar personas ni artículos por el factor de impacto de la revista.
 
 ## Para seguir
 
@@ -189,11 +190,6 @@ Caso 1, claramente investigación: se aplica regresión logística estándar a u
 - [B25C02 — Evaluación responsable y métricas editoriales](../25-metricas-bibliometricas-citas-e-indice-h/B25C02-evaluacion-responsable-y-metricas-editoriales.md): por qué los indicadores no asignan niveles.
 - [B26C03 — Escenarios de evolución del doctorado](../26-metaciencia-y-transformacion-del-sistema-academico/B26C03-escenarios-de-evolucion-del-doctorado.md): la discusión institucional de fondo.
 - [Solución orientativa de esta clase](../../solutions/B24C03.md): ábrela solo después de tu intento.
-
-## Lecturas y fuentes de partida
-
-- [European Higher Education Area, Qualification Frameworks](https://ehea.info/bologna-policy/qualification-frameworks/). Consulta la sección aplicable y registra su vigencia.
-- [San Francisco Declaration on Research Assessment](https://sfdora.org/read/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 3 del bloque | Siguiente ➡️ |

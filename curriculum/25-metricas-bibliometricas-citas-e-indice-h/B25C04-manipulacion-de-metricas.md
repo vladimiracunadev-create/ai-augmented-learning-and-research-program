@@ -177,6 +177,7 @@ Primero se describe: la reciprocidad A-B equivale a 18 % y 17 % de las citas emi
 - Delgado López-Cózar, E., Robinson-García, N., y Torres-Salinas, D. (2013). *The Google Scholar experiment: How to index false papers and manipulate bibliometric indicators*. Journal of the Association for Information Science and Technology. [DOI](https://doi.org/10.1002/asi.23056) — Demostración experimental de manipulación mediante documentos falsos.
 - Fire, M., y Guestrin, C. (2019). *Over-optimization of academic publishing metrics: observing Goodhart's Law in action*. GigaScience. [DOI](https://doi.org/10.1093/gigascience/giz053) — Contexto empírico sobre optimización de métricas; lee métodos y limitaciones.
 - Ioannidis, J. P. A., Baas, J., Klavans, R., y Boyack, K. W. (2019). *A standardized citation metrics author database annotated for scientific field*. PLOS Biology. [DOI](https://doi.org/10.1371/journal.pbio.3000384) — Ejemplo de indicadores de autor con tratamiento explícito de autocitas y campo.
+- DORA. *San Francisco Declaration on Research Assessment*. [Texto oficial](https://sfdora.org/read/) — Recomendaciones para no evaluar personas ni artículos por el factor de impacto de la revista.
 
 ## Para seguir
 
@@ -184,10 +185,6 @@ Primero se describe: la reciprocidad A-B equivale a 18 % y 17 % de las citas emi
 - [B25C02 — Evaluación responsable y métricas editoriales](B25C02-evaluacion-responsable-y-metricas-editoriales.md): cómo diseñar decisiones que premien menos la manipulación.
 - [B25C03 — Bibliometría, redes y sesgos](B25C03-bibliometria-redes-y-sesgos.md): las herramientas de red y sus trampas.
 - [Solución orientativa de esta clase](../../solutions/B25C04.md): ábrela solo después de tu intento.
-
-## Lecturas y fuentes de partida
-
-- [San Francisco Declaration on Research Assessment](https://sfdora.org/read/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 4 de 4 del bloque | Siguiente ➡️ |

@@ -178,6 +178,7 @@ Estructura posible: 5 minutos de exposición sin diapositivas generadas; 7 minut
 - Gulikers, J. T. M., Bastiaens, T. J., y Kirschner, P. A. (2004). *A five-dimensional framework for authentic assessment*. Educational Technology Research and Development. [DOI](https://doi.org/10.1007/BF02504676) — Sostiene el concepto de evaluación auténtica; lee el modelo de cinco dimensiones.
 - Jonsson, A., y Svingby, G. (2007). *The use of scoring rubrics: Reliability, validity and educational consequences*. Educational Research Review. [DOI](https://doi.org/10.1016/j.edurev.2007.05.002) — Sostiene qué puede esperarse de una rúbrica en fiabilidad y validez; lee la síntesis y sus reservas.
 - Cohen, J. (1960). *A Coefficient of Agreement for Nominal Scales*. Educational and Psychological Measurement. [DOI](https://doi.org/10.1177/001316446002000104) — Origen del coeficiente kappa usado en la calibración; lee la motivación de corregir por azar.
+- Espacio Europeo de Educación Superior. *Qualification frameworks*. [Página oficial](https://ehea.info/bologna-policy/qualification-frameworks/) — Cómo se describen y comparan los ciclos de grado, magíster y doctorado.
 
 ## Para seguir
 
@@ -185,11 +186,6 @@ Estructura posible: 5 minutos de exposición sin diapositivas generadas; 7 minut
 - [B24C03 — Escala alternativa de aportes científicos](B24C03-escala-alternativa-de-aportes-cientificos.md): la misma disciplina de umbrales aplicada a contribuciones.
 - [B23C03 — Revisión editorial, defensa y respuesta a pares](../23-ingenieria-de-papers-asistida-por-ia/B23C03-revision-editorial-defensa-y-respuesta-a-pares.md): la defensa aplicada a un manuscrito.
 - [Solución orientativa de esta clase](../../solutions/B24C02.md): ábrela solo después de tu intento.
-
-## Lecturas y fuentes de partida
-
-- [European Higher Education Area, Qualification Frameworks](https://ehea.info/bologna-policy/qualification-frameworks/). Consulta la sección aplicable y registra su vigencia.
-- [Biblioteca del Congreso Nacional de Chile, DFL 2 de Educación, art. 54](https://www.bcn.cl/leychile/navegar?idNorma=1014974). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 3 del bloque | Siguiente ➡️ |

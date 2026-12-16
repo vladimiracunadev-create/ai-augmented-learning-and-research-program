@@ -16,9 +16,6 @@ Una simulación explora consecuencias de supuestos; un experimento sobre datos o
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Simular dificultad o abandono permite explorar sensibilidad, no demostrar conducta real.
-
 ## Laboratorio guiado
 Genera variantes sintéticas con diferentes tiempos y puntajes; registra las reglas y compara las métricas.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 Un equipo ofrece un curso en línea con apoyo de IA y prepara la nota para su consejo: la calificación media de quienes terminaron subió de forma llamativa respecto del año anterior. Antes de enviarla, alguien observa que también subió el abandono. Surge la pregunta incómoda: ¿aprendieron más, o se fueron quienes iban peor?
 
 No pueden volver atrás y repetir el año, y un experimento con estudiantes reales tomaría meses, consentimiento y revisión ética. Lo que sí pueden hacer esta tarde es construir un mundo de juguete en el que ellos fijan cuánto ayuda el curso y cuánto abandono hay, y mirar qué le ocurre a la media de quienes terminan. La decisión difícil no es programarlo, que son quince líneas. Es qué escribir en la nota después: la simulación puede mostrar que la explicación por abandono es **posible**, y no puede mostrar que sea la que **ocurrió**.
+
+> 💡 **Ejemplo breve.** Simular dificultad o abandono permite explorar sensibilidad, no demostrar conducta real.
 
 ## Conceptos clave en detalle
 

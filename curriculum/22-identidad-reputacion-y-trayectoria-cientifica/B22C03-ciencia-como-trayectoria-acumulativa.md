@@ -178,17 +178,14 @@ Es un error mayor (13,3 % de los ítems y uso para calificar). Secuencia: confir
 - Moher et al. (2020). *The Hong Kong Principles for assessing researchers: Fostering research integrity*. PLOS Biology. [doi:10.1371/journal.pbio.3000737](https://doi.org/10.1371/journal.pbio.3000737) — Qué prácticas valorar en una trayectoria.
 - Merton (1968). *The Matthew Effect in Science*. Science. [doi:10.1126/science.159.3810.56](https://doi.org/10.1126/science.159.3810.56) — Acumulación desigual de reconocimiento.
 - DORA. *San Francisco Declaration on Research Assessment*. [Página oficial](https://sfdora.org/read/) — Recomendaciones sobre evaluación de la investigación.
+- NISO. *CRediT, Contributor Role Taxonomy*. [Página oficial](https://credit.niso.org/) — Los catorce roles para declarar quién hizo qué.
+- Zenodo. *Reserve a DOI*. [Página oficial](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/) — Cómo se obtiene un DOI para datos, código o documentos antes de publicar el depósito.
 
 ## Para seguir
 
 - [B22C02 — Portafolio, contribuciones y trayectoria](B22C02-portafolio-contribuciones-y-trayectoria.md): cómo se documenta cada paso de la línea.
 - [B19C02 — Recursos, tiempo y costo de investigación](../19-investigacion-cientifica-independiente/B19C02-recursos-tiempo-y-costo-de-investigacion.md): presupuesto detrás del plan de horas.
 - [B29C03 — Fraude científico, conflicto y corrección](../29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C03-fraude-cientifico-conflicto-y-correccion.md): correcciones y retractaciones en detalle.
-
-## Lecturas y fuentes de partida
-
-- [NISO, Contributor Role Taxonomy](https://credit.niso.org/). Consulta la sección aplicable y registra su vigencia.
-- [Zenodo, Digital Object Identifier](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 3 del bloque | Siguiente ➡️ |

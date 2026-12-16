@@ -184,10 +184,6 @@ Regla posible: cada equipo presenta el software, un caso de uso por un grupo ext
 - [B24C02 — Evaluación por resultados y defensas](../24-reconocimiento-academico-basado-en-contribuciones/B24C02-evaluacion-por-resultados-y-defensas.md): umbrales, calibración y apelación.
 - [Solución orientativa de esta clase](../../solutions/B25C02.md): ábrela solo después de tu intento.
 
-## Lecturas y fuentes de partida
-
-- [San Francisco Declaration on Research Assessment](https://sfdora.org/read/). Consulta la sección aplicable y registra su vigencia.
-
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 4 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|

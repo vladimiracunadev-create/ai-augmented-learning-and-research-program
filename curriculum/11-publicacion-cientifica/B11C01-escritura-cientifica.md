@@ -16,11 +16,6 @@ Una estructura de introducción, métodos, resultados y discusión permite separ
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un resultado descriptivo debe reportar datos y limitaciones sin convertir asociación en causalidad.
-
-![Aprobación con y sin tarjetas de repaso: diferencia bruta de 20 puntos que desaparece al estratificar](../../assets/diagramas/clases/B11C01.svg)
-
 ## Caso de apertura
 
 Tienes los datos de un curso (sintéticos en esta clase): 200 estudiantes, de los cuales 120 usaron tarjetas de repaso. Aprobó el 80 % de quienes las usaron y el 60 % de quienes no. Te piden un artículo breve para unas jornadas docentes y el título se escribe solo: «Las tarjetas de repaso aumentan la aprobación en 20 puntos».
@@ -28,6 +23,10 @@ Tienes los datos de un curso (sintéticos en esta clase): 200 estudiantes, de lo
 Antes de redactar miras una columna más: el rendimiento en el semestre anterior. Entre quienes venían con buen rendimiento aprobó el 90 %, con o sin tarjetas. Entre quienes venían con bajo rendimiento aprobó el 50 %, con o sin tarjetas. Los veinte puntos desaparecen: quienes ya iban bien usaban más las tarjetas.
 
 Ahora la decisión es de escritura, y es difícil porque ninguna frase es neutral. Puedes abrir con la diferencia bruta y enterrar el ajuste en limitaciones; todo lo dicho sería cierto y el lector se iría con una idea falsa. Puedes omitir la diferencia bruta; perderías la parte más instructiva. O puedes construir el texto alrededor del contraste y aceptar un título menos vistoso. Escribir ciencia consiste en buena medida en decidir qué creerá una persona razonable después de leerte, y hacer que eso coincida con lo que tu evidencia autoriza.
+
+> 💡 **Ejemplo breve.** Un resultado descriptivo debe reportar datos y limitaciones sin convertir asociación en causalidad.
+
+![Aprobación con y sin tarjetas de repaso: diferencia bruta de 20 puntos que desaparece al estratificar](../../assets/diagramas/clases/B11C01.svg)
 
 ## Conceptos clave en detalle
 

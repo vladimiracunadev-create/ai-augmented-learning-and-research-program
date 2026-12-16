@@ -154,11 +154,6 @@ Evalúa de 0 a 4: comprensión conceptual, calidad de evidencia, aplicación, ra
 | Planificación | Ruta única | Hitos y plazos | Puntos de revisión y alternativas con umbral |
 | Uso de evidencia | Anécdotas | Fuentes con país y fecha | Declara denominadores y sesgos de selección |
 
-## Lecturas y fuentes de partida
-
-- [DFG, Guidance for pursuing an academic career](https://www.dfg.de/en/research-funding/funding-opportunities/research-careers/guidance-for-pursuing-an-academic-career-). Consulta la sección aplicable y registra su vigencia.
-- [University of Cambridge, Higher Doctorates](https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/higher-doctorates). Consulta la sección aplicable y registra su vigencia.
-
 ## Fuentes de apoyo
 
 - Deutsche Forschungsgemeinschaft (s. f.). *Guidance for Pursuing an Academic Career*. DFG. [dfg.de](https://www.dfg.de/en/research-funding/funding-opportunities/research-careers/guidance-for-pursuing-an-academic-career-) — Sostiene que hay varias vías posdoctorales hacia la independencia; lee las etapas, con foco alemán.

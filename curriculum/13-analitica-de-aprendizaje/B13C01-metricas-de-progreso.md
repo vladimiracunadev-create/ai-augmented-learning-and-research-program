@@ -16,11 +16,6 @@ El tiempo de estudio es un insumo; aprender significa demostrar una competencia 
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un grupo tarda 10 horas y otro 8 para igual dominio: reducción descriptiva de 20%.
-
-![Retención a 30 días, puntaje autónomo y horas por modalidad en el dataset sintético](../../assets/diagramas/clases/B13C01.svg)
-
 ## Caso de apertura
 
 Coordinas un curso introductorio de análisis de datos y tienes que decidir, antes del viernes, si recomiendas a la siguiente cohorte estudiar con un asistente que entrega respuestas completas. El argumento a favor está en una planilla: quienes lo usaron dedicaron en promedio 8 horas y sacaron 93 puntos en los ejercicios; quienes trabajaron sin IA dedicaron 12 horas y sacaron 81. Un tercio menos de tiempo y doce puntos más.
@@ -28,6 +23,10 @@ Coordinas un curso introductorio de análisis de datos y tienes que decidir, ant
 Antes de enviar la recomendación abres otra columna: la prueba sin asistencia. Ahí el orden se invierte. El grupo con IA directa obtiene 69,67 y el grupo sin IA, 81. Las dos columnas salen de las mismas personas (en este caso, de [los datos sintéticos del programa](../../datasets/synthetic_learning.csv), nueve filas inventadas para practicar). Ninguna cifra es falsa. Lo que cambia es qué se llamó «aprender».
 
 La decisión difícil no es cuál grupo «ganó». Es qué métrica tiene derecho a encabezar el informe, cuáles van como condición y cuáles no deben promediarse entre sí. Si esa jerarquía se elige después de mirar la planilla, se puede defender casi cualquier recomendación.
+
+> 💡 **Ejemplo breve.** Un grupo tarda 10 horas y otro 8 para igual dominio: reducción descriptiva de 20%.
+
+![Retención a 30 días, puntaje autónomo y horas por modalidad en el dataset sintético](../../assets/diagramas/clases/B13C01.svg)
 
 ## Conceptos clave en detalle
 

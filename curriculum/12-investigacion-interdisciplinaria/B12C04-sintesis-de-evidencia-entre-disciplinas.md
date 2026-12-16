@@ -16,11 +16,6 @@ Sintetizar evidencia es construir una conclusión a partir de varios estudios me
 
 **En palabras sencillas:** para saber si un puente es buena idea preguntas a quien calcula la estructura y a quien lo cruzará cada día; no sumas sus respuestas. **Glosario:** convergencia es que fuentes independientes apoyen lo mismo; complementariedad, que respondan partes distintas; discordancia, que apoyen cosas incompatibles; silencio, que ninguna hable de una parte necesaria.
 
-## Caso introductorio
-Tres fuentes hablan de retroalimentación automática en escritura: un experimento encuentra mejores puntajes en la reescritura, unas entrevistas encuentran que los estudiantes dejan de releer sus textos y un análisis de registros encuentra que la mayoría abandona la herramienta en cuatro semanas. Ninguna desmiente a las otras, y ninguna por sí sola responde si conviene adoptarla.
-
-![Matriz de síntesis: cuatro subpreguntas frente a tres tipos de estudio, con celdas de apoyo, discordancia y silencio](../../assets/diagramas/clases/B12C04.svg)
-
 ## Caso de apertura
 
 El consejo de una facultad te pide dos páginas: «¿Qué dice la evidencia sobre usar un asistente de IA en los cursos de programación de primer año?». Reúnes, para esta clase, un corpus **ficticio** de doce estudios: cinco experimentos de ciencias de la computación que miden tareas completadas durante la sesión, cuatro estudios cualitativos de educación y tres análisis de registros de plataformas.
@@ -28,6 +23,10 @@ El consejo de una facultad te pide dos páginas: «¿Qué dice la evidencia sobr
 Los cinco experimentos son favorables. Los cuatro estudios cualitativos expresan preocupación por la comprensión. Los tres análisis de registros muestran uso concentrado antes de las entregas. Un colega sugiere contar: cinco a favor, siete con reservas, conclusión mixta. Otro sugiere quedarse con los experimentos, «que son la evidencia de mayor calidad».
 
 Ambas salidas fallan. Quedarse con los experimentos da una respuesta rigurosa a una pregunta que el consejo no hizo: completar más tareas con el asistente encendido no dice qué sabrá hacer un estudiante sin él en segundo año. Tienes que decidir cómo descomponer la pregunta, con qué vara juzgar cada estudio y cómo escribir una conclusión que no oculte la parte sobre la que no hay evidencia.
+
+> 💡 **Ejemplo breve.** Tres fuentes hablan de retroalimentación automática en escritura: un experimento encuentra mejores puntajes en la reescritura, unas entrevistas encuentran que los estudiantes dejan de releer sus textos y un análisis de registros encuentra que la mayoría abandona la herramienta en cuatro semanas. Ninguna desmiente a las otras, y ninguna por sí sola responde si conviene adoptarla.
+
+![Matriz de síntesis: cuatro subpreguntas frente a tres tipos de estudio, con celdas de apoyo, discordancia y silencio](../../assets/diagramas/clases/B12C04.svg)
 
 ## Conceptos clave en detalle
 

@@ -214,11 +214,6 @@ Hay cuatro desajustes. Magnitud: 70 % es la proporción de docentes (42 de 60), 
 - [B27C03 — Empaquetado y depósito preparado](B27C03-empaquetado-y-deposito-preparado.md): la auditoría de fuentes como una de las puertas antes de compartir.
 - [B28C02 — Agentes revisores y adversariales](../28-agentes-de-investigacion-revision-y-publicacion/B28C02-agentes-revisores-y-adversariales.md): cómo priorizar los desajustes encontrados.
 
-## Lecturas y fuentes de partida
-
-- [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
-- [UNESCO, Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). Consulta la sección aplicable y registra su vigencia.
-
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|

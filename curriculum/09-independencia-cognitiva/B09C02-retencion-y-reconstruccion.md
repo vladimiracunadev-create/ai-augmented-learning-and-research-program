@@ -16,9 +16,6 @@ Retención es desempeño diferido; reconstrucción requiere rehacer un razonamie
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un estudiante reproduce el código al día siguiente pero no puede adaptarlo al mes.
-
 ## Laboratorio guiado
 Programa evaluaciones a 7, 30, 90 y 180 días; diseña ítems paralelos y registra ausencias.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 Un investigador en formación aprobó en marzo un módulo de regresión con la nota máxima. En septiembre, un revisor de su primer manuscrito le pregunta por qué interpretó un coeficiente con interacción como si fuera un efecto principal. Vuelve a sus apuntes, los lee y todo le resulta familiar. Cierra los apuntes, intenta escribir la explicación y no le salen tres líneas.
 
 Tiene dos semanas para responder y debe decidir en qué gastarlas. Puede releer el módulo, que se siente productivo y lo devolverá a la sensación de saber. O puede intentar reconstruir desde cero, fallar de forma visible y estudiar solo lo que falló, que se siente peor. Además quiere que no le vuelva a ocurrir en marzo del año siguiente, lo que exige una segunda decisión: cómo se enteraría a tiempo de que se le está olvidando.
+
+> 💡 **Ejemplo breve.** Un estudiante reproduce el código al día siguiente pero no puede adaptarlo al mes.
 
 ## Conceptos clave en detalle
 

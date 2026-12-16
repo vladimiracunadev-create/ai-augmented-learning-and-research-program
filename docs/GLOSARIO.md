@@ -94,6 +94,8 @@ No memorices el glosario. Úsalo para leer. Un buen punto de entrada es seguir l
 | Confusor | Variable que influye tanto en la supuesta causa como en el resultado | Ruido aleatorio | [B04C05](../curriculum/04-metodologia-cientifica/B04C05-inferencia-causal.md) |
 | Contrafactual | Lo que habría ocurrido a las mismas unidades sin la intervención | El grupo anterior | [B04C05](../curriculum/04-metodologia-cientifica/B04C05-inferencia-causal.md) |
 | DAG | Grafo dirigido sin ciclos que explicita supuestos causales | Diagrama de flujo | [B04C05](../curriculum/04-metodologia-cientifica/B04C05-inferencia-causal.md) |
+| Entrevista semiestructurada | Conversación guiada por una pauta de temas, con libertad para repreguntar | Encuesta leída en voz alta | [B04C08](../curriculum/04-metodologia-cientifica/B04C08-diseno-de-encuestas-y-entrevistas.md) |
+| Escala Likert | Conjunto de afirmaciones sobre un mismo constructo que se responden por grados de acuerdo y se combinan en un puntaje | Una pregunta suelta con cinco opciones | [B04C08](../curriculum/04-metodologia-cientifica/B04C08-diseno-de-encuestas-y-entrevistas.md) |
 | Estado del arte | Síntesis crítica de lo que se sabe sobre una pregunta | Lista de lecturas | [B04C02](../curriculum/04-metodologia-cientifica/B04C02-revision-del-estado-del-arte.md) |
 | Evidencia | Observación o resultado pertinente para aceptar o rechazar una afirmación | Una cita que dice lo mismo | [B01C01](../curriculum/01-fundamentos-y-cognicion/B01C01-epistemologia-y-conocimiento.md) |
 | Falacia | Argumento que parece válido y no lo es | Conclusión falsa | [B01C04](../curriculum/01-fundamentos-y-cognicion/B01C04-logica-y-argumentacion.md) |
@@ -137,6 +139,7 @@ No memorices el glosario. Úsalo para leer. Un buen punto de entrada es seguir l
 | Sensibilidad | Cuánto cambia una conclusión al variar un supuesto razonable | Precisión | [B07C03](../curriculum/07-laboratorios/B07C03-simulacion-y-experimentos-controlados.md) |
 | Sesgo de selección | Distorsión por cómo entran o salen unidades del análisis | Muestra pequeña | [B04C04](../curriculum/04-metodologia-cientifica/B04C04-validez-y-amenazas-a-la-inferencia.md) |
 | Simulación | Generación de resultados a partir de un modelo explícito | Observación | [B07C03](../curriculum/07-laboratorios/B07C03-simulacion-y-experimentos-controlados.md) |
+| Tamaño de efecto | Magnitud de una diferencia o relación, en unidades del problema o estandarizada | Valor p | [B07C07](../curriculum/07-laboratorios/B07C07-estadistica-inferencial.md) |
 | Tamaño del efecto | Magnitud de una diferencia o relación | Valor p | [B04C07](../curriculum/04-metodologia-cientifica/B04C07-muestreo-y-potencia.md) |
 | Valor p | Probabilidad de datos así o más extremos si el modelo nulo fuera cierto | Probabilidad de la hipótesis | [B26C04](../curriculum/26-metaciencia-y-transformacion-del-sistema-academico/B26C04-practicas-cuestionables-de-investigacion.md) |
 
@@ -189,6 +192,7 @@ No memorices el glosario. Úsalo para leer. Un buen punto de entrada es seguir l
 | Conflicto de interés | Interés que podría influir, o parecer que influye, en el trabajo | Mala fe | [B29C03](../curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C03-fraude-cientifico-conflicto-y-correccion.md) |
 | Corrección editorial | Enmienda publicada a un trabajo que sigue siendo válido | Retractación | [B29C04](../curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C04-retractaciones-y-correccion-del-registro.md) |
 | CRediT | Taxonomía para declarar roles de contribución | Orden de autores | [B29C01](../curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C01-autoria-y-roles-de-contribucion.md) |
+| Cuartil (Q1 a Q4) | Posición de una revista, por cuartos, al ordenar las de su categoría según un indicador de citas | Calidad de un artículo concreto | [B21C05](../curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C05-revistas-y-webs-cientificas.md) |
 | Doctorado por publicaciones | Ruta de algunas instituciones basada en trabajos publicados e integrados | Grado por acumular papers | [B18C03](../curriculum/18-doctorados-superiores-y-formacion-posdoctoral/B18C03-doctorado-por-publicaciones-y-portafolio.md) |
 | DOI | Identificador persistente de un objeto digital | Sello de calidad | [B22C01](../curriculum/22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md) |
 | Factor de impacto | Indicador de citación promedio de una revista en una ventana | Calidad de un artículo | [B25C02](../curriculum/25-metricas-bibliometricas-citas-e-indice-h/B25C02-evaluacion-responsable-y-metricas-editoriales.md) |
@@ -199,6 +203,7 @@ No memorices el glosario. Úsalo para leer. Un buen punto de entrada es seguir l
 | Microcredencial | Reconocimiento de un aprendizaje acotado | Grado académico | [B24C01](../curriculum/24-reconocimiento-academico-basado-en-contribuciones/B24C01-credenciales-microcredenciales-y-evidencia.md) |
 | ORCID | Identificador persistente de una persona que investiga | Afiliación | [B22C01](../curriculum/22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md) |
 | Posdoctorado | Periodo de investigación posterior al doctorado, habitualmente un empleo o beca | Grado superior | [B18C01](../curriculum/18-doctorados-superiores-y-formacion-posdoctoral/B18C01-posdoctorado-y-carrera-academica.md) |
+| Póster científico | Presentación de un estudio en un panel que se recorre y se conversa en un congreso | Un artículo impreso en grande | [B11C06](../curriculum/11-publicacion-cientifica/B11C06-presentar-en-un-congreso-poster-y-ponencia.md) |
 | Preprint | Manuscrito público anterior a la revisión por pares de una revista | Artículo aceptado | [B21C01](../curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C01-preprint-servers-y-requisitos.md) |
 | Registered report | Formato en que se revisa el método antes de obtener resultados | Preregistro sin revisión | [B20C06](../curriculum/20-tipologia-de-articulos-tesis-y-publicaciones/B20C06-protocolos-y-registered-reports.md) |
 | Respuesta a revisores | Documento que contesta cada observación e indica cada cambio | Réplica defensiva | [B23C03](../curriculum/23-ingenieria-de-papers-asistida-por-ia/B23C03-revision-editorial-defensa-y-respuesta-a-pares.md) |

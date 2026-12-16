@@ -16,9 +16,6 @@ Una rúbrica separa criterios y niveles observables; consistencia entre evaluado
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Una aplicación funciona pero no explica decisiones: aplicación alta, comunicación baja.
-
 ## Laboratorio guiado
 Ejecuta assess, ajusta la rúbrica a tu proyecto y pide valoración independiente con evidencias.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 Dos docentes revisan el mismo proyecto final: un analizador de encuestas que funciona, con código limpio y un informe de media página que no explica por qué se excluyeron 40 respuestas. Ella le pone 90 porque «resuelve el problema». Él le pone 55 porque «no se puede confiar en algo que borra datos sin decir por qué». La estudiante pide saber cuál es su nota y qué tendría que cambiar.
 
 Promediar a 72 cerraría la discusión y no le serviría a nadie: no le dice qué corregir y oculta que los dos vieron cosas verdaderas. La decisión difícil es convertir ese desacuerdo en criterios separados, con niveles que otra persona pueda aplicar mirando el trabajo, y decidir además si hay alguna falla que ninguna fortaleza debe poder compensar.
+
+> 💡 **Ejemplo breve.** Una aplicación funciona pero no explica decisiones: aplicación alta, comunicación baja.
 
 ## Conceptos clave en detalle
 

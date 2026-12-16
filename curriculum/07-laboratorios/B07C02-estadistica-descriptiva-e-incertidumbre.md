@@ -16,9 +16,6 @@ La media es suma dividida por observaciones; una muestra variable exige presenta
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Dos grupos con media 80 pueden tener dispersión muy distinta; la media sola oculta heterogeneidad.
-
 ## Laboratorio guiado
 Calcula media, desviación estándar muestral y n del CSV; grafica en una herramienta opcional.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 Una coordinadora debe elegir entre dos talleres de programación para el próximo semestre. El informe que recibe dice que ambos terminaron con un promedio de 80 puntos en la prueba final y recomienda el más barato, «dado que los resultados son equivalentes». Antes de firmar pide las notas. En el taller A fueron 78, 79, 80, 81 y 82. En el taller B fueron 60, 70, 80, 90 y 100 (datos ficticios).
 
 Los promedios son efectivamente iguales y la conclusión no se sostiene. Si el curso siguiente exige 75 puntos como base, en A todas las personas pueden continuar y en B dos de cinco no. Pero hay una segunda trampa, en sentido contrario: son cinco personas por taller. Declarar que B «produce desigualdad» a partir de cinco notas, sin saber cómo llegó cada grupo, sería exagerar tanto como declarar que son equivalentes. La decisión difícil es redactar un informe que muestre la diferencia que hay y no invente la que no se puede conocer.
+
+> 💡 **Ejemplo breve.** Dos grupos con media 80 pueden tener dispersión muy distinta; la media sola oculta heterogeneidad.
 
 ## Conceptos clave en detalle
 

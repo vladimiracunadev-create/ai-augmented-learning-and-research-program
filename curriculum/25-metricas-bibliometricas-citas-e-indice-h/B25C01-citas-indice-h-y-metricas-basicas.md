@@ -179,6 +179,7 @@ A: 48/40 = 1,2. B: 9/3 = 3,0. En bruto A tiene más de cinco veces las citas de 
 - Waltman, L. (2016). *A review of the literature on citation impact indicators*. Journal of Informetrics. [DOI](https://doi.org/10.1016/j.joi.2016.02.007) — Sostiene las propiedades del h y la normalización por campo; lee esas dos secciones.
 - Mongeon, P., y Paul-Hus, A. (2015). *The journal coverage of Web of Science and Scopus: a comparative analysis*. Scientometrics. [DOI](https://doi.org/10.1007/s11192-015-1765-5) — Sostiene el sesgo de cobertura entre bases; lee los resultados por área e idioma.
 - Hicks, D., Wouters, P., Waltman, L., de Rijcke, S., y Rafols, I. (2015). *Bibliometrics: The Leiden Manifesto for research metrics*. Nature. [DOI](https://doi.org/10.1038/520429a) — Marco para usar indicadores como apoyo del juicio; lee los diez principios.
+- DORA. *San Francisco Declaration on Research Assessment*. [Texto oficial](https://sfdora.org/read/) — Recomendaciones para no evaluar personas ni artículos por el factor de impacto de la revista.
 
 ## Para seguir
 
@@ -186,10 +187,6 @@ A: 48/40 = 1,2. B: 9/3 = 3,0. En bruto A tiene más de cinco veces las citas de 
 - [B25C03 — Bibliometría, redes y sesgos](B25C03-bibliometria-redes-y-sesgos.md): de conteos a relaciones.
 - [B25C04 — Manipulación de métricas](B25C04-manipulacion-de-metricas.md): cómo se explota la sensibilidad del h.
 - [Solución orientativa de esta clase](../../solutions/B25C01.md): ábrela solo después de tu intento.
-
-## Lecturas y fuentes de partida
-
-- [San Francisco Declaration on Research Assessment](https://sfdora.org/read/). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |

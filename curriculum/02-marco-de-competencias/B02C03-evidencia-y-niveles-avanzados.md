@@ -16,17 +16,16 @@ Un proyecto avanzado integra conocimiento; un aporte original debe situarse fren
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Crear una aplicación de rutas no es por sí solo investigación; probar un método nuevo frente a referencias podría generar una contribución.
-
-![Embudo con los filtros que debe superar una afirmación de aporte original](../../assets/diagramas/clases/B02C03.svg)
-
 ## Caso de apertura
 Un técnico de una empresa de reparto (caso ficticio) programó un optimizador de rutas que redujo los kilómetros diarios de su flota. Un profesor le sugiere presentarlo como trabajo de investigación. Un asistente de IA, al que le describe el proyecto, redacta una introducción que dice: «Este trabajo propone un enfoque novedoso para el problema de ruteo de vehículos».
 
 El problema de ruteo de vehículos lleva décadas estudiándose. El técnico usó una biblioteca abierta, ajustó restricciones de su ciudad e integró el resultado con el sistema de pedidos. Eso puede ser un trabajo profesional excelente. Lo que todavía no sabe nadie es si contiene algo que la comunidad del área no supiera.
 
 Tiene que decidir qué firmar. Si escribe «novedoso», hace una afirmación sobre la literatura que no ha revisado y que un revisor puede derribar con una sola referencia. Si escribe «informe de implementación», quizá deje sin explorar algo genuino: descubrió que una heurística habitual empeora cuando las ventanas de entrega se concentran a mediodía. Esta clase le da las preguntas para ubicar cada parte de su trabajo en el nivel de afirmación que puede sostener.
+
+> 💡 **Ejemplo breve.** Crear una aplicación de rutas no es por sí solo investigación; probar un método nuevo frente a referencias podría generar una contribución.
+
+![Embudo con los filtros que debe superar una afirmación de aporte original](../../assets/diagramas/clases/B02C03.svg)
 
 ## Conceptos clave en detalle
 

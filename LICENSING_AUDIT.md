@@ -68,7 +68,7 @@ flowchart TD
 
 ## 📏 Alcance medido
 
-- 132 clases en 30 bloques, 314.375 palabras, y 132 soluciones orientativas.
+- 132 clases en 30 bloques, 313.813 palabras, y 132 soluciones orientativas.
 - 230 DOI distintos en 340 citas dentro de las secciones «Fuentes de apoyo».
 
 ## ⚠️ Límites

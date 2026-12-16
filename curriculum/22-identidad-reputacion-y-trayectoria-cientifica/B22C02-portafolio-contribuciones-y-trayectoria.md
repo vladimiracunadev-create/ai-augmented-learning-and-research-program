@@ -172,17 +172,13 @@ Aciertos: 5 + 480 = 485, es decir, 97 %. El 96 % declarado no coincide con los c
 - Brand, Allen, Altman, Hlava y Scott (2015). *Beyond authorship: attribution, contribution, collaboration, and credit*. Learned Publishing. [doi:10.1087/20150211](https://doi.org/10.1087/20150211) — Desarrollo de CRediT; lee la descripción de roles.
 - McNutt et al. (2018). *Transparency in authors' contributions and responsibilities to promote integrity in scientific publication*. PNAS. [doi:10.1073/pnas.1715374115](https://doi.org/10.1073/pnas.1715374115) — Relación entre roles, autoría y responsabilidad.
 - NISO. *CRediT: Contributor Role Taxonomy*. [Página oficial](https://credit.niso.org/) — Los 14 roles y sus definiciones vigentes.
+- ORCID. *What is an ORCID iD and how do I use it?*. [Página oficial](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it) — Qué es el identificador y cómo se usa.
 
 ## Para seguir
 
 - [B22C03 — Ciencia como trayectoria acumulativa](B22C03-ciencia-como-trayectoria-acumulativa.md): cómo encadenar contribuciones en el tiempo.
 - [B24C03 — Escala alternativa de aportes científicos](../24-reconocimiento-academico-basado-en-contribuciones/B24C03-escala-alternativa-de-aportes-cientificos.md): otra forma de graduar aportes.
 - [B29C01 — Autoría y roles de contribución](../29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C01-autoria-y-roles-de-contribucion.md): cuándo un rol implica autoría.
-
-## Lecturas y fuentes de partida
-
-- [NISO, Contributor Role Taxonomy](https://credit.niso.org/). Consulta la sección aplicable y registra su vigencia.
-- [ORCID, What is an ORCID iD?](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 2 de 3 del bloque | Siguiente ➡️ |

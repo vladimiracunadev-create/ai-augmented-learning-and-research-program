@@ -16,9 +16,6 @@ Agencia implica conservar las decisiones, asumir responsabilidad y poder revisar
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-En una revisión académica, la IA puede sugerir hipótesis pero el investigador comprueba y elige.
-
 ## Laboratorio guiado
 Define modalidades libre, socrática, crítica y sin IA; registra cuándo cambias de modalidad.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
@@ -30,6 +27,8 @@ Documenta insumos, decisiones, método, resultados y una limitación. Cuando use
 Una doctoranda prepara la sección de discusión de su tesis. Le pregunta a un asistente qué podría explicar un resultado inesperado y recibe cinco hipótesis, ordenadas, con la tercera desarrollada de forma muy convincente. Dos horas después tiene seis páginas escritas alrededor de esa tercera hipótesis. Su directora lee y pregunta: «¿Por qué descartaste un problema de medición?».
 
 Ella no lo descartó. Nunca estuvo en la lista. Cada paso que dio fue suyo, revisó el texto, corrigió frases y podría defender que «la IA solo sugirió». Sin embargo, la decisión más importante del capítulo, qué explicaciones merecían considerarse, la tomó otro. Ahora debe decidir si conserva las seis páginas, y sobre todo qué regla de trabajo se da para que la próxima vez se entere antes.
+
+> 💡 **Ejemplo breve.** En una revisión académica, la IA puede sugerir hipótesis pero el investigador comprueba y elige.
 
 ## Conceptos clave en detalle
 

@@ -16,11 +16,6 @@ La colaboración interdisciplinaria requiere lenguaje común, protocolos compart
 
 **En palabras sencillas:** explica este concepto a una persona ajena a tu área, evitando tecnicismos sin definir. Anota una definición formal propia y contrástala con una fuente pertinente.
 
-## Caso introductorio
-Un estudio educativo con software requiere conocimientos de pedagogía, datos, ingeniería y ética.
-
-![Falsas alertas por grupo con y sin la variable comuna, y las cuatro preguntas que separa el equipo](../../assets/diagramas/clases/B12C03.svg)
-
 ## Caso de apertura
 
 Un equipo de cuatro personas va a evaluar un sistema de alerta temprana de abandono en una universidad (caso ficticio): una pedagoga, un ingeniero, una estadística y una especialista en ética y protección de datos. En la tercera reunión el ingeniero propone incluir como predictor la comuna de residencia, porque sube notablemente la capacidad predictiva.
@@ -28,6 +23,10 @@ Un equipo de cuatro personas va a evaluar un sistema de alerta temprana de aband
 La estadística está de acuerdo: excluirla empeora el modelo. La pedagoga se opone: una alerta basada en dónde vive alguien no le dice al tutor qué hacer y puede rebajar sus expectativas sobre ese estudiante. La especialista en ética se opone por otra razón: la variable puede actuar como sustituto del nivel socioeconómico y producir un trato desigual, con posibles implicancias legales que hay que revisar.
 
 El coordinador propone votar. Sería tres contra uno, o dos contra dos, según cómo se formule. La decisión difícil es que ninguna votación resuelve esto, porque las cuatro personas no están contestando la misma pregunta. Hay una pregunta empírica (¿mejora la predicción?), una de uso (¿permite actuar?), una normativa (¿es aceptable?) y una legal (¿está permitido?). Un equipo mixto funciona cuando puede separar esas preguntas, asignar cada una a quien tiene competencia y decidir de antemano quién cierra qué.
+
+> 💡 **Ejemplo breve.** Un estudio educativo con software requiere conocimientos de pedagogía, datos, ingeniería y ética.
+
+![Falsas alertas por grupo con y sin la variable comuna, y las cuatro preguntas que separa el equipo](../../assets/diagramas/clases/B12C03.svg)
 
 ## Conceptos clave en detalle
 
