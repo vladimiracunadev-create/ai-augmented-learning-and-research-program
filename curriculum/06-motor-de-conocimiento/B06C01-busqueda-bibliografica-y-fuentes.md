@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B05C05 · Evaluar un modelo para tu tarea](../05-agentes-e-ia/B05C05-evaluar-un-modelo-para-tu-tarea.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B06C02 · RAG y fragmentación →](B06C02-rag-y-fragmentacion.md) |
 <!-- /nav -->
@@ -210,7 +210,7 @@ Primero leer el aviso de retractación y su motivo, con fecha. Segundo, identifi
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B05C05 · Evaluar un modelo para tu tarea](../05-agentes-e-ia/B05C05-evaluar-un-modelo-para-tu-tarea.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B06C02 · RAG y fragmentación →](B06C02-rag-y-fragmentacion.md) |
 <!-- /nav -->

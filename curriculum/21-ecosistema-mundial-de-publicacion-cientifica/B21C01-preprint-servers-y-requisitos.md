@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B20C06 · Protocolos y registered reports](../20-tipologia-de-articulos-tesis-y-publicaciones/B20C06-protocolos-y-registered-reports.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B21C02 · Revistas, editoriales, congresos e índices →](B21C02-revistas-editoriales-congresos-e-indices.md) |
 <!-- /nav -->
@@ -182,7 +182,7 @@ X = 3,2; Y = 3,4; Z = 3,2. Gana Y. Para el empate X-Y con peso de audiencia w: 4
 - [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B20C06 · Protocolos y registered reports](../20-tipologia-de-articulos-tesis-y-publicaciones/B20C06-protocolos-y-registered-reports.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B21C02 · Revistas, editoriales, congresos e índices →](B21C02-revistas-editoriales-congresos-e-indices.md) |
 <!-- /nav -->

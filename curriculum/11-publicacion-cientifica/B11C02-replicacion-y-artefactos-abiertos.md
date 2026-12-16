@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B11C01 · Escritura científica](B11C01-escritura-cientifica.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C03 · Revisión por pares y respuesta →](B11C03-revision-por-pares-y-respuesta.md) |
 <!-- /nav -->
@@ -192,7 +192,7 @@ Busca una fuente primaria o un manual técnico pertinente y contrasta su definic
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B11C01 · Escritura científica](B11C01-escritura-cientifica.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C03 · Revisión por pares y respuesta →](B11C03-revision-por-pares-y-respuesta.md) |
 <!-- /nav -->

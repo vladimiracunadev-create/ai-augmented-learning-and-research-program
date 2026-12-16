@@ -3,10 +3,10 @@
 
 # 📋 Programa académico — versión inicial 0.1.0
 
-**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -22,7 +22,7 @@
 ---
 <!-- cabecera:fin -->
 
-30 bloques, 127 clases, 460 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
+30 bloques, 132 clases, 480 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
 
 Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluación, integración y validación. Bloques 17–30: sistemas de grados internacionales, investigación independiente, producción científica, publicaciones, trayectoria, agentes, ética y prospectiva.
 
@@ -58,6 +58,7 @@ Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluac
 - [B04C05 — Inferencia causal](../curriculum/04-metodologia-cientifica/B04C05-inferencia-causal.md): Distinguir asociación, confusión y efecto.
 - [B04C06 — Métodos cualitativos y mixtos](../curriculum/04-metodologia-cientifica/B04C06-metodos-cualitativos-y-mixtos.md): Producir y auditar evidencia cualitativa.
 - [B04C07 — Muestreo y potencia](../curriculum/04-metodologia-cientifica/B04C07-muestreo-y-potencia.md): Justificar a quién se observa y cuántos casos bastan.
+- [B04C08 — Diseño de encuestas y entrevistas](../curriculum/04-metodologia-cientifica/B04C08-diseno-de-encuestas-y-entrevistas.md): Construir un cuestionario y una pauta de entrevista que no induzcan la respuesta.
 
 ## 05. Agentes e IA
 
@@ -73,6 +74,7 @@ Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluac
 - [B06C02 — RAG y fragmentación](../curriculum/06-motor-de-conocimiento/B06C02-rag-y-fragmentacion.md): Construir una recuperación trazable.
 - [B06C03 — Grafos y gestión de contradicciones](../curriculum/06-motor-de-conocimiento/B06C03-grafos-y-gestion-de-contradicciones.md): Modelar conceptos y procedencia.
 - [B06C04 — Gestión de referencias y notas](../curriculum/06-motor-de-conocimiento/B06C04-gestion-de-referencias-y-notas.md): Mantener trazable el camino de la fuente al manuscrito.
+- [B06C05 — Cómo leer un artículo científico](../curriculum/06-motor-de-conocimiento/B06C05-como-leer-un-articulo-cientifico.md): Leer un paper con método y decidir cuánto creerle.
 
 ## 07. Laboratorios
 
@@ -82,6 +84,7 @@ Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluac
 - [B07C04 — Limpieza y documentación de datos](../curriculum/07-laboratorios/B07C04-limpieza-y-documentacion-de-datos.md): Transformar datos sin perder procedencia.
 - [B07C05 — Visualización honesta](../curriculum/07-laboratorios/B07C05-visualizacion-honesta.md): Elegir y auditar gráficos que no induzcan a error.
 - [B07C06 — Control de versiones para investigación](../curriculum/07-laboratorios/B07C06-control-de-versiones-para-investigacion.md): Usar Git para reconstruir cualquier resultado.
+- [B07C07 — Estadística inferencial](../curriculum/07-laboratorios/B07C07-estadistica-inferencial.md): Interpretar pruebas, valores p, intervalos y tamaños de efecto sin engañarse.
 
 ## 08. Evaluación
 
@@ -109,6 +112,7 @@ Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluac
 - [B11C03 — Revisión por pares y respuesta](../curriculum/11-publicacion-cientifica/B11C03-revision-por-pares-y-respuesta.md): Incorporar críticas sin ocultar errores.
 - [B11C04 — Figuras y tablas científicas](../curriculum/11-publicacion-cientifica/B11C04-figuras-y-tablas-cientificas.md): Componer figuras y tablas que se sostengan sin el texto.
 - [B11C05 — Resultados nulos y negativos](../curriculum/11-publicacion-cientifica/B11C05-resultados-nulos-y-negativos.md): Informar lo que no funcionó con el mismo rigor.
+- [B11C06 — Presentar en un congreso: póster y ponencia](../curriculum/11-publicacion-cientifica/B11C06-presentar-en-un-congreso-poster-y-ponencia.md): Comunicar una investigación en vivo, en un póster y en diez minutos.
 
 ## 12. Investigación interdisciplinaria
 
@@ -180,6 +184,7 @@ Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluac
 - [B21C02 — Revistas, editoriales, congresos e índices](../curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C02-revistas-editoriales-congresos-e-indices.md): Evaluar un canal de publicación y detectar prácticas engañosas.
 - [B21C03 — Archivos, buscadores e infraestructura](../curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C03-archivos-buscadores-e-infraestructura.md): Relacionar arXiv, Zenodo, HAL, SciELO y buscadores.
 - [B21C04 — Revistas y congresos depredadores](../curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C04-revistas-y-congresos-depredadores.md): Evaluar un canal antes de enviar o pagar.
+- [B21C05 — Revistas y webs científicas: dónde leer y dónde publicar](../curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C05-revistas-y-webs-cientificas.md): Encontrar literatura y elegir revista usando los sitios correctos.
 
 ## 22. Identidad, reputación y trayectoria científica
 

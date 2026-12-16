@@ -1,7 +1,7 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 7 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 7 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B04C06 · Métodos cualitativos y mixtos](B04C06-metodos-cualitativos-y-mixtos.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B05C01 · Roles y orquestación humana →](../05-agentes-e-ia/B05C01-roles-y-orquestacion-humana.md) |
+| [← B04C06 · Métodos cualitativos y mixtos](B04C06-metodos-cualitativos-y-mixtos.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C08 · Diseño de encuestas y entrevistas →](B04C08-diseno-de-encuestas-y-entrevistas.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -195,7 +195,7 @@ Efecto de diseño: 1 + 24·0,15 = 4,6. Tamaño efectivo: 300/4,6 ≈ 65. Duplica
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 7 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 7 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B04C06 · Métodos cualitativos y mixtos](B04C06-metodos-cualitativos-y-mixtos.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B05C01 · Roles y orquestación humana →](../05-agentes-e-ia/B05C01-roles-y-orquestacion-humana.md) |
+| [← B04C06 · Métodos cualitativos y mixtos](B04C06-metodos-cualitativos-y-mixtos.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C08 · Diseño de encuestas y entrevistas →](B04C08-diseno-de-encuestas-y-entrevistas.md) |
 <!-- /nav -->

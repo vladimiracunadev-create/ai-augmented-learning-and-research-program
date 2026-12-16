@@ -3,10 +3,10 @@
 
 # 📘 Bloque 04 — Metodología científica
 
-**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](../INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
@@ -27,7 +27,7 @@
 
 ## De qué trata
 
-Este bloque enseña a convertir una sospecha en una afirmación que otra persona pueda examinar. Recorre el ciclo completo de una investigación pequeña: formular la pregunta y hacerla medible, averiguar qué se sabe ya, elegir un diseño, anticipar de qué maneras podría engañarte, razonar sobre causas, trabajar con material cualitativo y decidir a quién observar y cuántos casos hacen falta.
+Este bloque enseña a convertir una sospecha en una afirmación que otra persona pueda examinar. Recorre el ciclo completo de una investigación pequeña: formular la pregunta y hacerla medible, averiguar qué se sabe ya, elegir un diseño, anticipar de qué maneras podría engañarte, razonar sobre causas, trabajar con material cualitativo, decidir a quién observar y cuántos casos hacen falta, y construir las preguntas con que se recogerán encuestas y entrevistas.
 
 ## Por qué está en este lugar de la ruta
 
@@ -46,6 +46,7 @@ Va **antes** del bloque de agentes e IA por una razón deliberada. Delegar tarea
 | [B04C05 · Inferencia causal](B04C05-inferencia-causal.md) | Distinguir asociación, confusión y efecto | 4 | [Ver](../../solutions/B04C05.md) |
 | [B04C06 · Métodos cualitativos y mixtos](B04C06-metodos-cualitativos-y-mixtos.md) | Producir y auditar evidencia cualitativa | 4 | [Ver](../../solutions/B04C06.md) |
 | [B04C07 · Muestreo y potencia](B04C07-muestreo-y-potencia.md) | Justificar a quién se observa y cuántos casos bastan | 4 | [Ver](../../solutions/B04C07.md) |
+| [B04C08 · Diseño de encuestas y entrevistas](B04C08-diseno-de-encuestas-y-entrevistas.md) | Construir un cuestionario y una pauta de entrevista que no induzcan la respuesta | 4 | [Ver](../../solutions/B04C08.md) |
 
 ## Clase por clase
 
@@ -65,7 +66,7 @@ Cuesta renunciar a un tema cuando la brecha no existía. Conecta hacia delante c
 
 La pregunta es qué comparación permite decir la frase que quieres decir al final. La idea central es que el diseño se elige por el tipo de afirmación: describir, asociar, estimar un efecto o comprender una experiencia piden cosas distintas. El ejemplo trabajado reduce una diferencia de 35 puntos a 5 con solo estratificar por preparación previa.
 
-Cuesta escribir el plan de análisis y la regla para datos faltantes antes de tener datos. Es la bisagra del bloque: las cuatro clases siguientes profundizan cada una en una parte de esta.
+Cuesta escribir el plan de análisis y la regla para datos faltantes antes de tener datos. Es la bisagra del bloque: las cinco clases siguientes profundizan cada una en una parte de esta.
 
 ### B04C04 · Validez y amenazas a la inferencia
 
@@ -89,7 +90,13 @@ Cuesta leer el material completo y buscar activamente lo que desmiente la propia
 
 La pregunta es doble: de quién podrás hablar y qué diferencias podrás distinguir del azar. La idea central es fijar primero la población y el marco, después el efecto mínimo de interés y solo entonces el número. El ejemplo muestra un estudio con 40 personas que solo sería sensible a un efecto unas tres veces y media mayor que el que interesa.
 
-Cuesta admitir que un estudio posible puede no ser informativo y convertirlo en piloto. Cierra el bloque y conecta con B05C05, donde la misma pregunta se hace sobre baterías de casos de prueba para modelos.
+Cuesta admitir que un estudio posible puede no ser informativo y convertirlo en piloto. Conecta con B05C05, donde la misma pregunta se hace sobre baterías de casos de prueba para modelos.
+
+### B04C08 · Diseño de encuestas y entrevistas
+
+Pregunta cómo se le pregunta algo a una persona sin dictarle la respuesta. La idea central es revisar cada ítem en los cuatro pasos por los que pasa quien lo contesta (comprender, recordar, juzgar y responder) y probarlo con entrevista cognitiva antes de usarlo. El ejemplo reescribe un formulario ficticio que tenía escrito su resultado antes de enviarse.
+
+Cuesta renunciar a la pregunta que daría el titular deseado y no rellenar con respuestas generadas por IA la muestra que falta. Cierra el bloque y conecta con B04C06, donde se analiza lo que se recogió, y con B14C04, que trata consentimiento y revisión ética.
 
 ## Al terminar podrás
 
@@ -100,10 +107,11 @@ Cuesta admitir que un estudio posible puede no ser informativo y convertirlo en 
 - Distinguir por qué variables ajustar y por cuáles no en una pregunta causal.
 - Auditar un análisis cualitativo desde sus conclusiones hasta sus pasajes.
 - Justificar una muestra con un cálculo reproducible o declarar que no alcanza.
+- Construir y pilotar un cuestionario y una pauta de entrevista que no induzcan la respuesta.
 
 ## El hilo entre las clases
 
-Las tres primeras forman el recorrido básico: **qué pregunto, qué se sabe, cómo lo averiguo**. Las cuatro siguientes vuelven sobre ese recorrido con más resolución: **cómo podría engañarme** (C04), **qué haría falta para hablar de causas** (C05), **qué hago cuando la evidencia son palabras** (C06) y **con quiénes y con cuántos** (C07).
+Las tres primeras forman el recorrido básico: **qué pregunto, qué se sabe, cómo lo averiguo**. Las cinco siguientes vuelven sobre ese recorrido con más resolución: **cómo podría engañarme** (C04), **qué haría falta para hablar de causas** (C05), **qué hago cuando la evidencia son palabras** (C06), **con quiénes y con cuántos** (C07) y **cómo les pregunto** (C08).
 
 ## Debates abiertos
 

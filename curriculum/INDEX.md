@@ -3,10 +3,10 @@
 
 # 📋 Índice general de clases
 
-**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -24,7 +24,7 @@
 
 [← README principal](../README.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Glosario](../docs/GLOSARIO.md)
 
-**30 bloques · 127 clases · 460 horas orientativas.** Cada bloque tiene entre 3 y 7 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
+**30 bloques · 132 clases · 480 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
 
 ## Bloques
 
@@ -33,14 +33,14 @@
 | [01 · Fundamentos y cognición](01-fundamentos-y-cognicion/README.md) | 5 | 17 |
 | [02 · Marco de competencias](02-marco-de-competencias/README.md) | 3 | 9 |
 | [03 · Metodologías de aprendizaje](03-metodologias-de-aprendizaje/README.md) | 6 | 21 |
-| [04 · Metodología científica](04-metodologia-cientifica/README.md) | 7 | 25 |
+| [04 · Metodología científica](04-metodologia-cientifica/README.md) | 8 | 29 |
 | [05 · Agentes e IA](05-agentes-e-ia/README.md) | 5 | 17 |
-| [06 · Motor de conocimiento](06-motor-de-conocimiento/README.md) | 4 | 13 |
-| [07 · Laboratorios](07-laboratorios/README.md) | 6 | 21 |
+| [06 · Motor de conocimiento](06-motor-de-conocimiento/README.md) | 5 | 17 |
+| [07 · Laboratorios](07-laboratorios/README.md) | 7 | 25 |
 | [08 · Evaluación](08-evaluacion/README.md) | 4 | 13 |
 | [09 · Independencia cognitiva](09-independencia-cognitiva/README.md) | 3 | 9 |
 | [10 · Trayectorias avanzadas](10-trayectorias-avanzadas/README.md) | 3 | 9 |
-| [11 · Publicación científica](11-publicacion-cientifica/README.md) | 5 | 17 |
+| [11 · Publicación científica](11-publicacion-cientifica/README.md) | 6 | 21 |
 | [12 · Investigación interdisciplinaria](12-investigacion-interdisciplinaria/README.md) | 4 | 13 |
 | [13 · Analítica de aprendizaje](13-analitica-de-aprendizaje/README.md) | 4 | 13 |
 | [14 · Ética, seguridad y gobernanza](14-etica-seguridad-y-gobernanza/README.md) | 5 | 17 |
@@ -50,7 +50,7 @@
 | [18 · Doctorados superiores y formación posdoctoral](18-doctorados-superiores-y-formacion-posdoctoral/README.md) | 3 | 12 |
 | [19 · Investigación científica independiente](19-investigacion-cientifica-independiente/README.md) | 5 | 20 |
 | [20 · Tipología de artículos, tesis y publicaciones](20-tipologia-de-articulos-tesis-y-publicaciones/README.md) | 6 | 24 |
-| [21 · Ecosistema mundial de publicación científica](21-ecosistema-mundial-de-publicacion-cientifica/README.md) | 4 | 16 |
+| [21 · Ecosistema mundial de publicación científica](21-ecosistema-mundial-de-publicacion-cientifica/README.md) | 5 | 20 |
 | [22 · Identidad, reputación y trayectoria científica](22-identidad-reputacion-y-trayectoria-cientifica/README.md) | 3 | 12 |
 | [23 · Ingeniería de papers asistida por IA](23-ingenieria-de-papers-asistida-por-ia/README.md) | 5 | 20 |
 | [24 · Reconocimiento académico basado en contribuciones](24-reconocimiento-academico-basado-en-contribuciones/README.md) | 3 | 12 |
@@ -109,6 +109,7 @@
 | [B04C05 · Inferencia causal](04-metodologia-cientifica/B04C05-inferencia-causal.md) | Distinguir asociación, confusión y efecto | 4 | [Solución](../solutions/B04C05.md) · [Diagrama](../assets/diagramas/clases/B04C05.svg) |
 | [B04C06 · Métodos cualitativos y mixtos](04-metodologia-cientifica/B04C06-metodos-cualitativos-y-mixtos.md) | Producir y auditar evidencia cualitativa | 4 | [Solución](../solutions/B04C06.md) · [Diagrama](../assets/diagramas/clases/B04C06.svg) |
 | [B04C07 · Muestreo y potencia](04-metodologia-cientifica/B04C07-muestreo-y-potencia.md) | Justificar a quién se observa y cuántos casos bastan | 4 | [Solución](../solutions/B04C07.md) · [Diagrama](../assets/diagramas/clases/B04C07.svg) |
+| [B04C08 · Diseño de encuestas y entrevistas](04-metodologia-cientifica/B04C08-diseno-de-encuestas-y-entrevistas.md) | Construir un cuestionario y una pauta de entrevista que no induzcan la respuesta | 4 | [Solución](../solutions/B04C08.md) · [Diagrama](../assets/diagramas/clases/B04C08.svg) |
 
 ## 05 · Agentes e IA
 
@@ -132,6 +133,7 @@
 | [B06C02 · RAG y fragmentación](06-motor-de-conocimiento/B06C02-rag-y-fragmentacion.md) | Construir una recuperación trazable | 3 | [Solución](../solutions/B06C02.md) · [Diagrama](../assets/diagramas/clases/B06C02.svg) |
 | [B06C03 · Grafos y gestión de contradicciones](06-motor-de-conocimiento/B06C03-grafos-y-gestion-de-contradicciones.md) | Modelar conceptos y procedencia | 3 | [Solución](../solutions/B06C03.md) · [Diagrama](../assets/diagramas/clases/B06C03.svg) |
 | [B06C04 · Gestión de referencias y notas](06-motor-de-conocimiento/B06C04-gestion-de-referencias-y-notas.md) | Mantener trazable el camino de la fuente al manuscrito | 4 | [Solución](../solutions/B06C04.md) · [Diagrama](../assets/diagramas/clases/B06C04.svg) |
+| [B06C05 · Cómo leer un artículo científico](06-motor-de-conocimiento/B06C05-como-leer-un-articulo-cientifico.md) | Leer un paper con método y decidir cuánto creerle | 4 | [Solución](../solutions/B06C05.md) · [Diagrama](../assets/diagramas/clases/B06C05.svg) |
 
 ## 07 · Laboratorios
 
@@ -145,6 +147,7 @@
 | [B07C04 · Limpieza y documentación de datos](07-laboratorios/B07C04-limpieza-y-documentacion-de-datos.md) | Transformar datos sin perder procedencia | 4 | [Solución](../solutions/B07C04.md) · [Diagrama](../assets/diagramas/clases/B07C04.svg) |
 | [B07C05 · Visualización honesta](07-laboratorios/B07C05-visualizacion-honesta.md) | Elegir y auditar gráficos que no induzcan a error | 4 | [Solución](../solutions/B07C05.md) · [Diagrama](../assets/diagramas/clases/B07C05.svg) |
 | [B07C06 · Control de versiones para investigación](07-laboratorios/B07C06-control-de-versiones-para-investigacion.md) | Usar Git para reconstruir cualquier resultado | 4 | [Solución](../solutions/B07C06.md) · [Diagrama](../assets/diagramas/clases/B07C06.svg) |
+| [B07C07 · Estadística inferencial](07-laboratorios/B07C07-estadistica-inferencial.md) | Interpretar pruebas, valores p, intervalos y tamaños de efecto sin engañarse | 4 | [Solución](../solutions/B07C07.md) · [Diagrama](../assets/diagramas/clases/B07C07.svg) |
 
 ## 08 · Evaluación
 
@@ -188,6 +191,7 @@
 | [B11C03 · Revisión por pares y respuesta](11-publicacion-cientifica/B11C03-revision-por-pares-y-respuesta.md) | Incorporar críticas sin ocultar errores | 3 | [Solución](../solutions/B11C03.md) · [Diagrama](../assets/diagramas/clases/B11C03.svg) |
 | [B11C04 · Figuras y tablas científicas](11-publicacion-cientifica/B11C04-figuras-y-tablas-cientificas.md) | Componer figuras y tablas que se sostengan sin el texto | 4 | [Solución](../solutions/B11C04.md) · [Diagrama](../assets/diagramas/clases/B11C04.svg) |
 | [B11C05 · Resultados nulos y negativos](11-publicacion-cientifica/B11C05-resultados-nulos-y-negativos.md) | Informar lo que no funcionó con el mismo rigor | 4 | [Solución](../solutions/B11C05.md) · [Diagrama](../assets/diagramas/clases/B11C05.svg) |
+| [B11C06 · Presentar en un congreso: póster y ponencia](11-publicacion-cientifica/B11C06-presentar-en-un-congreso-poster-y-ponencia.md) | Comunicar una investigación en vivo, en un póster y en diez minutos | 4 | [Solución](../solutions/B11C06.md) · [Diagrama](../assets/diagramas/clases/B11C06.svg) |
 
 ## 12 · Investigación interdisciplinaria
 
@@ -299,6 +303,7 @@
 | [B21C02 · Revistas, editoriales, congresos e índices](21-ecosistema-mundial-de-publicacion-cientifica/B21C02-revistas-editoriales-congresos-e-indices.md) | Evaluar un canal de publicación y detectar prácticas engañosas | 4 | [Solución](../solutions/B21C02.md) · [Diagrama](../assets/diagramas/clases/B21C02.svg) |
 | [B21C03 · Archivos, buscadores e infraestructura](21-ecosistema-mundial-de-publicacion-cientifica/B21C03-archivos-buscadores-e-infraestructura.md) | Relacionar arXiv, Zenodo, HAL, SciELO y buscadores | 4 | [Solución](../solutions/B21C03.md) · [Diagrama](../assets/diagramas/clases/B21C03.svg) |
 | [B21C04 · Revistas y congresos depredadores](21-ecosistema-mundial-de-publicacion-cientifica/B21C04-revistas-y-congresos-depredadores.md) | Evaluar un canal antes de enviar o pagar | 4 | [Solución](../solutions/B21C04.md) · [Diagrama](../assets/diagramas/clases/B21C04.svg) |
+| [B21C05 · Revistas y webs científicas: dónde leer y dónde publicar](21-ecosistema-mundial-de-publicacion-cientifica/B21C05-revistas-y-webs-cientificas.md) | Encontrar literatura y elegir revista usando los sitios correctos | 4 | [Solución](../solutions/B21C05.md) · [Diagrama](../assets/diagramas/clases/B21C05.svg) |
 
 ## 22 · Identidad, reputación y trayectoria científica
 

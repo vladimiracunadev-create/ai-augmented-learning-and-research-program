@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B21C02 · Revistas, editoriales, congresos e índices](B21C02-revistas-editoriales-congresos-e-indices.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B21C04 · Revistas y congresos depredadores →](B21C04-revistas-y-congresos-depredadores.md) |
 <!-- /nav -->
@@ -196,7 +196,7 @@ Añadir fuentes con cobertura regional (SciELO, repositorios institucionales, ac
 - [ORCID, What is an ORCID iD?](https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B21C02 · Revistas, editoriales, congresos e índices](B21C02-revistas-editoriales-congresos-e-indices.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B21C04 · Revistas y congresos depredadores →](B21C04-revistas-y-congresos-depredadores.md) |
 <!-- /nav -->

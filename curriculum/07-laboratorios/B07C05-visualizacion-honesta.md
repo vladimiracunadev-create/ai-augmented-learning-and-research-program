@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 5 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 5 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B07C04 · Limpieza y documentación de datos](B07C04-limpieza-y-documentacion-de-datos.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C06 · Control de versiones para investigación →](B07C06-control-de-versiones-para-investigacion.md) |
 <!-- /nav -->
@@ -172,7 +172,7 @@ Auditoría de una figura ajena y par de figuras propias (engañosa y honesta) co
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 5 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 5 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B07C04 · Limpieza y documentación de datos](B07C04-limpieza-y-documentacion-de-datos.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C06 · Control de versiones para investigación →](B07C06-control-de-versiones-para-investigacion.md) |
 <!-- /nav -->

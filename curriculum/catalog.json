@@ -189,6 +189,15 @@
     "path": "curriculum/04-metodologia-cientifica/B04C07-muestreo-y-potencia.md"
   },
   {
+    "id": "B04C08",
+    "block": 4,
+    "block_title": "Metodología científica",
+    "title": "Diseño de encuestas y entrevistas",
+    "hours": 4,
+    "objective": "Construir un cuestionario y una pauta de entrevista que no induzcan la respuesta",
+    "path": "curriculum/04-metodologia-cientifica/B04C08-diseno-de-encuestas-y-entrevistas.md"
+  },
+  {
     "id": "B05C01",
     "block": 5,
     "block_title": "Agentes e IA",
@@ -270,6 +279,15 @@
     "path": "curriculum/06-motor-de-conocimiento/B06C04-gestion-de-referencias-y-notas.md"
   },
   {
+    "id": "B06C05",
+    "block": 6,
+    "block_title": "Motor de conocimiento",
+    "title": "Cómo leer un artículo científico",
+    "hours": 4,
+    "objective": "Leer un paper con método y decidir cuánto creerle",
+    "path": "curriculum/06-motor-de-conocimiento/B06C05-como-leer-un-articulo-cientifico.md"
+  },
+  {
     "id": "B07C01",
     "block": 7,
     "block_title": "Laboratorios",
@@ -322,6 +340,15 @@
     "hours": 4,
     "objective": "Usar Git para reconstruir cualquier resultado",
     "path": "curriculum/07-laboratorios/B07C06-control-de-versiones-para-investigacion.md"
+  },
+  {
+    "id": "B07C07",
+    "block": 7,
+    "block_title": "Laboratorios",
+    "title": "Estadística inferencial",
+    "hours": 4,
+    "objective": "Interpretar pruebas, valores p, intervalos y tamaños de efecto sin engañarse",
+    "path": "curriculum/07-laboratorios/B07C07-estadistica-inferencial.md"
   },
   {
     "id": "B08C01",
@@ -457,6 +484,15 @@
     "hours": 4,
     "objective": "Informar lo que no funcionó con el mismo rigor",
     "path": "curriculum/11-publicacion-cientifica/B11C05-resultados-nulos-y-negativos.md"
+  },
+  {
+    "id": "B11C06",
+    "block": 11,
+    "block_title": "Publicación científica",
+    "title": "Presentar en un congreso: póster y ponencia",
+    "hours": 4,
+    "objective": "Comunicar una investigación en vivo, en un póster y en diez minutos",
+    "path": "curriculum/11-publicacion-cientifica/B11C06-presentar-en-un-congreso-poster-y-ponencia.md"
   },
   {
     "id": "B12C01",
@@ -826,6 +862,15 @@
     "hours": 4,
     "objective": "Evaluar un canal antes de enviar o pagar",
     "path": "curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C04-revistas-y-congresos-depredadores.md"
+  },
+  {
+    "id": "B21C05",
+    "block": 21,
+    "block_title": "Ecosistema mundial de publicación científica",
+    "title": "Revistas y webs científicas: dónde leer y dónde publicar",
+    "hours": 4,
+    "objective": "Encontrar literatura y elegir revista usando los sitios correctos",
+    "path": "curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C05-revistas-y-webs-cientificas.md"
   },
   {
     "id": "B22C01",

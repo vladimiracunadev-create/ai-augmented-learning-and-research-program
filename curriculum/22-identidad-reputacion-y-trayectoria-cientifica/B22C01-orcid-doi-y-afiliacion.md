@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 3 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B21C04 · Revistas y congresos depredadores](../21-ecosistema-mundial-de-publicacion-cientifica/B21C04-revistas-y-congresos-depredadores.md) | [Bloque 22](README.md) · [Índice](../INDEX.md) | [B22C02 · Portafolio, contribuciones y trayectoria →](B22C02-portafolio-contribuciones-y-trayectoria.md) |
+| [← B21C05 · Revistas y webs científicas: dónde leer y dónde publicar](../21-ecosistema-mundial-de-publicacion-cientifica/B21C05-revistas-y-webs-cientificas.md) | [Bloque 22](README.md) · [Índice](../INDEX.md) | [B22C02 · Portafolio, contribuciones y trayectoria →](B22C02-portafolio-contribuciones-y-trayectoria.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -195,5 +195,5 @@ El dígito es 9: se recorre la base sumando cada cifra al acumulado y duplicando
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 3 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B21C04 · Revistas y congresos depredadores](../21-ecosistema-mundial-de-publicacion-cientifica/B21C04-revistas-y-congresos-depredadores.md) | [Bloque 22](README.md) · [Índice](../INDEX.md) | [B22C02 · Portafolio, contribuciones y trayectoria →](B22C02-portafolio-contribuciones-y-trayectoria.md) |
+| [← B21C05 · Revistas y webs científicas: dónde leer y dónde publicar](../21-ecosistema-mundial-de-publicacion-cientifica/B21C05-revistas-y-webs-cientificas.md) | [Bloque 22](README.md) · [Índice](../INDEX.md) | [B22C02 · Portafolio, contribuciones y trayectoria →](B22C02-portafolio-contribuciones-y-trayectoria.md) |
 <!-- /nav -->

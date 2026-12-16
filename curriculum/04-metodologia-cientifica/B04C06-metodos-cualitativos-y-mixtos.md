@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 6 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 6 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C05 · Inferencia causal](B04C05-inferencia-causal.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C07 · Muestreo y potencia →](B04C07-muestreo-y-potencia.md) |
 <!-- /nav -->
@@ -181,7 +181,7 @@ Fila: cuantitativo, 85 % satisfecho; cualitativo, se recibe y no se usa; inferen
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 6 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 6 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C05 · Inferencia causal](B04C05-inferencia-causal.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C07 · Muestreo y potencia →](B04C07-muestreo-y-potencia.md) |
 <!-- /nav -->

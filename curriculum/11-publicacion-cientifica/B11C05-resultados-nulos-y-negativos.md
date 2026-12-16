@@ -1,7 +1,7 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 5 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 5 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B11C04 · Figuras y tablas científicas](B11C04-figuras-y-tablas-cientificas.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B12C01 · Pensamiento sistémico →](../12-investigacion-interdisciplinaria/B12C01-pensamiento-sistemico.md) |
+| [← B11C04 · Figuras y tablas científicas](B11C04-figuras-y-tablas-cientificas.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C06 · Presentar en un congreso: póster y ponencia →](B11C06-presentar-en-un-congreso-poster-y-ponencia.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -178,7 +178,7 @@ Busca en tu disciplina un resultado nulo publicado o un registro de estudio sin 
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 5 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 5 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B11C04 · Figuras y tablas científicas](B11C04-figuras-y-tablas-cientificas.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B12C01 · Pensamiento sistémico →](../12-investigacion-interdisciplinaria/B12C01-pensamiento-sistemico.md) |
+| [← B11C04 · Figuras y tablas científicas](B11C04-figuras-y-tablas-cientificas.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C06 · Presentar en un congreso: póster y ponencia →](B11C06-presentar-en-un-congreso-poster-y-ponencia.md) |
 <!-- /nav -->

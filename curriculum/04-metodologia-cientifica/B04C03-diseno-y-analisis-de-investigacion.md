@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C02 · Revisión del estado del arte](B04C02-revision-del-estado-del-arte.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C04 · Validez y amenazas a la inferencia →](B04C04-validez-y-amenazas-a-la-inferencia.md) |
 <!-- /nav -->
@@ -171,7 +171,7 @@ Construye de antemano 16 conjuntos de problemas de dificultad parecida y asigna 
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C02 · Revisión del estado del arte](B04C02-revision-del-estado-del-arte.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C04 · Validez y amenazas a la inferencia →](B04C04-validez-y-amenazas-a-la-inferencia.md) |
 <!-- /nav -->

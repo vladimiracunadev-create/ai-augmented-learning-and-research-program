@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B04C07 · Muestreo y potencia](../04-metodologia-cientifica/B04C07-muestreo-y-potencia.md) | [Bloque 05](README.md) · [Índice](../INDEX.md) | [B05C02 · Prompts, contexto y trazabilidad →](B05C02-prompts-contexto-y-trazabilidad.md) |
+| [← B04C08 · Diseño de encuestas y entrevistas](../04-metodologia-cientifica/B04C08-diseno-de-encuestas-y-entrevistas.md) | [Bloque 05](README.md) · [Índice](../INDEX.md) | [B05C02 · Prompts, contexto y trazabilidad →](B05C02-prompts-contexto-y-trazabilidad.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -188,5 +188,5 @@ Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, cor
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B04C07 · Muestreo y potencia](../04-metodologia-cientifica/B04C07-muestreo-y-potencia.md) | [Bloque 05](README.md) · [Índice](../INDEX.md) | [B05C02 · Prompts, contexto y trazabilidad →](B05C02-prompts-contexto-y-trazabilidad.md) |
+| [← B04C08 · Diseño de encuestas y entrevistas](../04-metodologia-cientifica/B04C08-diseno-de-encuestas-y-entrevistas.md) | [Bloque 05](README.md) · [Índice](../INDEX.md) | [B05C02 · Prompts, contexto y trazabilidad →](B05C02-prompts-contexto-y-trazabilidad.md) |
 <!-- /nav -->

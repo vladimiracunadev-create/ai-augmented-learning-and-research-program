@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 5 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 5 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C04 · Validez y amenazas a la inferencia](B04C04-validez-y-amenazas-a-la-inferencia.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C06 · Métodos cualitativos y mixtos →](B04C06-metodos-cualitativos-y-mixtos.md) |
 <!-- /nav -->
@@ -196,7 +196,7 @@ Se compara el resultado posterior de quienes puntuaron justo por debajo de 50 co
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 5 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 5 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C04 · Validez y amenazas a la inferencia](B04C04-validez-y-amenazas-a-la-inferencia.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C06 · Métodos cualitativos y mixtos →](B04C06-metodos-cualitativos-y-mixtos.md) |
 <!-- /nav -->

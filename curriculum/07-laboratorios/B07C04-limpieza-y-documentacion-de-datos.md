@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B07C03 · Simulación y experimentos controlados](B07C03-simulacion-y-experimentos-controlados.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C05 · Visualización honesta →](B07C05-visualizacion-honesta.md) |
 <!-- /nav -->
@@ -188,7 +188,7 @@ Carpeta con crudo intacto, script de limpieza, bitácora con conteos por regla y
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B07C03 · Simulación y experimentos controlados](B07C03-simulacion-y-experimentos-controlados.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C05 · Visualización honesta →](B07C05-visualizacion-honesta.md) |
 <!-- /nav -->

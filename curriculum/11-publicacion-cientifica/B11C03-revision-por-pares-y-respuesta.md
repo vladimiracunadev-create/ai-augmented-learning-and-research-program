@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B11C02 · Replicación y artefactos abiertos](B11C02-replicacion-y-artefactos-abiertos.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C04 · Figuras y tablas científicas →](B11C04-figuras-y-tablas-cientificas.md) |
 <!-- /nav -->
@@ -181,7 +181,7 @@ Busca una fuente primaria o un manual técnico pertinente y contrasta su definic
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B11C02 · Replicación y artefactos abiertos](B11C02-replicacion-y-artefactos-abiertos.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C04 · Figuras y tablas científicas →](B11C04-figuras-y-tablas-cientificas.md) |
 <!-- /nav -->

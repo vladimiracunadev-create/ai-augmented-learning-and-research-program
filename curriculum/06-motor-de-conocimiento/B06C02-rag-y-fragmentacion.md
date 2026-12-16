@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B06C01 · Búsqueda bibliográfica y fuentes](B06C01-busqueda-bibliografica-y-fuentes.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B06C03 · Grafos y gestión de contradicciones →](B06C03-grafos-y-gestion-de-contradicciones.md) |
 <!-- /nav -->
@@ -203,7 +203,7 @@ Antes: (0,70·50 − 0,90·10)/40 = (35 − 9)/40 = 0,65. Después: (0,78·50 �
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B06C01 · Búsqueda bibliográfica y fuentes](B06C01-busqueda-bibliografica-y-fuentes.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B06C03 · Grafos y gestión de contradicciones →](B06C03-grafos-y-gestion-de-contradicciones.md) |
 <!-- /nav -->

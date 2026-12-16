@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C03 · Diseño y análisis de investigación](B04C03-diseno-y-analisis-de-investigacion.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C05 · Inferencia causal →](B04C05-inferencia-causal.md) |
 <!-- /nav -->
@@ -187,7 +187,7 @@ Selección 1: quien elige el curso con IA tiene más experiencia; medir desempe�
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C03 · Diseño y análisis de investigación](B04C03-diseno-y-analisis-de-investigacion.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C05 · Inferencia causal →](B04C05-inferencia-causal.md) |
 <!-- /nav -->

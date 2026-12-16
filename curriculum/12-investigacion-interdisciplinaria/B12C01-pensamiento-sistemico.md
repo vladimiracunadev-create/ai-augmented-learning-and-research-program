@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B11C05 · Resultados nulos y negativos](../11-publicacion-cientifica/B11C05-resultados-nulos-y-negativos.md) | [Bloque 12](README.md) · [Índice](../INDEX.md) | [B12C02 · Traducción entre disciplinas →](B12C02-traduccion-entre-disciplinas.md) |
+| [← B11C06 · Presentar en un congreso: póster y ponencia](../11-publicacion-cientifica/B11C06-presentar-en-un-congreso-poster-y-ponencia.md) | [Bloque 12](README.md) · [Índice](../INDEX.md) | [B12C02 · Traducción entre disciplinas →](B12C02-traduccion-entre-disciplinas.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -217,5 +217,5 @@ Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, cor
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B11C05 · Resultados nulos y negativos](../11-publicacion-cientifica/B11C05-resultados-nulos-y-negativos.md) | [Bloque 12](README.md) · [Índice](../INDEX.md) | [B12C02 · Traducción entre disciplinas →](B12C02-traduccion-entre-disciplinas.md) |
+| [← B11C06 · Presentar en un congreso: póster y ponencia](../11-publicacion-cientifica/B11C06-presentar-en-un-congreso-poster-y-ponencia.md) | [Bloque 12](README.md) · [Índice](../INDEX.md) | [B12C02 · Traducción entre disciplinas →](B12C02-traduccion-entre-disciplinas.md) |
 <!-- /nav -->

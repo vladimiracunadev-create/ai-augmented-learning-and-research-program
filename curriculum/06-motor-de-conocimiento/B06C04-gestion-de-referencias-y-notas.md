@@ -1,7 +1,7 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B06C03 · Grafos y gestión de contradicciones](B06C03-grafos-y-gestion-de-contradicciones.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B07C01 · Entorno reproducible →](../07-laboratorios/B07C01-entorno-reproducible.md) |
+| [← B06C03 · Grafos y gestión de contradicciones](B06C03-grafos-y-gestion-de-contradicciones.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B06C05 · Cómo leer un artículo científico →](B06C05-como-leer-un-articulo-cientifico.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -208,7 +208,7 @@ Listas: 22 de 34, un 64,7 %. Pendientes: 12. Orden: primero las 3 sin entrada, p
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B06C03 · Grafos y gestión de contradicciones](B06C03-grafos-y-gestion-de-contradicciones.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B07C01 · Entorno reproducible →](../07-laboratorios/B07C01-entorno-reproducible.md) |
+| [← B06C03 · Grafos y gestión de contradicciones](B06C03-grafos-y-gestion-de-contradicciones.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B06C05 · Cómo leer un artículo científico →](B06C05-como-leer-un-articulo-cientifico.md) |
 <!-- /nav -->

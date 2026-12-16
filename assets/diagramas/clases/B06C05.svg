@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Leer un artículo y decidir cuánto creerle</title><desc>Tres pasadas de lectura con su pregunta y su salida, y la escalera que separa método, resultado e interpretación en el ejemplo ficticio</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Leer un artículo y decidir cuánto creerle</text>
+<rect x="30" y="75" width="270" height="135" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="165" y="110" font-weight="bold">Pasada 1 · 5 a 10 min</tspan><tspan x="165" y="145">¿de qué trata?</tspan><tspan x="165" y="180">sale: ¿sigo leyendo?</tspan></text>
+<line x1="300" y1="142" x2="345" y2="142" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="345" y="75" width="270" height="135" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="480" y="110" font-weight="bold">Pasada 2 · hasta 1 hora</tspan><tspan x="480" y="145">¿qué sostiene?</tspan><tspan x="480" y="180">sale: afirmación y datos</tspan></text>
+<line x1="615" y1="142" x2="660" y2="142" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="660" y="75" width="270" height="135" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="795" y="110" font-weight="bold">Pasada 3 · horas</tspan><tspan x="795" y="145">¿dónde podría fallar?</tspan><tspan x="795" y="180">sale: veredicto</tspan></text>
+<text x="480" y="268" font-size="19" fill="#0f172a" text-anchor="middle" font-weight="bold">Se le cree a cada peldaño por separado (ejemplo ficticio)</text>
+<rect x="30" y="295" width="270" height="150" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="165" y="335" font-weight="bold">Método</tspan><tspan x="165" y="373">principal: prueba a 30 días</tspan><tspan x="165" y="405">abandono: 36,7 % y 10 %</tspan></text>
+<line x1="300" y1="370" x2="345" y2="370" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="345" y="295" width="270" height="150" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="480" y="335" font-weight="bold">Resultado</tspan><tspan x="480" y="373">inmediata: +6,0 puntos</tspan><tspan x="480" y="405">a 30 días: +1,5 (−4,5 a 7,5)</tspan></text>
+<line x1="615" y1="370" x2="660" y2="370" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="660" y="295" width="270" height="150" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="795" y="335" font-weight="bold">Interpretación</tspan><tspan x="795" y="373">«mejora el aprendizaje»</tspan><tspan x="795" y="405">no sostenida</tspan></text>
+<text x="480" y="495" font-size="18" fill="#b91c1c" text-anchor="middle">tablas y figuras antes que la discusión</text></svg>

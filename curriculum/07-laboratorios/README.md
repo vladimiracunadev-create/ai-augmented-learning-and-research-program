@@ -3,10 +3,10 @@
 
 # 📘 Bloque 07 — Laboratorios
 
-**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](../INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
@@ -28,7 +28,7 @@
 
 Este bloque se ocupa del momento en que una afirmación tiene que salir de unos datos y de un procedimiento. Ahora toca producir un número, una tabla o una figura y poder responder por ellos: de dónde salieron, cómo se obtienen otra vez, qué dicen y qué no dicen.
 
-Son seis clases y ninguna exige infraestructura especial. Se trabaja con archivos de texto, Python 3.11 o superior con su biblioteca estándar, Git para la última clase y datos sintéticos. Un laboratorio pequeño permite comprobar a mano cada resultado.
+Son siete clases y ninguna exige infraestructura especial. Se trabaja con archivos de texto, Python 3.11 o superior con su biblioteca estándar, Git para la clase de control de versiones (B07C06) y datos sintéticos. Un laboratorio pequeño permite comprobar a mano cada resultado.
 
 ## Por qué está en este lugar de la ruta
 
@@ -44,8 +44,9 @@ El bloque viene después de [metodología científica](../04-metodologia-cientif
 | [B07C04 · Limpieza y documentación de datos](B07C04-limpieza-y-documentacion-de-datos.md) | Transformar datos sin perder procedencia | 4 | [Ver](../../solutions/B07C04.md) |
 | [B07C05 · Visualización honesta](B07C05-visualizacion-honesta.md) | Elegir y auditar gráficos que no induzcan a error | 4 | [Ver](../../solutions/B07C05.md) |
 | [B07C06 · Control de versiones para investigación](B07C06-control-de-versiones-para-investigacion.md) | Usar Git para reconstruir cualquier resultado | 4 | [Ver](../../solutions/B07C06.md) |
+| [B07C07 · Estadística inferencial](B07C07-estadistica-inferencial.md) | Interpretar pruebas, valores p, intervalos y tamaños de efecto sin engañarse | 4 | [Ver](../../solutions/B07C07.md) |
 
-En total son unas 21 horas sugeridas, adaptables. Abre cada solución solo después de tu propio intento.
+En total son unas 25 horas sugeridas, adaptables. Abre cada solución solo después de tu propio intento.
 
 ## Clase por clase
 
@@ -83,12 +84,19 @@ Cuesta renunciar a la figura más persuasiva cuando es la que favorece tu posici
 
 Pregunta con qué estado exacto del proyecto salió el número que informaste. La idea central es usar pocos elementos de Git con disciplina: commits pequeños con mensajes que expliquen la decisión y una etiqueta puesta el día en que se envía algo. El ejemplo recupera un 80,0 informado cuando el proyecto actual ya produce 89,5.
 
-Lo que cuesta es el hábito, y también recordar lo que Git no hace: no guarda el entorno, no debe guardar datos personales y no convierte en correcto un análisis. Cierra el bloque porque reúne manifiesto, reglas de limpieza y figuras bajo un mismo estado recuperable.
+Lo que cuesta es el hábito, y también recordar lo que Git no hace: no guarda el entorno, no debe guardar datos personales y no convierte en correcto un análisis. Reúne manifiesto, reglas de limpieza y figuras bajo un mismo estado recuperable.
+
+### B07C07 · Estadística inferencial
+
+La pregunta es qué puedes afirmar más allá de los casos que mediste. La idea central es leer en orden la magnitud, el intervalo de confianza y recién después el valor p, sabiendo qué contesta cada uno. El ejemplo compara dos grupos ficticios con una prueba de permutación y un bootstrap de biblioteca estándar, y cae a propósito en la zona incómoda: 5 puntos de diferencia, p = 0,09 y un intervalo que incluye el cero y también efectos grandes.
+
+Lo que cuesta es no convertir «no significativo» en «no hay efecto». Se apoya en B07C02 para la dispersión y en B07C03 para pensar en repeticiones con azar, y cierra el bloque con la conclusión que se escribe sobre todo lo anterior.
 
 ## Al terminar podrás
 
 - Entregar un análisis pequeño que otra persona ejecute siguiendo solo tus instrucciones.
 - Informar centro, dispersión y tamaño muestral, y redactar la conclusión con el alcance que corresponde.
+- Interpretar un valor p, un intervalo de confianza y un tamaño de efecto, e informarlos juntos.
 - Construir una simulación simple para poner a prueba una explicación y describir su sensibilidad a un supuesto.
 - Limpiar un conjunto de datos dejando reglas, conteos y procedencia.
 - Producir y auditar figuras, incluido su pie y su texto alternativo.
@@ -96,7 +104,7 @@ Lo que cuesta es el hábito, y también recordar lo que Git no hace: no guarda e
 
 ## El hilo entre las clases
 
-El bloque sigue la vida de un resultado. Primero se asegura que pueda **volver a producirse** (01). Después se aprende a **leerlo** sin exagerar (02) y a **desconfiar de su explicación más cómoda** construyendo mundos donde esa explicación es falsa (03). Con eso se retrocede al origen, los **datos imperfectos** de los que sale (04), se avanza hacia su forma más persuasiva y más peligrosa, la **figura** (05), y se termina por **fijar todo en el tiempo** (06).
+El bloque sigue la vida de un resultado. Primero se asegura que pueda **volver a producirse** (01). Después se aprende a **leerlo** sin exagerar (02) y a **desconfiar de su explicación más cómoda** construyendo mundos donde esa explicación es falsa (03). Con eso se retrocede al origen, los **datos imperfectos** de los que sale (04), se avanza hacia su forma más persuasiva y más peligrosa, la **figura** (05), después se aprende a **fijar todo en el tiempo** (06) y se termina por decidir **qué se puede inferir** más allá de la muestra (07).
 
 ## Debates abiertos
 

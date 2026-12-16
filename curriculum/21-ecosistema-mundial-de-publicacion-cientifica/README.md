@@ -3,10 +3,10 @@
 
 # 📘 Bloque 21 — Ecosistema mundial de publicación científica
 
-**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](../INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
@@ -43,8 +43,9 @@ El [bloque 20](../20-tipologia-de-articulos-tesis-y-publicaciones/README.md) def
 | [B21C02 — Revistas, editoriales, congresos e índices](B21C02-revistas-editoriales-congresos-e-indices.md) | Evaluar un canal de publicación y detectar prácticas engañosas | 4 | [Solución](../../solutions/B21C02.md) |
 | [B21C03 — Archivos, buscadores e infraestructura](B21C03-archivos-buscadores-e-infraestructura.md) | Relacionar arXiv, Zenodo, HAL, SciELO y buscadores | 4 | [Solución](../../solutions/B21C03.md) |
 | [B21C04 — Revistas y congresos depredadores](B21C04-revistas-y-congresos-depredadores.md) | Evaluar un canal antes de enviar o pagar | 4 | [Solución](../../solutions/B21C04.md) |
+| [B21C05 — Revistas y webs científicas: dónde leer y dónde publicar](B21C05-revistas-y-webs-cientificas.md) | Encontrar literatura y elegir revista usando los sitios correctos | 4 | [Solución](../../solutions/B21C05.md) |
 
-Dedicación orientativa total: 16 horas, ampliable según diagnóstico y práctica.
+Dedicación orientativa total: 20 horas, ampliable según diagnóstico y práctica.
 
 ## Clase por clase
 
@@ -70,7 +71,13 @@ Lo que cuesta es el hábito de registrar procedencia: servicio, fecha, identific
 
 La pregunta es cuánta evidencia hace falta para no enviar, para no pagar y, aparte, para acusar. La idea central es una verificación en cuatro capas (identidad, proceso, dinero y derechos, obra publicada) combinada con razonamiento sobre señales débiles, señales fuertes y falsos positivos. El caso es el de una autora que ya envió, recibió una aceptación sin revisión y ahora le cobran incluso por retirar el artículo.
 
-Cuesta actuar con calma cuando hay presión y vergüenza, y cuesta también no castigar a revistas legítimas con pocos recursos. Cierra el bloque integrando las tres clases anteriores y conecta con integridad y corrección en el bloque 29.
+Cuesta actuar con calma cuando hay presión y vergüenza, y cuesta también no castigar a revistas legítimas con pocos recursos. Integra el criterio de las tres clases anteriores y conecta con integridad y corrección en el bloque 29.
+
+### B21C05 — Revistas y webs científicas: dónde leer y dónde publicar
+
+La pregunta es qué sitio abrir, qué escribir y cómo filtrar. La idea central es una ruta en cinco pasos: explorar en un buscador general, precisar en una base disciplinar, situar la pregunta en Latinoamérica y en Chile, leer por vías legales y sacar de esa bibliografía las revistas candidatas. El caso sigue a un profesor que concluyó que «no hay nada» sobre su tema y que tiene que llevar diez referencias y tres revistas a su tutora.
+
+Cuesta registrar cada consulta de forma que otra persona pueda repetirla y usar los cuartiles sin convertirlos en una medida de calidad. Cierra el bloque llevando las cuatro clases anteriores a la práctica diaria y se apoya en el [directorio de revistas y webs científicas](../../docs/REVISTAS-Y-WEBS.md).
 
 ## Al terminar podrás
 
@@ -79,10 +86,11 @@ Cuesta actuar con calma cuando hay presión y vergüenza, y cuesta también no c
 - Seguir un trabajo entre versiones, resolver identificadores y citar el objeto correcto.
 - Verificar un canal desde fuera y documentar lo comprobado y lo no comprobable.
 - Trazar un plan de respuesta si un envío salió mal.
+- Buscar literatura en fuentes generales, disciplinares y latinoamericanas, conseguirla legalmente y elegir revistas candidatas con criterios explícitos.
 
 ## Hilo entre las clases
 
-Las cuatro clases repiten una misma operación sobre objetos distintos: **no inferir un proceso a partir de una apariencia**. Estar en un servidor no informa sobre arbitraje (C01). Cobrar o no cobrar no informa por sí solo sobre calidad (C02). Aparecer en un buscador o tener un identificador no informa sobre evaluación ni sobre qué versión se está leyendo (C03). Y tener web, comité e ISSN en pantalla no informa sobre identidad (C04). En cada caso, la respuesta se obtiene preguntando qué proceso ocurrió y dónde quedó constancia.
+Las cinco clases repiten una misma operación sobre objetos distintos: **no inferir un proceso a partir de una apariencia**. Estar en un servidor no informa sobre arbitraje (C01). Cobrar o no cobrar no informa por sí solo sobre calidad (C02). Aparecer en un buscador o tener un identificador no informa sobre evaluación ni sobre qué versión se está leyendo (C03). Y tener web, comité e ISSN en pantalla no informa sobre identidad (C04). Y tener un cuartil alto, o no aparecer en un buscador, no informa sobre la calidad de un artículo ni sobre su existencia (C05). En cada caso, la respuesta se obtiene preguntando qué proceso ocurrió y dónde quedó constancia.
 
 ## Debates abiertos
 
@@ -93,7 +101,7 @@ Las cuatro clases repiten una misma operación sobre objetos distintos: **no inf
 
 ## Cómo estudiar el bloque
 
-Trabaja con un manuscrito real tuyo o con uno ficticio que mantengas durante las cuatro clases. Ten abierta una hoja de procedencia desde el primer día: cada política consultada entra con URL y fecha. Sigue el orden propuesto; si tienes una invitación o una factura sobre la mesa hoy, empieza por B21C04 y vuelve después. Ninguna práctica exige enviar, pagar ni crear cuentas.
+Trabaja con un manuscrito real tuyo o con uno ficticio que mantengas durante las cinco clases. Ten abierta una hoja de procedencia desde el primer día: cada política consultada entra con URL y fecha. Sigue el orden propuesto; si tienes una invitación o una factura sobre la mesa hoy, empieza por B21C04 y vuelve después. Ninguna práctica exige enviar, pagar ni crear cuentas.
 
 ## Para dar el bloque por cerrado
 

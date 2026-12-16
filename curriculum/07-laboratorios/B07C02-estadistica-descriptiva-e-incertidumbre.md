@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B07C01 · Entorno reproducible](B07C01-entorno-reproducible.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C03 · Simulación y experimentos controlados →](B07C03-simulacion-y-experimentos-controlados.md) |
 <!-- /nav -->
@@ -172,7 +172,7 @@ Busca una fuente primaria o un manual técnico pertinente y contrasta su definic
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B07C01 · Entorno reproducible](B07C01-entorno-reproducible.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C03 · Simulación y experimentos controlados →](B07C03-simulacion-y-experimentos-controlados.md) |
 <!-- /nav -->

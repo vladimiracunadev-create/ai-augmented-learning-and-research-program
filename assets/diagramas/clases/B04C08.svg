@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Dónde una pregunta puede inducir la respuesta</title><desc>Cuatro pasos para responder una pregunta (comprender, recordar, juzgar y contestar), con la forma de inducción propia de cada paso y su corrección</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Dónde una pregunta puede inducir la respuesta</text>
+<rect x="24" y="84" width="204" height="62" rx="10" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+<text x="126" y="123" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">1. Comprender</text>
+<rect x="24" y="186" width="204" height="118" rx="10" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2"/>
+<text x="126" y="218" font-size="16" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Induce si</text>
+<text x="126" y="254" font-size="18" fill="#334155" text-anchor="middle">Presupone</text>
+<text x="126" y="279" font-size="18" fill="#334155" text-anchor="middle">que usas IA</text>
+<rect x="24" y="344" width="204" height="118" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="126" y="376" font-size="16" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Corrección</text>
+<text x="126" y="412" font-size="18" fill="#334155" text-anchor="middle">Poner antes</text>
+<text x="126" y="437" font-size="18" fill="#334155" text-anchor="middle">un filtro</text>
+<line x1="231" y1="115" x2="257" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="126" y1="307" x2="126" y2="341" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="260" y="84" width="204" height="62" rx="10" fill="#15803d" stroke="#15803d" stroke-width="2"/>
+<text x="362" y="123" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">2. Recordar</text>
+<rect x="260" y="186" width="204" height="118" rx="10" fill="#f8fafc" stroke="#15803d" stroke-width="2"/>
+<text x="362" y="218" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">Induce si</text>
+<text x="362" y="254" font-size="18" fill="#334155" text-anchor="middle">Pide contar</text>
+<text x="362" y="279" font-size="18" fill="#334155" text-anchor="middle">un año entero</text>
+<rect x="260" y="344" width="204" height="118" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="362" y="376" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">Corrección</text>
+<text x="362" y="412" font-size="18" fill="#334155" text-anchor="middle">Acotar a los</text>
+<text x="362" y="437" font-size="18" fill="#334155" text-anchor="middle">últimos 7 días</text>
+<line x1="467" y1="115" x2="493" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="362" y1="307" x2="362" y2="341" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="496" y="84" width="204" height="62" rx="10" fill="#b45309" stroke="#b45309" stroke-width="2"/>
+<text x="598" y="123" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">3. Juzgar</text>
+<rect x="496" y="186" width="204" height="118" rx="10" fill="#f8fafc" stroke="#b45309" stroke-width="2"/>
+<text x="598" y="218" font-size="16" fill="#b45309" text-anchor="middle" font-weight="bold">Induce si</text>
+<text x="598" y="254" font-size="18" fill="#334155" text-anchor="middle">Adelanta cuál</text>
+<text x="598" y="279" font-size="18" fill="#334155" text-anchor="middle">es la opinión</text>
+<rect x="496" y="344" width="204" height="118" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="598" y="376" font-size="16" fill="#b45309" text-anchor="middle" font-weight="bold">Corrección</text>
+<text x="598" y="412" font-size="18" fill="#334155" text-anchor="middle">Nombrar los</text>
+<text x="598" y="437" font-size="18" fill="#334155" text-anchor="middle">dos polos</text>
+<line x1="703" y1="115" x2="729" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="598" y1="307" x2="598" y2="341" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="732" y="84" width="204" height="62" rx="10" fill="#b91c1c" stroke="#b91c1c" stroke-width="2"/>
+<text x="834" y="123" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">4. Contestar</text>
+<rect x="732" y="186" width="204" height="118" rx="10" fill="#f8fafc" stroke="#b91c1c" stroke-width="2"/>
+<text x="834" y="218" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">Induce si</text>
+<text x="834" y="254" font-size="18" fill="#334155" text-anchor="middle">Confesar</text>
+<text x="834" y="279" font-size="18" fill="#334155" text-anchor="middle">tiene un costo</text>
+<rect x="732" y="344" width="204" height="118" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="834" y="376" font-size="16" fill="#b91c1c" text-anchor="middle" font-weight="bold">Corrección</text>
+<text x="834" y="412" font-size="18" fill="#334155" text-anchor="middle">Anonimato y</text>
+<text x="834" y="437" font-size="18" fill="#334155" text-anchor="middle">salida digna</text>
+<line x1="834" y1="307" x2="834" y2="341" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="480" y="512" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">Se revisa cada pregunta en los cuatro pasos, antes de enviarla</text></svg>

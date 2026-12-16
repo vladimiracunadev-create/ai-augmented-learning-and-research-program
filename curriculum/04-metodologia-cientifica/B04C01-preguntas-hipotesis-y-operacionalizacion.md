@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B03C06 · Autoexplicación y enseñar a otros](../03-metodologias-de-aprendizaje/B03C06-autoexplicacion-y-ensenar-a-otros.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C02 · Revisión del estado del arte →](B04C02-revision-del-estado-del-arte.md) |
 <!-- /nav -->
@@ -171,7 +171,7 @@ La probabilidad de que ninguno dé positivo es 0,95⁶ ≈ 0,735, de modo que la
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B03C06 · Autoexplicación y enseñar a otros](../03-metodologias-de-aprendizaje/B03C06-autoexplicacion-y-ensenar-a-otros.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C02 · Revisión del estado del arte →](B04C02-revision-del-estado-del-arte.md) |
 <!-- /nav -->

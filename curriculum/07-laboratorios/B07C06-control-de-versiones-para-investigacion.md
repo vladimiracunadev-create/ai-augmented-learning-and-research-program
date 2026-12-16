@@ -1,7 +1,7 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 6 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 6 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B07C05 · Visualización honesta](B07C05-visualizacion-honesta.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B08C01 · Rúbricas y anclajes →](../08-evaluacion/B08C01-rubricas-y-anclajes.md) |
+| [← B07C05 · Visualización honesta](B07C05-visualizacion-honesta.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C07 · Estadística inferencial →](B07C07-estadistica-inferencial.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -187,7 +187,7 @@ Repositorio de práctica con historial legible, una etiqueta y un informe de rec
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 6 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 6 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B07C05 · Visualización honesta](B07C05-visualizacion-honesta.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B08C01 · Rúbricas y anclajes →](../08-evaluacion/B08C01-rubricas-y-anclajes.md) |
+| [← B07C05 · Visualización honesta](B07C05-visualizacion-honesta.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C07 · Estadística inferencial →](B07C07-estadistica-inferencial.md) |
 <!-- /nav -->

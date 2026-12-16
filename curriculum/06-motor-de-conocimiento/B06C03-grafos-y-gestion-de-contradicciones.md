@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B06C02 · RAG y fragmentación](B06C02-rag-y-fragmentacion.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B06C04 · Gestión de referencias y notas →](B06C04-gestion-de-referencias-y-notas.md) |
 <!-- /nav -->
@@ -204,7 +204,7 @@ Razones: se mezclan contextos (in vitro y humanos); la segunda relación es asoc
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B06C02 · RAG y fragmentación](B06C02-rag-y-fragmentacion.md) | [Bloque 06](README.md) · [Índice](../INDEX.md) | [B06C04 · Gestión de referencias y notas →](B06C04-gestion-de-referencias-y-notas.md) |
 <!-- /nav -->

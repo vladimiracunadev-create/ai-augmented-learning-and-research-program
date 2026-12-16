@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B07C02 · Estadística descriptiva e incertidumbre](B07C02-estadistica-descriptiva-e-incertidumbre.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C04 · Limpieza y documentación de datos →](B07C04-limpieza-y-documentacion-de-datos.md) |
 <!-- /nav -->
@@ -180,7 +180,7 @@ Busca una fuente primaria o un manual técnico pertinente y contrasta su definic
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 3 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 3 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B07C02 · Estadística descriptiva e incertidumbre](B07C02-estadistica-descriptiva-e-incertidumbre.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C04 · Limpieza y documentación de datos →](B07C04-limpieza-y-documentacion-de-datos.md) |
 <!-- /nav -->

@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C01 · Preguntas, hipótesis y operacionalización](B04C01-preguntas-hipotesis-y-operacionalizacion.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C03 · Diseño y análisis de investigación →](B04C03-diseno-y-analisis-de-investigacion.md) |
 <!-- /nav -->
@@ -173,7 +173,7 @@ Acuerdo observado: (12 + 70)/100 = 0,82. Tú incluyes 22 y la otra persona 20, a
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 7 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 8 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B04C01 · Preguntas, hipótesis y operacionalización](B04C01-preguntas-hipotesis-y-operacionalizacion.md) | [Bloque 04](README.md) · [Índice](../INDEX.md) | [B04C03 · Diseño y análisis de investigación →](B04C03-diseno-y-analisis-de-investigacion.md) |
 <!-- /nav -->

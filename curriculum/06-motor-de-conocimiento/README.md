@@ -3,10 +3,10 @@
 
 # 📘 Bloque 06 — Motor de conocimiento
 
-**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](../INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
@@ -45,6 +45,7 @@ Va antes de los laboratorios del bloque 07 porque la reproducibilidad de un aná
 | [B06C02 · RAG y fragmentación](B06C02-rag-y-fragmentacion.md) | Construir una recuperación trazable | 3 | [Ver](../../solutions/B06C02.md) |
 | [B06C03 · Grafos y gestión de contradicciones](B06C03-grafos-y-gestion-de-contradicciones.md) | Modelar conceptos y procedencia | 3 | [Ver](../../solutions/B06C03.md) |
 | [B06C04 · Gestión de referencias y notas](B06C04-gestion-de-referencias-y-notas.md) | Mantener trazable el camino de la fuente al manuscrito | 4 | [Ver](../../solutions/B06C04.md) |
+| [B06C05 · Cómo leer un artículo científico](B06C05-como-leer-un-articulo-cientifico.md) | Leer un paper con método y decidir cuánto creerle | 4 | [Ver](../../solutions/B06C05.md) |
 
 Las soluciones son orientativas. Ábrelas después de haber escrito tu intento.
 
@@ -72,7 +73,13 @@ Cuesta mantener un esquema y no borrar las aristas que pierden vigencia. Conecta
 
 Pregunta cuánto tardarías en mostrar la página exacta que sostiene una frase tuya escrita hace ocho meses. La idea central es un camino corto y recorrible en ambos sentidos: registro con clave, nota de fuente con localizador y etiquetas que separan cita, paráfrasis, texto propio y texto de IA, nota de síntesis y frase del manuscrito. Un script pequeño detecta claves sin entrada y obras citadas sin leer.
 
-Cuesta unos minutos por obra en el momento de leer, que es cuando menos apetece. Cierra el bloque porque integra las tres clases anteriores, y conecta con B07C01, donde la trazabilidad se extiende a código y entorno.
+Cuesta unos minutos por obra en el momento de leer, que es cuando menos apetece. Integra las tres clases anteriores y entrega la nota de fuente sobre la que se monta la ficha de lectura de C05.
+
+### B06C05 · Cómo leer un artículo científico
+
+La pregunta es cuánto creerle a un artículo que dice haber encontrado algo. La idea central es leer en tres pasadas (Keshav, 2007), mirar métodos, tablas y figuras antes que la discusión y separar lo observado de lo que los autores proponen que significa. El ejemplo trabajado lee un resumen ficticio que destaca un resultado secundario y calla un abandono muy distinto entre grupos, y termina en una ficha con un veredicto por afirmación.
+
+Cuesta escribir qué muestran los datos antes de leer qué dicen los autores, y cuesta más no delegar ese juicio en un asistente. Cierra el bloque porque usa todo lo anterior, se apoya en B04C04 para las amenazas a la inferencia y conecta con B07C01, donde la trazabilidad se extiende a código y entorno.
 
 ## Al terminar podrás
 
@@ -83,10 +90,11 @@ Cuesta unos minutos por obra en el momento de leer, que es cuando menos apetece.
 - Representar afirmaciones con calificadores y clasificar discrepancias entre fuentes.
 - Rechazar inferencias inválidas obtenidas al encadenar relaciones.
 - Llevar cualquier frase de un manuscrito hasta la página que la sostiene.
+- Leer un artículo en pasadas y emitir un veredicto acotado que separe resultado de interpretación.
 
 ## El hilo entre las clases
 
-El bloque sigue el viaje de una afirmación. Primero hay que **encontrar** el documento donde vive y saber qué versión es (C01). Después hay que **recuperar** el pasaje concreto, con sus excepciones (C02). Luego hay que **relacionarlo** con lo que dicen otras fuentes sin borrar las condiciones de ninguna (C03). Y finalmente hay que **escribirlo** de manera que el camino de vuelta siga abierto (C04). En cada paso se puede perder lo mismo: el contexto que hacía verdadera la frase. Por eso las palabras que más se repiten en las cuatro clases son versión, localizador y condición.
+El bloque sigue el viaje de una afirmación. Primero hay que **encontrar** el documento donde vive y saber qué versión es (C01). Después hay que **recuperar** el pasaje concreto, con sus excepciones (C02). Luego hay que **relacionarlo** con lo que dicen otras fuentes sin borrar las condiciones de ninguna (C03). Después hay que **escribirlo** de manera que el camino de vuelta siga abierto (C04). Y en todo momento hay que **juzgar** cuánto se le puede creer a la obra de la que viene (C05). En cada paso se puede perder lo mismo: el contexto que hacía verdadera la frase. Por eso las palabras que más se repiten en las cinco clases son versión, localizador y condición.
 
 ## Debates abiertos
 
@@ -97,7 +105,7 @@ El bloque sigue el viaje de una afirmación. Primero hay que **encontrar** el do
 
 ## Cómo estudiar el bloque
 
-Trabaja desde el primer día con un tema tuyo y entre diez y quince fuentes reales. Haz la búsqueda de C01 sobre ese tema, usa esos documentos como corpus en C02, extrae de ellos las relaciones de C03 y monta con ellos el registro de C04. Ejecuta los ejemplos de código antes de adaptarlos. Si usas un asistente para resumir, marca ese texto en el momento; separarlo después es mucho más caro. Las pruebas de autonomía se hacen sin IA, incluidas las que parecen mecánicas.
+Trabaja desde el primer día con un tema tuyo y entre diez y quince fuentes reales. Haz la búsqueda de C01 sobre ese tema, usa esos documentos como corpus en C02, extrae de ellos las relaciones de C03, monta con ellos el registro de C04 y haz la ficha de lectura completa de C05 sobre el que más pese en tu tema. Ejecuta los ejemplos de código antes de adaptarlos. Si usas un asistente para resumir, marca ese texto en el momento; separarlo después es mucho más caro. Las pruebas de autonomía se hacen sin IA, incluidas las que parecen mecánicas.
 
 ## Para dar el bloque por cerrado
 

@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B11C03 · Revisión por pares y respuesta](B11C03-revision-por-pares-y-respuesta.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C05 · Resultados nulos y negativos →](B11C05-resultados-nulos-y-negativos.md) |
 <!-- /nav -->
@@ -175,7 +175,7 @@ Busca la guía de figuras de una revista de tu disciplina en su versión vigente
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B11C03 · Revisión por pares y respuesta](B11C03-revision-por-pares-y-respuesta.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C05 · Resultados nulos y negativos →](B11C05-resultados-nulos-y-negativos.md) |
 <!-- /nav -->

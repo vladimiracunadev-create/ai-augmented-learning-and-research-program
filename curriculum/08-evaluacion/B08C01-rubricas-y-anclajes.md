@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B07C06 · Control de versiones para investigación](../07-laboratorios/B07C06-control-de-versiones-para-investigacion.md) | [Bloque 08](README.md) · [Índice](../INDEX.md) | [B08C02 · Defensa oral y revisión →](B08C02-defensa-oral-y-revision.md) |
+| [← B07C07 · Estadística inferencial](../07-laboratorios/B07C07-estadistica-inferencial.md) | [Bloque 08](README.md) · [Índice](../INDEX.md) | [B08C02 · Defensa oral y revisión →](B08C02-defensa-oral-y-revision.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -168,5 +168,5 @@ Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, cor
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 1 de 4 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B07C06 · Control de versiones para investigación](../07-laboratorios/B07C06-control-de-versiones-para-investigacion.md) | [Bloque 08](README.md) · [Índice](../INDEX.md) | [B08C02 · Defensa oral y revisión →](B08C02-defensa-oral-y-revision.md) |
+| [← B07C07 · Estadística inferencial](../07-laboratorios/B07C07-estadistica-inferencial.md) | [Bloque 08](README.md) · [Índice](../INDEX.md) | [B08C02 · Defensa oral y revisión →](B08C02-defensa-oral-y-revision.md) |
 <!-- /nav -->

@@ -1,7 +1,7 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B21C03 · Archivos, buscadores e infraestructura](B21C03-archivos-buscadores-e-infraestructura.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B22C01 · ORCID, DOI y afiliación →](../22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md) |
+| [← B21C03 · Archivos, buscadores e infraestructura](B21C03-archivos-buscadores-e-infraestructura.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B21C05 · Revistas y webs científicas: dónde leer y dónde publicar →](B21C05-revistas-y-webs-cientificas.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -162,7 +162,7 @@ Evalúa de 0 a 4: comprensión conceptual, calidad de evidencia, aplicación, ra
 - [Solución orientativa de B21C04](../../solutions/B21C04.md): ábrela solo después de tu intento.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 4 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 4 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B21C03 · Archivos, buscadores e infraestructura](B21C03-archivos-buscadores-e-infraestructura.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B22C01 · ORCID, DOI y afiliación →](../22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md) |
+| [← B21C03 · Archivos, buscadores e infraestructura](B21C03-archivos-buscadores-e-infraestructura.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B21C05 · Revistas y webs científicas: dónde leer y dónde publicar →](B21C05-revistas-y-webs-cientificas.md) |
 <!-- /nav -->

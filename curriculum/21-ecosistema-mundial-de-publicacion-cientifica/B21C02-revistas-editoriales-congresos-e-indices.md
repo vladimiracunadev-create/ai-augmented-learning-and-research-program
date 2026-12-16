@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B21C01 · Preprint servers y requisitos](B21C01-preprint-servers-y-requisitos.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B21C03 · Archivos, buscadores e infraestructura →](B21C03-archivos-buscadores-e-infraestructura.md) |
 <!-- /nav -->
@@ -181,7 +181,7 @@ Un protocolo válido: (1) no pulsar enlaces ni abrir adjuntos; (2) localizar el 
 - [OSF preprints moderation policies](https://help.osf.io/article/691-preprint-moderation-policies). Consulta la sección aplicable y registra su vigencia.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 2 de 4 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 2 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B21C01 · Preprint servers y requisitos](B21C01-preprint-servers-y-requisitos.md) | [Bloque 21](README.md) · [Índice](../INDEX.md) | [B21C03 · Archivos, buscadores e infraestructura →](B21C03-archivos-buscadores-e-infraestructura.md) |
 <!-- /nav -->

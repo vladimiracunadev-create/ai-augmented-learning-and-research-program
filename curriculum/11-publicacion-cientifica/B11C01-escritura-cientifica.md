@@ -1,5 +1,5 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B10C03 · Programa posdoctoral orientativo](../10-trayectorias-avanzadas/B10C03-programa-posdoctoral-orientativo.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C02 · Replicación y artefactos abiertos →](B11C02-replicacion-y-artefactos-abiertos.md) |
 <!-- /nav -->
@@ -183,7 +183,7 @@ Busca una fuente primaria o un manual técnico pertinente y contrasta su definic
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 5 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← B10C03 · Programa posdoctoral orientativo](../10-trayectorias-avanzadas/B10C03-programa-posdoctoral-orientativo.md) | [Bloque 11](README.md) · [Índice](../INDEX.md) | [B11C02 · Replicación y artefactos abiertos →](B11C02-replicacion-y-artefactos-abiertos.md) |
 <!-- /nav -->

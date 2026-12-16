@@ -2,9 +2,9 @@
 
 # 🎓 Programa de Aprendizaje Avanzado e Investigación Aumentada por IA
 
-![Portada del programa: 30 bloques, 127 clases, 460 horas y seis etapas](assets/diagramas/portada.svg)
+![Portada del programa: 30 bloques, 132 clases, 480 horas y seis etapas](assets/diagramas/portada.svg)
 
-## **127 clases · 30 bloques · de aprender a estudiar a publicar tu propia investigación**
+## **132 clases · 30 bloques · de aprender a estudiar a publicar tu propia investigación**
 
 **Un curso completo en español para aprender a investigar: cómo se aprende, método científico, búsqueda de
 fuentes, datos y estadística, escritura científica, ética, grados académicos, publicación y métricas.
@@ -12,7 +12,7 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 
 [![Tests](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/actions/workflows/test.yml)
 
-[![Clases](https://img.shields.io/badge/clases-127%20·%2030%20bloques-7c5cff?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-132%20·%2030%20bloques-7c5cff?style=for-the-badge)](curriculum/INDEX.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20avanzado-2e8b57?style=for-the-badge)](curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=for-the-badge)](curriculum/INDEX.md)
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
@@ -24,6 +24,7 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 [🎓 Guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md) ·
 [🧑‍🏫 Guía del formador](docs/GUIA_DEL_FORMADOR.md) ·
 [📖 Glosario](docs/GLOSARIO.md) ·
+[🌐 Revistas y webs](docs/REVISTAS-Y-WEBS.md) ·
 [📚 Fuentes](docs/FUENTES.md) ·
 [❓ Preguntas frecuentes](docs/PREGUNTAS_FRECUENTES.md) ·
 [🗺️ Roadmap](docs/ROADMAP.md) ·
@@ -40,7 +41,7 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 
 ## 🎯 Qué es esto
 
-Un currículo **secuencial** de 127 clases agrupadas en 30 bloques. Parte por cómo se sabe algo y cómo se aprende, sigue
+Un currículo **secuencial** de 132 clases agrupadas en 30 bloques. Parte por cómo se sabe algo y cómo se aprende, sigue
 por cómo se hace una investigación, y termina en cómo se escribe, se publica y se sostiene una trayectoria científica.
 
 Cada clase es un documento completo que incluye:
@@ -76,7 +77,7 @@ flowchart LR
 
 ## 🗂️ Los 30 bloques
 
-Cada bloque tiene su propio README, con de qué trata, sus clases y el producto de cierre. Tiene entre 3 y 7 clases, según lo que pide el tema.
+Cada bloque tiene su propio README, con de qué trata, sus clases y el producto de cierre. Tiene entre 3 y 8 clases, según lo que pide el tema.
 
 | # | Bloque | Clases | Qué se ve |
 |:---:|---|:---:|---|
@@ -85,15 +86,15 @@ Cada bloque tiene su propio README, con de qué trata, sus clases y el producto 
 | 02 | [Marco de competencias](curriculum/02-marco-de-competencias/README.md) | 3 | Niveles, prerrequisitos, experiencia previa |
 | 03 | [Metodologías de aprendizaje](curriculum/03-metodologias-de-aprendizaje/README.md) | 6 | Práctica espaciada, tutoría socrática, transferencia, práctica deliberada |
 | | **🔵 B · Investigar** | | |
-| 04 | [Metodología científica](curriculum/04-metodologia-cientifica/README.md) | 7 | Hipótesis, estado del arte, diseño, causalidad, muestreo |
+| 04 | [Metodología científica](curriculum/04-metodologia-cientifica/README.md) | 8 | Hipótesis, diseño, causalidad, muestreo, encuestas y entrevistas |
 | 05 | [Agentes e IA](curriculum/05-agentes-e-ia/README.md) | 5 | Cómo trabajar con IA: contexto, verificación, citas inventadas |
-| 06 | [Motor de conocimiento](curriculum/06-motor-de-conocimiento/README.md) | 4 | Búsqueda bibliográfica, referencias, notas, RAG |
-| 07 | [Laboratorios](curriculum/07-laboratorios/README.md) | 6 | Datos, estadística, simulación, visualización, control de versiones |
+| 06 | [Motor de conocimiento](curriculum/06-motor-de-conocimiento/README.md) | 5 | Búsqueda bibliográfica, cómo leer un paper, referencias, notas, RAG |
+| 07 | [Laboratorios](curriculum/07-laboratorios/README.md) | 7 | Datos, estadística descriptiva e inferencial, simulación, visualización, Git |
 | 08 | [Evaluación](curriculum/08-evaluacion/README.md) | 4 | Rúbricas, defensa oral, validez, confiabilidad |
 | 09 | [Independencia cognitiva](curriculum/09-independencia-cognitiva/README.md) | 3 | Dependencia de la IA, retención, límites de la ayuda |
 | | **🟣 C · Integrar** | | |
 | 10 | [Trayectorias avanzadas](curriculum/10-trayectorias-avanzadas/README.md) | 3 | Proyectos de nivel magíster, doctoral y posdoctoral |
-| 11 | [Publicación científica](curriculum/11-publicacion-cientifica/README.md) | 5 | Escritura, figuras, revisión por pares, resultados negativos |
+| 11 | [Publicación científica](curriculum/11-publicacion-cientifica/README.md) | 6 | Escritura, figuras, revisión por pares, pósters y ponencias |
 | 12 | [Investigación interdisciplinaria](curriculum/12-investigacion-interdisciplinaria/README.md) | 4 | Pensamiento sistémico, equipos mixtos, síntesis de evidencia |
 | 13 | [Analítica de aprendizaje](curriculum/13-analitica-de-aprendizaje/README.md) | 4 | Medición del progreso, comparación de intervenciones, datos faltantes |
 | 14 | [Ética, seguridad y gobernanza](curriculum/14-etica-seguridad-y-gobernanza/README.md) | 5 | Integridad, privacidad, participantes, inclusión |
@@ -105,7 +106,7 @@ Cada bloque tiene su propio README, con de qué trata, sus clases y el producto 
 | 19 | [Investigación científica independiente](curriculum/19-investigacion-cientifica-independiente/README.md) | 5 | Investigar sin universidad, redes, financiamiento, ciencia ciudadana |
 | | **🔴 E · Publicar** | | |
 | 20 | [Tipología de artículos, tesis y publicaciones](curriculum/20-tipologia-de-articulos-tesis-y-publicaciones/README.md) | 6 | Tesis, papers, preprints, revisión sistemática, metaanálisis |
-| 21 | [Ecosistema mundial de publicación científica](curriculum/21-ecosistema-mundial-de-publicacion-cientifica/README.md) | 4 | Revistas, congresos, índices, editoriales depredadoras |
+| 21 | [Ecosistema mundial de publicación científica](curriculum/21-ecosistema-mundial-de-publicacion-cientifica/README.md) | 5 | Revistas y webs científicas, índices, editoriales depredadoras |
 | 22 | [Identidad, reputación y trayectoria científica](curriculum/22-identidad-reputacion-y-trayectoria-cientifica/README.md) | 3 | ORCID, DOI, portafolio científico |
 | 23 | [Ingeniería de papers asistida por IA](curriculum/23-ingenieria-de-papers-asistida-por-ia/README.md) | 5 | Estructura IMRaD, resumen, LaTeX, envío editorial, respuesta a pares |
 | 24 | [Reconocimiento académico basado en contribuciones](curriculum/24-reconocimiento-academico-basado-en-contribuciones/README.md) | 3 | Credenciales, microcredenciales, evaluación por resultados |
@@ -117,7 +118,7 @@ Cada bloque tiene su propio README, con de qué trata, sus clases y el producto 
 | 29 | [Ética, propiedad intelectual y autoría científica con IA](curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/README.md) | 4 | Autoría, licencias, fraude, retractaciones |
 | 30 | [Nuevos paradigmas de formación e investigación](curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/README.md) | 3 | Polimatía, investigación continua y proyecto final |
 
-➡️ **[Ver el índice completo con las 127 clases](curriculum/INDEX.md)**
+➡️ **[Ver el índice completo con las 132 clases](curriculum/INDEX.md)**
 
 ## 🚀 Cómo usar el programa
 
@@ -152,14 +153,14 @@ El tema del programa es **aprender e investigar**. La IA aparece de tres maneras
 
 ## 🧪 Material de práctica
 
-- ✍️ **Ejercicios y soluciones** en cada una de las 127 clases.
+- ✍️ **Ejercicios y soluciones** en cada una de las 132 clases.
 - 🔬 **[Laboratorio de datos](labs/README.md)**, con datos sintéticos.
 - 📄 **[Laboratorio de papers](docs/LABORATORIO-PAPERS.md)**, para preparar y auditar un manuscrito.
 - 🧾 **[22 plantillas](templates/publication/README.md)** de tesis, papers, preprints e informes, en Markdown y LaTeX.
 
 ## 📚 De dónde sale el material
 
-Cada clase se apoya en obras localizables y dice qué leer de cada una: **214 DOI distintos en 317 citas**, más normas y
+Cada clase se apoya en obras localizables y dice qué leer de cada una: **230 DOI distintos en 340 citas**, más normas y
 páginas oficiales. La redacción del programa es original. Algunas de las obras que más se usan:
 
 | Obra | Qué aporta | Clases |
@@ -174,6 +175,12 @@ páginas oficiales. La redacción del programa es original. Algunas de las obras
 | Roediger y Karpicke (2006). [*Test-enhanced learning*](https://doi.org/10.1111/j.1467-9280.2006.01693.x) | Por qué examinarse enseña más que releer | 4 |
 
 ➡️ [Todas las fuentes y cómo comprobarlas](docs/FUENTES.md)
+
+## 🌐 Revistas y webs científicas
+
+¿Dónde se busca un paper? ¿Qué revistas conviene conocer? ¿Cómo se lee legalmente uno que es de pago? ¿Dónde están las becas en Chile?
+
+➡️ **[Abrir el directorio de revistas y webs científicas](docs/REVISTAS-Y-WEBS.md)**: buscadores, bases por disciplina, Latinoamérica, Chile, preprints, revistas por área y cómo saber en qué cuartil está una revista. Se aprende a usarlo en la clase [B21C05](curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C05-revistas-y-webs-cientificas.md).
 
 ## 👩‍🏫 Para instructores
 
@@ -201,7 +208,7 @@ Instalación y resto de comandos en [INSTALL.md](INSTALL.md). Las pruebas corren
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 127 clases, con rutas parciales;
+- 📚 un currículo **secuencial** de 132 clases, con rutas parciales;
 - 🔬 un curso de **método**: cómo se investiga y cómo se comprueba lo que se afirma;
 - ✍️ un curso con **práctica**: ejercicios, soluciones, laboratorios y plantillas;
 - 🌐 material **abierto, en español** y utilizable sin conexión.

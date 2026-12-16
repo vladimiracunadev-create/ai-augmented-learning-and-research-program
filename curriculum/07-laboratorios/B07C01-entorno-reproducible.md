@@ -1,7 +1,7 @@
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B06C04 · Gestión de referencias y notas](../06-motor-de-conocimiento/B06C04-gestion-de-referencias-y-notas.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C02 · Estadística descriptiva e incertidumbre →](B07C02-estadistica-descriptiva-e-incertidumbre.md) |
+| [← B06C05 · Cómo leer un artículo científico](../06-motor-de-conocimiento/B06C05-como-leer-un-articulo-cientifico.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C02 · Estadística descriptiva e incertidumbre →](B07C02-estadistica-descriptiva-e-incertidumbre.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -171,7 +171,7 @@ Busca una fuente primaria o un manual técnico pertinente y contrasta su definic
 Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, correcciones y fecha de evaluación diferida.
 
 <!-- nav -->
-| ⬅️ Anterior | 🧭 Clase 1 de 6 del bloque | Siguiente ➡️ |
+| ⬅️ Anterior | 🧭 Clase 1 de 7 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B06C04 · Gestión de referencias y notas](../06-motor-de-conocimiento/B06C04-gestion-de-referencias-y-notas.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C02 · Estadística descriptiva e incertidumbre →](B07C02-estadistica-descriptiva-e-incertidumbre.md) |
+| [← B06C05 · Cómo leer un artículo científico](../06-motor-de-conocimiento/B06C05-como-leer-un-articulo-cientifico.md) | [Bloque 07](README.md) · [Índice](../INDEX.md) | [B07C02 · Estadística descriptiva e incertidumbre →](B07C02-estadistica-descriptiva-e-incertidumbre.md) |
 <!-- /nav -->
