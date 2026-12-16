@@ -44,6 +44,8 @@ Viene después del [bloque 25, sobre métricas y bibliometría](../25-metricas-b
 | [B26C03 — Escenarios de evolución del doctorado](B26C03-escenarios-de-evolucion-del-doctorado.md) | Modelar futuros plausibles sin presentar predicciones como hechos | 4 | [Solución](../../solutions/B26C03.md) |
 | [B26C04 — Prácticas cuestionables de investigación](B26C04-practicas-cuestionables-de-investigacion.md) | Identificar p-hacking, HARKing y flexibilidad analítica | 4 | [Solución](../../solutions/B26C04.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B26C01 — Estudio de la ciencia y reproducibilidad

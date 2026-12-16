@@ -47,6 +47,8 @@ Lo que sigue es el bloque 25, sobre métricas. El orden es deliberado. Primero s
 | [B24C02 — Evaluación por resultados y defensas](B24C02-evaluacion-por-resultados-y-defensas.md) | Establecer criterios de dominio sin depender de años cumplidos | 4 | [Ver](../../solutions/B24C02.md) |
 | [B24C03 — Escala alternativa de aportes científicos](B24C03-escala-alternativa-de-aportes-cientificos.md) | Proponer niveles internos de madurez sin crear títulos ficticios | 4 | [Ver](../../solutions/B24C03.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B24C01 — Credenciales, microcredenciales y evidencia

@@ -46,6 +46,8 @@ Y está antes de [trayectorias avanzadas](../10-trayectorias-avanzadas/README.md
 
 En total son unas 9 horas sugeridas de clase, adaptables. El calendario de retención se extiende mucho más allá, hasta 180 días, con sesiones breves. Cada solución se abre después del propio intento.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B09C01 · Auditoría de dependencia

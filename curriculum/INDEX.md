@@ -26,6 +26,8 @@
 
 **30 bloques · 132 clases · 480 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
 
+**Además de las clases:** una autoevaluación al final de cada bloque · [El caso completo](../caso/README.md) · [Proyectos de cierre por etapa](../proyectos/README.md)
+
 ## Bloques
 
 | Bloque | Clases | Horas |

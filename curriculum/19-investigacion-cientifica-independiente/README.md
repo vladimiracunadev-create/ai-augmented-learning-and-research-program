@@ -45,6 +45,8 @@ Los bloques 17 y 18 describieron las rutas institucionales: grados, puestos y cu
 | [B19C04 — Financiamiento y postulaciones](B19C04-financiamiento-y-postulaciones.md) | Preparar una solicitud de fondos verificable | 4 | [Solución](../../solutions/B19C04.md) |
 | [B19C05 — Ciencia ciudadana y comunidades](B19C05-ciencia-ciudadana-y-comunidades.md) | Investigar con comunidades sin extraerles valor | 4 | [Solución](../../solutions/B19C05.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B19C01 — Carrera sin afiliación universitaria

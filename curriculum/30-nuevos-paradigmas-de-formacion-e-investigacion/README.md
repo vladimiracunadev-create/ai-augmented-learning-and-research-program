@@ -49,6 +49,8 @@ Ponerlo antes habría convertido sus preguntas en declaraciones de intención. P
 
 Son 12 horas orientativas. El proyecto final suele requerir bastante trabajo adicional según el alcance que elijas.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B30C01 — Aprendizaje aumentado y polimatía responsable

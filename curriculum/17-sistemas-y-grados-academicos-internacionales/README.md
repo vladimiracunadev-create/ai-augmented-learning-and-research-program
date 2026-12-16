@@ -47,6 +47,8 @@ También es un buen terreno para practicar la desconfianza calibrada hacia los m
 | [B17C02 — Marcos internacionales y equivalencias](B17C02-marcos-internacionales-y-equivalencias.md) | Interpretar Bachelor, Master, PhD y marcos de cualificaciones | 4 | [Solución](../../solutions/B17C02.md) |
 | [B17C03 — Variedades de magíster y doctorado](B17C03-variedades-de-magister-y-doctorado.md) | Clasificar grados por propósito y sistema | 4 | [Solución](../../solutions/B17C03.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B17C01 — Sistema chileno y títulos

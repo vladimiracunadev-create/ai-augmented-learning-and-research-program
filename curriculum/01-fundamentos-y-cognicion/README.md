@@ -45,6 +45,8 @@ Es el primer bloque porque el resto lo presupone. El [bloque 02](../02-marco-de-
 | [B01C04 — Lógica y argumentación](B01C04-logica-y-argumentacion.md) | Reconstruir un argumento y detectar inferencias inválidas | 4 | [Solución](../../solutions/B01C04.md) |
 | [B01C05 — Carga cognitiva y atención](B01C05-carga-cognitiva-y-atencion.md) | Diseñar sesiones de estudio dentro de los límites de la memoria de trabajo | 4 | [Solución](../../solutions/B01C05.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B01C01 — Epistemología y conocimiento

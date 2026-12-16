@@ -48,6 +48,8 @@ Va **antes** del bloque de agentes e IA por una razón deliberada. Delegar tarea
 | [B04C07 · Muestreo y potencia](B04C07-muestreo-y-potencia.md) | Justificar a quién se observa y cuántos casos bastan | 4 | [Ver](../../solutions/B04C07.md) |
 | [B04C08 · Diseño de encuestas y entrevistas](B04C08-diseno-de-encuestas-y-entrevistas.md) | Construir un cuestionario y una pauta de entrevista que no induzcan la respuesta | 4 | [Ver](../../solutions/B04C08.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B04C01 · Preguntas, hipótesis y operacionalización

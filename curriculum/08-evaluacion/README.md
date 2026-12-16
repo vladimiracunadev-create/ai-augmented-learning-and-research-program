@@ -47,6 +47,8 @@ También enlaza con el [marco de competencias](../02-marco-de-competencias/B02C0
 
 En total son unas 13 horas sugeridas, adaptables. Las soluciones se abren después del propio intento.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B08C01 · Rúbricas y anclajes

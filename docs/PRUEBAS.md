@@ -23,7 +23,7 @@
 <!-- cabecera:fin -->
 
 Qué se ha comprobado en la versión 0.1.0:
-- 17 pruebas automatizadas: catálogo, búsqueda, evaluación, integridad, costos, bibliometría, calendario, flujo manual y exportación.
+- 26 pruebas automatizadas: catálogo, búsqueda, evaluación, integridad, costos, bibliometría, calendario, flujo manual y exportación.
 - 30 bloques, 132 clases, 480 horas orientativas, 2337 fragmentos de conocimiento textual.
 - 22 modelos documentales con fuente Markdown y LaTeX; catálogo Word y PDF de 22 páginas cada uno, ambos renderizados y revisados.
 - Ejecución local de laboratorio, preparación de expediente, auditoría de afirmaciones, presupuesto, cálculo h, manifiesto y verificación.
@@ -35,7 +35,7 @@ Qué se ha comprobado en la versión 0.1.0:
 Las pruebas técnicas no equivalen a validación científica ni acreditación.
 
 ## Verificación de la ampliación documental (16-12-2026)
-- 17 pruebas automatizadas en verde tras registrar las clases nuevas en el catálogo.
+- 26 pruebas automatizadas en verde tras registrar las clases nuevas en el catálogo.
 - Enlaces relativos de todos los Markdown comprobados por script.
 - SVG comprobados como XML válido.
 - DOI enlazados comprobados contra el registro de doi.org. Esto acredita que existen; no sustituye la lectura de cada fuente.
@@ -46,7 +46,7 @@ Las pruebas técnicas no equivalen a validación científica ni acreditación.
 ```mermaid
 flowchart LR
     A["Cambio"] --> B{"¿Qué tocaste?"}
-    B -->|Código| C["unittest<br/>17 pruebas"]
+    B -->|Código| C["unittest<br/>26 pruebas"]
     B -->|Clases o catálogo| D["unittest + regenerar JSONL"]
     B -->|Markdown| E["Enlaces relativos y anclas"]
     B -->|SVG| F["XML válido + mirarlo renderizado"]

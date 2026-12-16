@@ -48,6 +48,8 @@ El [bloque 14](../14-etica-seguridad-y-gobernanza/B14C01-integridad-autoria-y-da
 
 Son 16 horas orientativas, ampliables según diagnóstico, revisión y práctica.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B29C01 — Autoría y roles de contribución

@@ -64,5 +64,16 @@ class ProgramTest(unittest.TestCase):
             self.assertEqual(len({row["id"] for row in rows}),len(rows))
             self.assertEqual(len({row["lesson_id"] for row in rows}),132)
 
+    def test_autoevaluaciones(self):
+        import re
+        files=sorted((ROOT/"curriculum").glob("*/AUTOEVALUACION.md"))
+        self.assertEqual(len(files),30)
+        for f in files:
+            questions=re.split(r"(?m)^## \d+\. ",f.read_text(encoding="utf-8"))[1:]
+            self.assertEqual(len(questions),10,f)
+            for q in questions:
+                self.assertEqual(re.findall(r"(?m)^- \*\*([A-D])\.\*\*",q),list("ABCD"),f)
+                self.assertEqual(len(re.findall(r"\*\*Correcta: [A-D]\.\*\*",q)),1,f)
+
 if __name__=="__main__":
     unittest.main()

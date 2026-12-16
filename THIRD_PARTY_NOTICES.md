@@ -50,6 +50,8 @@ El paquete no declara dependencias de ejecución (`dependencies = []` en `pyproj
 Hatchling y la automatización usa GitHub Actions con `actions/checkout` y `actions/setup-python`; nada de ello está
 vendorizado y cada uno conserva su licencia. Los badges del README son servicios externos.
 
+El sitio web se construye con [MkDocs](https://www.mkdocs.org/) (BSD-2-Clause) y [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) (MIT), que se descargan al construirlo y no se incluyen en este repositorio.
+
 ## ™️ Marcas y nombres
 
 GitHub, ORCID, Crossref, DOI, OSF, Zotero y los nombres de modelos, editoriales, revistas e instituciones citados

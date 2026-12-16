@@ -48,6 +48,8 @@ El bloque viene después de [metodología científica](../04-metodologia-cientif
 
 En total son unas 25 horas sugeridas, adaptables. Abre cada solución solo después de tu propio intento.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B07C01 · Entorno reproducible

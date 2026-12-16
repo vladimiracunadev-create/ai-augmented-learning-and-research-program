@@ -48,6 +48,8 @@ Va antes del bloque de ética por una razón práctica: es difícil discutir en 
 
 En total, 13 horas sugeridas y adaptables.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B13C01 — Métricas de progreso

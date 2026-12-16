@@ -47,6 +47,8 @@ Y llega antes de [Publicación científica](../11-publicacion-cientifica/README.
 | [B10C02 — Contribución de investigación doctoral](B10C02-contribucion-de-investigacion-doctoral.md) | Formular y evaluar una aportación original | 3 | [Solución](../../solutions/B10C02.md) |
 | [B10C03 — Programa posdoctoral orientativo](B10C03-programa-posdoctoral-orientativo.md) | Construir una línea acumulativa | 3 | [Solución](../../solutions/B10C03.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B10C01 — Proyecto integrador tipo magíster

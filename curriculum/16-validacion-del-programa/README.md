@@ -48,6 +48,8 @@ Está antes del bloque 17 porque desde allí la ruta se abre hacia sistemas acad
 
 En total, 13 horas sugeridas y adaptables.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B16C01 — Piloto y verificación de instrumentos

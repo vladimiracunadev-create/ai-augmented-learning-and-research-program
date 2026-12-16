@@ -44,6 +44,8 @@ Llega después de [Publicación científica](../11-publicacion-cientifica/README
 | [B12C03 — Proyecto con equipos mixtos](B12C03-proyecto-con-equipos-mixtos.md) | Coordinar saberes y responsabilidades | 3 | [Solución](../../solutions/B12C03.md) |
 | [B12C04 — Síntesis de evidencia entre disciplinas](B12C04-sintesis-de-evidencia-entre-disciplinas.md) | Integrar hallazgos producidos con estándares distintos | 4 | [Solución](../../solutions/B12C04.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B12C01 — Pensamiento sistémico

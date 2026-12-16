@@ -39,6 +39,7 @@ Este documento separa la licencia del software de la licencia del contenido. No 
 
 - `curriculum/**`: clases, índice, README de bloque y catálogo;
 - `solutions/**`: las soluciones orientativas;
+- `caso/**` y `proyectos/**`: el caso completo y los proyectos de cierre;
 - `docs/**` y la prosa de `labs/*.md`, `datasets/README.md`, `integrations/README.md` y `examples/`;
 - `assets/**` y `docs/ARQUITECTURA.svg`: portada y diagramas;
 - `datasets/knowledge-fragments.jsonl`, por ser una derivación del texto de las clases;

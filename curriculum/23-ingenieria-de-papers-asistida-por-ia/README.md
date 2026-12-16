@@ -47,6 +47,8 @@ También prepara los bloques 27 y 28, sobre producción científica asistida y a
 | [B23C04 — Título, resumen y palabras clave](B23C04-titulo-resumen-y-palabras-clave.md) | Hacer encontrable un trabajo sin exagerarlo | 4 | [Ver](../../solutions/B23C04.md) |
 | [B23C05 — Preparar un envío editorial](B23C05-preparar-un-envio-editorial.md) | Armar carta, declaraciones y paquete de envío | 4 | [Ver](../../solutions/B23C05.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B23C01 — Arquitectura del manuscrito e IMRaD

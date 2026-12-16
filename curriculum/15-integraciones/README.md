@@ -49,6 +49,8 @@ Viene antes del bloque 16 porque la validación final audita un sistema integrad
 
 En total, 9 horas sugeridas y adaptables. Es el bloque más corto de este tramo.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B15C01 — Auditoría curricular no destructiva

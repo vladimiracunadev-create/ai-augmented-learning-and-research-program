@@ -48,6 +48,8 @@ Hacia adelante, prepara el bloque 26 sobre metaciencia, donde muchas afirmacione
 | [B25C03 — Bibliometría, redes y sesgos](B25C03-bibliometria-redes-y-sesgos.md) | Analizar datos académicos sin inferir más de lo que permiten | 4 | [Ver](../../solutions/B25C03.md) |
 | [B25C04 — Manipulación de métricas](B25C04-manipulacion-de-metricas.md) | Reconocer cómo se inflan citas e indicadores | 4 | [Ver](../../solutions/B25C04.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B25C01 — Citas, índice h y métricas básicas

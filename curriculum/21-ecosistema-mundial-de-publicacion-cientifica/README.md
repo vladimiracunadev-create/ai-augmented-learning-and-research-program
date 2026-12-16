@@ -47,6 +47,8 @@ El [bloque 20](../20-tipologia-de-articulos-tesis-y-publicaciones/README.md) def
 
 Dedicación orientativa total: 20 horas, ampliable según diagnóstico y práctica.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B21C01 — Preprint servers y requisitos

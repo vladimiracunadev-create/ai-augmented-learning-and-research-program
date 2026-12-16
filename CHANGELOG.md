@@ -23,6 +23,7 @@
 <!-- cabecera:fin -->
 
 ## 0.1.0 — Versión inicial (en construcción)
+- Autoevaluaciones por bloque (300 preguntas con respuesta explicada), caso completo del bloque 01 al 30, seis proyectos de cierre por etapa y sitio web con buscador.
 - Programa académico de 30 bloques, 132 clases (de 3 a 8 por bloque) y 480 horas orientativas.
 - Clases desarrolladas con diagrama SVG, ejercicios graduados, rúbrica, fuentes de apoyo, solución orientativa y navegación; README por bloque, índice, guías, rutas y glosario.
 - Aprendizaje autónomo, rutas por competencias, evaluación, portafolio y validación científica.

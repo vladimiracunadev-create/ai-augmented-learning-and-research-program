@@ -46,6 +46,8 @@ Llega después del [bloque 19](../19-investigacion-cientifica-independiente/READ
 
 Dedicación orientativa total: 24 horas, ampliable según diagnóstico y práctica.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B20C01 — Ensayos, memorias, tesinas y tesis

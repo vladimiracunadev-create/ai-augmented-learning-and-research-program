@@ -43,6 +43,8 @@ Viene después del [bloque 01](../01-fundamentos-y-cognicion/README.md) porque u
 | [B02C02 — Reconocimiento de experiencia previa](B02C02-reconocimiento-de-experiencia-previa.md) | Evitar repetición sin omitir brechas | 3 | [Solución](../../solutions/B02C02.md) |
 | [B02C03 — Evidencia y niveles avanzados](B02C03-evidencia-y-niveles-avanzados.md) | Diferenciar aplicación, integración y aporte original | 3 | [Solución](../../solutions/B02C03.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B02C01 — Niveles y prerrequisitos

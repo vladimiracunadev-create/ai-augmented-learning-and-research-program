@@ -44,6 +44,8 @@ Llega después del [bloque 27](../27-laboratorio-autonomo-de-produccion-cientifi
 | [B28C03 — Seguridad y publicación supervisada](B28C03-seguridad-y-publicacion-supervisada.md) | Impedir que agentes suban datos o publiquen sin permiso | 4 | [Solución](../../solutions/B28C03.md) |
 | [B28C04 — Evaluación de agentes de investigación](B28C04-evaluacion-de-agentes-de-investigacion.md) | Medir si un agente hace bien lo que dice hacer | 4 | [Solución](../../solutions/B28C04.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B28C01 — Orquestación multiagente y contratos

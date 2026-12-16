@@ -49,6 +49,8 @@ Y llega antes del bloque 06 porque el motor de conocimiento (búsqueda, recupera
 
 Cada solución se abre solo después de escribir el propio intento.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B05C01 · Roles y orquestación humana

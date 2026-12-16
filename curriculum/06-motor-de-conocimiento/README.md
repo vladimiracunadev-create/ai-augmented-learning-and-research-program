@@ -49,6 +49,8 @@ Va antes de los laboratorios del bloque 07 porque la reproducibilidad de un aná
 
 Las soluciones son orientativas. Ábrelas después de haber escrito tu intento.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B06C01 · Búsqueda bibliográfica y fuentes

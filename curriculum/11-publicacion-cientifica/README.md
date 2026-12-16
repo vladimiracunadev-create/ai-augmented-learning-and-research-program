@@ -46,6 +46,8 @@ Viene después de [Trayectorias avanzadas](../10-trayectorias-avanzadas/README.m
 | [B11C05 — Resultados nulos y negativos](B11C05-resultados-nulos-y-negativos.md) | Informar lo que no funcionó con el mismo rigor | 4 | [Solución](../../solutions/B11C05.md) |
 | [B11C06 — Presentar en un congreso: póster y ponencia](B11C06-presentar-en-un-congreso-poster-y-ponencia.md) | Comunicar una investigación en vivo, en un póster y en diez minutos | 4 | [Solución](../../solutions/B11C06.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B11C01 — Escritura científica

@@ -49,6 +49,8 @@ Está antes de integraciones porque integrar es conceder permisos a sistemas, y 
 
 En total, 17 horas sugeridas y adaptables.
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B14C01 — Integridad, autoría y datos

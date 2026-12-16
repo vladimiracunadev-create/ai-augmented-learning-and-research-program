@@ -29,6 +29,9 @@
 - [Rutas de aprendizaje](RUTAS_DE_APRENDIZAJE.md)
 - [Glosario](GLOSARIO.md)
 - [Revistas y webs científicas](REVISTAS-Y-WEBS.md)
+- [El caso completo](../caso/README.md)
+- [Proyectos de cierre](../proyectos/README.md)
+- [Cómo se genera el sitio web](../web/README.md)
 - [Preguntas frecuentes](PREGUNTAS_FRECUENTES.md)
 
 ## Para enseñar y evaluar

@@ -44,6 +44,8 @@ Llega después del [bloque 01](../01-fundamentos-y-cognicion/README.md), que apo
 | [B03C05 — Ejemplos resueltos y desvanecimiento](B03C05-ejemplos-resueltos-y-desvanecimiento.md) | Pasar de estudiar soluciones a producirlas | 4 | [Solución](../../solutions/B03C05.md) |
 | [B03C06 — Autoexplicación y enseñar a otros](B03C06-autoexplicacion-y-ensenar-a-otros.md) | Usar la explicación como prueba de comprensión | 4 | [Solución](../../solutions/B03C06.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B03C01 — Recuperación activa y práctica espaciada

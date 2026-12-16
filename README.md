@@ -25,6 +25,9 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 [🧑‍🏫 Guía del formador](docs/GUIA_DEL_FORMADOR.md) ·
 [📖 Glosario](docs/GLOSARIO.md) ·
 [🌐 Revistas y webs](docs/REVISTAS-Y-WEBS.md) ·
+[🧪 El caso completo](caso/README.md) ·
+[🛠️ Proyectos](proyectos/README.md) ·
+[🔎 Sitio web](https://vladimiracunadev-create.github.io/ai-augmented-learning-and-research-program/) ·
 [📚 Fuentes](docs/FUENTES.md) ·
 [❓ Preguntas frecuentes](docs/PREGUNTAS_FRECUENTES.md) ·
 [🗺️ Roadmap](docs/ROADMAP.md) ·
@@ -175,6 +178,15 @@ páginas oficiales. La redacción del programa es original. Algunas de las obras
 | Roediger y Karpicke (2006). [*Test-enhanced learning*](https://doi.org/10.1111/j.1467-9280.2006.01693.x) | Por qué examinarse enseña más que releer | 4 |
 
 ➡️ [Todas las fuentes y cómo comprobarlas](docs/FUENTES.md)
+
+## 🎯 Además de las clases
+
+| | Qué es | Para qué te sirve |
+|---|---|---|
+| ✅ **Autoevaluaciones** | Diez preguntas por bloque, con la respuesta explicada. Están al final de cada bloque, por ejemplo [la del bloque 01](curriculum/01-fundamentos-y-cognicion/AUTOEVALUACION.md) | Saber si aprendiste o solo leíste |
+| 🧪 **[El caso completo](caso/README.md)** | Una misma investigación (ficticia) contada del bloque 01 al 30 | Ver el proceso entero, con sus tropiezos, hasta enviar el paper |
+| 🛠️ **[Proyectos de cierre](proyectos/README.md)** | Seis proyectos, uno por etapa, con plantilla y rúbrica | Terminar con un portafolio propio |
+| 🔎 **[Sitio web](https://vladimiracunadev-create.github.io/ai-augmented-learning-and-research-program/)** | El mismo curso, con buscador y lectura cómoda en el teléfono | Encontrar un tema sin recorrer carpetas |
 
 ## 🌐 Revistas y webs científicas
 

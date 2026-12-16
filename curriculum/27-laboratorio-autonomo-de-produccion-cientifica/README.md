@@ -45,6 +45,8 @@ El [bloque 26](../26-metaciencia-y-transformacion-del-sistema-academico/README.m
 | [B27C04 — Notebooks y pipelines reproducibles](B27C04-notebooks-y-pipelines-reproducibles.md) | Pasar de la exploración a un análisis que corre de cero | 4 | [Solución](../../solutions/B27C04.md) |
 | [B27C05 — Replicar un paper ajeno](B27C05-replicar-un-paper-ajeno.md) | Planificar, ejecutar e informar una replicación | 4 | [Solución](../../solutions/B27C05.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B27C01 — Protocolo, datos y análisis reproducible

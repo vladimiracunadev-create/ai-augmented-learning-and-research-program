@@ -45,6 +45,8 @@ El bloque 17 entregó el vocabulario de grados, niveles y reconocimiento. Este l
 | [B18C02 — Habilitación y Higher Doctorate](B18C02-habilitacion-y-higher-doctorate.md) | Interpretar cualificaciones superiores sin extrapolarlas | 4 | [Solución](../../solutions/B18C02.md) |
 | [B18C03 — Doctorado por publicaciones y portafolio](B18C03-doctorado-por-publicaciones-y-portafolio.md) | Diferenciar evaluación por publicaciones y autoacreditación | 4 | [Solución](../../solutions/B18C03.md) |
 
+> ✅ **¿Terminaste el bloque?** Comprueba lo que aprendiste con la [autoevaluación: diez preguntas con respuesta explicada](AUTOEVALUACION.md).
+
 ## Clase por clase
 
 ### B18C01 — Posdoctorado y carrera académica
