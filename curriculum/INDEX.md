@@ -3,10 +3,10 @@
 
 # 📋 Índice general de clases
 
-**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
+**AI-Augmented Learning and Research Program · 34 bloques · 158 clases · 584 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-158-7c5cff?style=flat-square)](INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -24,7 +24,7 @@
 
 [← README principal](../README.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Glosario](../docs/GLOSARIO.md)
 
-**30 bloques · 132 clases · 480 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
+**34 bloques · 158 clases · 584 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
 
 **Además de las clases:** una autoevaluación al final de cada bloque · [El caso completo](../caso/README.md) · [Proyectos de cierre por etapa](../proyectos/README.md)
 
@@ -62,6 +62,10 @@
 | [28 · Agentes de investigación, revisión y publicación](28-agentes-de-investigacion-revision-y-publicacion/README.md) | 4 | 16 |
 | [29 · Ética, propiedad intelectual y autoría científica con IA](29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/README.md) | 4 | 16 |
 | [30 · Nuevos paradigmas de formación e investigación](30-nuevos-paradigmas-de-formacion-e-investigacion/README.md) | 3 | 12 |
+| [31 · Estadística aplicada](31-estadistica-aplicada/README.md) | 8 | 32 |
+| [32 · Investigación cualitativa a fondo](32-investigacion-cualitativa/README.md) | 6 | 24 |
+| [33 · Escribir en la academia](33-escribir-en-la-academia/README.md) | 7 | 28 |
+| [34 · Investigar con personas en Chile](34-investigar-con-personas-en-chile/README.md) | 5 | 20 |
 
 ## 01 · Fundamentos y cognición
 
@@ -404,6 +408,60 @@
 | [B30C01 · Aprendizaje aumentado y polimatía responsable](30-nuevos-paradigmas-de-formacion-e-investigacion/B30C01-aprendizaje-aumentado-y-polimatia-responsable.md) | Combinar campos sin perder rigor ni autonomía | 4 | [Solución](../solutions/B30C01.md) · [Diagrama](../assets/diagramas/clases/B30C01.svg) |
 | [B30C02 · Investigación continua y capital intelectual](30-nuevos-paradigmas-de-formacion-e-investigacion/B30C02-investigacion-continua-y-capital-intelectual.md) | Construir un sistema personal sostenible de generación de conocimiento | 4 | [Solución](../solutions/B30C02.md) · [Diagrama](../assets/diagramas/clases/B30C02.svg) |
 | [B30C03 · Proyecto final: una investigación y una ruta de evolución](30-nuevos-paradigmas-de-formacion-e-investigacion/B30C03-proyecto-final-una-investigacion-y-una-ruta-de-evolucion.md) | Integrar todos los bloques en un expediente verificable | 4 | [Solución](../solutions/B30C03.md) · [Diagrama](../assets/diagramas/clases/B30C03.svg) |
+
+## 31 · Estadística aplicada
+
+[Presentación del bloque](31-estadistica-aplicada/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B31C01 · Regresión lineal](31-estadistica-aplicada/B31C01-regresion-lineal.md) | Ajustar, diagnosticar e informar una regresión lineal múltiple sin atribuir a sus coeficientes más de lo que dicen | 4 | [Solución](../solutions/B31C01.md) · [Diagrama](../assets/diagramas/clases/B31C01.svg) |
+| [B31C02 · Regresión logística](31-estadistica-aplicada/B31C02-regresion-logistica.md) | Modelar un desenlace de sí o no y traducir sus coeficientes a probabilidades y diferencias de riesgo que un tribunal de tesis pueda entender | 4 | [Solución](../solutions/B31C02.md) · [Diagrama](../assets/diagramas/clases/B31C02.svg) |
+| [B31C03 · Modelos multinivel](31-estadistica-aplicada/B31C03-modelos-multinivel.md) | Reconocer cuándo tus observaciones vienen agrupadas, medir cuánto se parecen dentro de cada grupo y analizarlas sin fabricar precisión | 4 | [Solución](../solutions/B31C03.md) · [Diagrama](../assets/diagramas/clases/B31C03.svg) |
+| [B31C04 · Datos faltantes](31-estadistica-aplicada/B31C04-datos-faltantes.md) | Hacer una imputación múltiple, combinar sus resultados y acompañarla de un análisis de sensibilidad que puedas defender en tu tesis | 4 | [Solución](../solutions/B31C04.md) · [Diagrama](../assets/diagramas/clases/B31C04.svg) |
+| [B31C05 · Cuasiexperimentos](31-estadistica-aplicada/B31C05-cuasiexperimentos.md) | Estimar e informar un efecto con diferencias en diferencias o con regresión discontinua, atacando antes los supuestos que lo sostienen | 4 | [Solución](../solutions/B31C05.md) · [Diagrama](../assets/diagramas/clases/B31C05.svg) |
+| [B31C06 · Series de tiempo](31-estadistica-aplicada/B31C06-series-de-tiempo.md) | Analizar datos ordenados en el tiempo sin confundir tendencia con relación, y evaluar un pronóstico sin mirar el futuro | 4 | [Solución](../solutions/B31C06.md) · [Diagrama](../assets/diagramas/clases/B31C06.svg) |
+| [B31C07 · Estadística bayesiana](31-estadistica-aplicada/B31C07-estadistica-bayesiana.md) | Combinar una distribución previa con datos, leer la posterior e informar cuánto dependen las conclusiones de lo que se supuso | 4 | [Solución](../solutions/B31C07.md) · [Diagrama](../assets/diagramas/clases/B31C07.svg) |
+| [B31C08 · Machine learning como método de investigación](31-estadistica-aplicada/B31C08-machine-learning-como-metodo.md) | Evaluar un modelo predictivo con validación cruzada, sin fuga de datos y contra una línea base, e informarlo de modo que otra persona pueda comprobarlo | 4 | [Solución](../solutions/B31C08.md) · [Diagrama](../assets/diagramas/clases/B31C08.svg) |
+
+## 32 · Investigación cualitativa a fondo
+
+[Presentación del bloque](32-investigacion-cualitativa/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B32C01 · Codificación de datos cualitativos](32-investigacion-cualitativa/B32C01-codificacion-de-datos-cualitativos.md) | Codificar material de entrevistas con un libro de códigos que otra persona pueda usar y auditar, sin exponer a quienes participaron | 4 | [Solución](../solutions/B32C01.md) · [Diagrama](../assets/diagramas/clases/B32C01.svg) |
+| [B32C02 · Análisis temático](32-investigacion-cualitativa/B32C02-analisis-tematico.md) | Construir temas a partir de material codificado, ponerlos a prueba contra los datos y redactarlos como un argumento defendible | 4 | [Solución](../solutions/B32C02.md) · [Diagrama](../assets/diagramas/clases/B32C02.svg) |
+| [B32C03 · Grupos focales](32-investigacion-cualitativa/B32C03-grupos-focales.md) | Diseñar, moderar y analizar un grupo focal tratando la interacción entre participantes como dato | 4 | [Solución](../solutions/B32C03.md) · [Diagrama](../assets/diagramas/clases/B32C03.svg) |
+| [B32C04 · Etnografía y observación](32-investigacion-cualitativa/B32C04-etnografia-y-observacion.md) | Planificar el acceso a un lugar, producir notas de campo que separen lo observado de lo interpretado y dar cuenta de cómo tu posición afecta lo que ves | 4 | [Solución](../solutions/B32C04.md) · [Diagrama](../assets/diagramas/clases/B32C04.svg) |
+| [B32C05 · Estudio de caso](32-investigacion-cualitativa/B32C05-estudio-de-caso.md) | Delimitar un caso, justificar por qué ese y no otro, y decir con precisión qué se puede y qué no se puede generalizar a partir de él | 4 | [Solución](../solutions/B32C05.md) · [Diagrama](../assets/diagramas/clases/B32C05.svg) |
+| [B32C06 · Rigor en investigación cualitativa](32-investigacion-cualitativa/B32C06-rigor-en-investigacion-cualitativa.md) | Elegir, ejecutar y reportar estrategias de rigor coherentes con tu enfoque, y defender tu tamaño de muestra sin invocar la saturación como fórmula | 4 | [Solución](../solutions/B32C06.md) · [Diagrama](../assets/diagramas/clases/B32C06.svg) |
+
+## 33 · Escribir en la academia
+
+[Presentación del bloque](33-escribir-en-la-academia/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B33C01 · Redacción académica en español](33-escribir-en-la-academia/B33C01-redaccion-academica-en-espanol.md) | Escribir párrafos académicos en español que una persona pueda seguir, comprobar y discutir en una sola lectura | 4 | [Solución](../solutions/B33C01.md) · [Diagrama](../assets/diagramas/clases/B33C01.svg) |
+| [B33C02 · Citar con APA 7](33-escribir-en-la-academia/B33C02-citar-con-apa-7.md) | Construir citas y referencias en APA 7, distinguiendo la regla de la norma de lo que es convención local o exigencia de tu universidad | 4 | [Solución](../solutions/B33C02.md) · [Diagrama](../assets/diagramas/clases/B33C02.svg) |
+| [B33C03 · Parafrasear sin plagiar](33-escribir-en-la-academia/B33C03-parafrasear-sin-plagiar.md) | Integrar ideas ajenas con palabras y estructura propias, atribuirlas correctamente y poder demostrar cómo se escribió tu texto | 4 | [Solución](../solutions/B33C03.md) · [Diagrama](../assets/diagramas/clases/B33C03.svg) |
+| [B33C04 · Inglés académico](33-escribir-en-la-academia/B33C04-ingles-academico.md) | Leer un abstract en inglés extrayendo lo que afirma y escribir uno propio, evitando los errores típicos de quien piensa en español | 4 | [Solución](../solutions/B33C04.md) · [Diagrama](../assets/diagramas/clases/B33C04.svg) |
+| [B33C05 · El proyecto de tesis](33-escribir-en-la-academia/B33C05-el-proyecto-de-tesis.md) | Escribir un proyecto de tesis acotado, con pregunta, método, factibilidad y plan, que otra persona pueda evaluar antes de que empieces | 4 | [Solución](../solutions/B33C05.md) · [Diagrama](../assets/diagramas/clases/B33C05.svg) |
+| [B33C06 · Escribir la tesis](33-escribir-en-la-academia/B33C06-escribir-la-tesis.md) | Planificar y escribir una tesis completa en un orden que se pueda terminar, desbloquearse cuando se detiene y llegar preparado a la entrega y la defensa | 4 | [Solución](../solutions/B33C06.md) · [Diagrama](../assets/diagramas/clases/B33C06.svg) |
+| [B33C07 · Trabajar con quien te dirige](33-escribir-en-la-academia/B33C07-trabajar-con-quien-te-dirige.md) | Establecer acuerdos de trabajo con quien dirige tu tesis, obtener retroalimentación útil y saber qué hacer ante la falta de respuesta o ante un abuso | 4 | [Solución](../solutions/B33C07.md) · [Diagrama](../assets/diagramas/clases/B33C07.svg) |
+
+## 34 · Investigar con personas en Chile
+
+[Presentación del bloque](34-investigar-con-personas-en-chile/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B34C01 · Comités de ética](34-investigar-con-personas-en-chile/B34C01-comites-de-etica.md) | Identificar qué revisión ética necesita tu tesis, preparar el expediente y organizar el calendario para no recolectar nada antes de tiempo | 4 | [Solución](../solutions/B34C01.md) · [Diagrama](../assets/diagramas/clases/B34C01.svg) |
+| [B34C02 · Protección de datos personales en Chile](34-investigar-con-personas-en-chile/B34C02-proteccion-de-datos-personales-en-chile.md) | Determinar qué régimen de datos personales rige tu tesis en cada fecha de su calendario y diseñar un plan de datos que resista el cambio de ley | 4 | [Solución](../solutions/B34C02.md) · [Diagrama](../assets/diagramas/clases/B34C02.svg) |
+| [B34C03 · Ley 20.120 e investigación en salud](34-investigar-con-personas-en-chile/B34C03-ley-20120-e-investigacion-en-salud.md) | Reconocer qué exigen la Ley 20.120, su reglamento y la Ley 20.584 a una investigación en salud y ubicar cada requisito en el diseño de una tesis | 4 | [Solución](../solutions/B34C03.md) · [Diagrama](../assets/diagramas/clases/B34C03.svg) |
+| [B34C04 · Investigar con menores y en colegios](34-investigar-con-personas-en-chile/B34C04-investigar-con-menores-y-en-colegios.md) | Diseñar un estudio con niños, niñas o adolescentes en un colegio chileno separando permisos, consentimientos, voluntad del propio menor y manejo de revelaciones | 4 | [Solución](../solutions/B34C04.md) · [Diagrama](../assets/diagramas/clases/B34C04.svg) |
+| [B34C05 · Investigar con pueblos indígenas](34-investigar-con-personas-en-chile/B34C05-investigar-con-pueblos-indigenas.md) | Diseñar una investigación con personas o comunidades indígenas distinguiendo qué es obligación legal, qué es consentimiento individual, qué es acuerdo colectivo y qué es buena práctica | 4 | [Solución](../solutions/B34C05.md) · [Diagrama](../assets/diagramas/clases/B34C05.svg) |
 
 <!-- pie:inicio -->
 ---

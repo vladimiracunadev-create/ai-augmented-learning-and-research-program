@@ -13,9 +13,9 @@ class ProgramTest(unittest.TestCase):
         self.data=json.loads((ROOT/"examples/evaluation.json").read_text(encoding="utf-8"))
     def test_catalog(self):
         c=read_catalog(ROOT)
-        self.assertEqual(len(c),132)
-        self.assertEqual(len({x["id"] for x in c}),132)
-        self.assertEqual(len({x["block"] for x in c}),30)
+        self.assertEqual(len(c),158)
+        self.assertEqual(len({x["id"] for x in c}),158)
+        self.assertEqual(len({x["block"] for x in c}),34)
         for x in c:
             self.assertTrue((ROOT/x["path"]).is_file())
     def test_search(self):
@@ -46,8 +46,8 @@ class ProgramTest(unittest.TestCase):
         self.assertEqual(r["groups"]["sin_ia"]["gap"],0)
     def test_plan(self):
         r=plan(ROOT,10)
-        self.assertEqual(r["total_hours"],480)
-        self.assertEqual(r["weeks"],48)
+        self.assertEqual(r["total_hours"],584)
+        self.assertEqual(r["weeks"],59)
         with self.assertRaises(ValueError): plan(ROOT,0)
     def test_workflow(self):
         with tempfile.TemporaryDirectory() as d:
@@ -62,12 +62,12 @@ class ProgramTest(unittest.TestCase):
             rows=[json.loads(x) for x in p.read_text(encoding="utf-8").splitlines()]
             self.assertEqual(len(rows),r["chunks"])
             self.assertEqual(len({row["id"] for row in rows}),len(rows))
-            self.assertEqual(len({row["lesson_id"] for row in rows}),132)
+            self.assertEqual(len({row["lesson_id"] for row in rows}),158)
 
     def test_autoevaluaciones(self):
         import re
         files=sorted((ROOT/"curriculum").glob("*/AUTOEVALUACION.md"))
-        self.assertEqual(len(files),30)
+        self.assertEqual(len(files),34)
         for f in files:
             questions=re.split(r"(?m)^## \d+\. ",f.read_text(encoding="utf-8"))[1:]
             self.assertEqual(len(questions),10,f)

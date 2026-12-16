@@ -9,7 +9,7 @@
 
 Las clases del [programa](../curriculum/INDEX.md) enseñan cada pieza por separado. Este caso muestra las piezas juntas: cómo una decisión de marzo se paga en junio del año siguiente, para qué sirve preregistrar cuando el resultado decepciona, qué se hace el día en que se borran datos.
 
-En cada uno de los 30 bloques vas a encontrar:
+En cada uno de los 30 bloques del recorrido principal vas a encontrar:
 
 - qué hace Ximena en ese momento;
 - la decisión difícil y un error que comete o alcanza a evitar;

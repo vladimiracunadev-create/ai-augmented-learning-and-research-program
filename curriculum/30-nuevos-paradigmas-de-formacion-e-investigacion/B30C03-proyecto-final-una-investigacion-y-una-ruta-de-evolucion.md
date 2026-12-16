@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 3 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B30C02 · Investigación continua y capital intelectual](B30C02-investigacion-continua-y-capital-intelectual.md) | [Bloque 30](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B30C02 · Investigación continua y capital intelectual](B30C02-investigacion-continua-y-capital-intelectual.md) | [Bloque 30](README.md) · [Índice](../INDEX.md) | [B31C01 · Regresión lineal →](../31-estadistica-aplicada/B31C01-regresion-lineal.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -174,5 +174,5 @@ El intervalo es 3,0 ± 3,92, de −0,92 a 6,92. Frase: «La diferencia estimada 
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 3 de 3 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B30C02 · Investigación continua y capital intelectual](B30C02-investigacion-continua-y-capital-intelectual.md) | [Bloque 30](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B30C02 · Investigación continua y capital intelectual](B30C02-investigacion-continua-y-capital-intelectual.md) | [Bloque 30](README.md) · [Índice](../INDEX.md) | [B31C01 · Regresión lineal →](../31-estadistica-aplicada/B31C01-regresion-lineal.md) |
 <!-- /nav -->

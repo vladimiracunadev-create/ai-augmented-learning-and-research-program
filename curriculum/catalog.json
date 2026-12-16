@@ -1186,5 +1186,239 @@
     "hours": 4,
     "objective": "Integrar todos los bloques en un expediente verificable",
     "path": "curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C03-proyecto-final-una-investigacion-y-una-ruta-de-evolucion.md"
+  },
+  {
+    "id": "B31C01",
+    "block": 31,
+    "block_title": "Estadística aplicada",
+    "title": "Regresión lineal",
+    "hours": 4,
+    "objective": "Ajustar, diagnosticar e informar una regresión lineal múltiple sin atribuir a sus coeficientes más de lo que dicen",
+    "path": "curriculum/31-estadistica-aplicada/B31C01-regresion-lineal.md"
+  },
+  {
+    "id": "B31C02",
+    "block": 31,
+    "block_title": "Estadística aplicada",
+    "title": "Regresión logística",
+    "hours": 4,
+    "objective": "Modelar un desenlace de sí o no y traducir sus coeficientes a probabilidades y diferencias de riesgo que un tribunal de tesis pueda entender",
+    "path": "curriculum/31-estadistica-aplicada/B31C02-regresion-logistica.md"
+  },
+  {
+    "id": "B31C03",
+    "block": 31,
+    "block_title": "Estadística aplicada",
+    "title": "Modelos multinivel",
+    "hours": 4,
+    "objective": "Reconocer cuándo tus observaciones vienen agrupadas, medir cuánto se parecen dentro de cada grupo y analizarlas sin fabricar precisión",
+    "path": "curriculum/31-estadistica-aplicada/B31C03-modelos-multinivel.md"
+  },
+  {
+    "id": "B31C04",
+    "block": 31,
+    "block_title": "Estadística aplicada",
+    "title": "Datos faltantes",
+    "hours": 4,
+    "objective": "Hacer una imputación múltiple, combinar sus resultados y acompañarla de un análisis de sensibilidad que puedas defender en tu tesis",
+    "path": "curriculum/31-estadistica-aplicada/B31C04-datos-faltantes.md"
+  },
+  {
+    "id": "B31C05",
+    "block": 31,
+    "block_title": "Estadística aplicada",
+    "title": "Cuasiexperimentos",
+    "hours": 4,
+    "objective": "Estimar e informar un efecto con diferencias en diferencias o con regresión discontinua, atacando antes los supuestos que lo sostienen",
+    "path": "curriculum/31-estadistica-aplicada/B31C05-cuasiexperimentos.md"
+  },
+  {
+    "id": "B31C06",
+    "block": 31,
+    "block_title": "Estadística aplicada",
+    "title": "Series de tiempo",
+    "hours": 4,
+    "objective": "Analizar datos ordenados en el tiempo sin confundir tendencia con relación, y evaluar un pronóstico sin mirar el futuro",
+    "path": "curriculum/31-estadistica-aplicada/B31C06-series-de-tiempo.md"
+  },
+  {
+    "id": "B31C07",
+    "block": 31,
+    "block_title": "Estadística aplicada",
+    "title": "Estadística bayesiana",
+    "hours": 4,
+    "objective": "Combinar una distribución previa con datos, leer la posterior e informar cuánto dependen las conclusiones de lo que se supuso",
+    "path": "curriculum/31-estadistica-aplicada/B31C07-estadistica-bayesiana.md"
+  },
+  {
+    "id": "B31C08",
+    "block": 31,
+    "block_title": "Estadística aplicada",
+    "title": "Machine learning como método de investigación",
+    "hours": 4,
+    "objective": "Evaluar un modelo predictivo con validación cruzada, sin fuga de datos y contra una línea base, e informarlo de modo que otra persona pueda comprobarlo",
+    "path": "curriculum/31-estadistica-aplicada/B31C08-machine-learning-como-metodo.md"
+  },
+  {
+    "id": "B32C01",
+    "block": 32,
+    "block_title": "Investigación cualitativa a fondo",
+    "title": "Codificación de datos cualitativos",
+    "hours": 4,
+    "objective": "Codificar material de entrevistas con un libro de códigos que otra persona pueda usar y auditar, sin exponer a quienes participaron",
+    "path": "curriculum/32-investigacion-cualitativa/B32C01-codificacion-de-datos-cualitativos.md"
+  },
+  {
+    "id": "B32C02",
+    "block": 32,
+    "block_title": "Investigación cualitativa a fondo",
+    "title": "Análisis temático",
+    "hours": 4,
+    "objective": "Construir temas a partir de material codificado, ponerlos a prueba contra los datos y redactarlos como un argumento defendible",
+    "path": "curriculum/32-investigacion-cualitativa/B32C02-analisis-tematico.md"
+  },
+  {
+    "id": "B32C03",
+    "block": 32,
+    "block_title": "Investigación cualitativa a fondo",
+    "title": "Grupos focales",
+    "hours": 4,
+    "objective": "Diseñar, moderar y analizar un grupo focal tratando la interacción entre participantes como dato",
+    "path": "curriculum/32-investigacion-cualitativa/B32C03-grupos-focales.md"
+  },
+  {
+    "id": "B32C04",
+    "block": 32,
+    "block_title": "Investigación cualitativa a fondo",
+    "title": "Etnografía y observación",
+    "hours": 4,
+    "objective": "Planificar el acceso a un lugar, producir notas de campo que separen lo observado de lo interpretado y dar cuenta de cómo tu posición afecta lo que ves",
+    "path": "curriculum/32-investigacion-cualitativa/B32C04-etnografia-y-observacion.md"
+  },
+  {
+    "id": "B32C05",
+    "block": 32,
+    "block_title": "Investigación cualitativa a fondo",
+    "title": "Estudio de caso",
+    "hours": 4,
+    "objective": "Delimitar un caso, justificar por qué ese y no otro, y decir con precisión qué se puede y qué no se puede generalizar a partir de él",
+    "path": "curriculum/32-investigacion-cualitativa/B32C05-estudio-de-caso.md"
+  },
+  {
+    "id": "B32C06",
+    "block": 32,
+    "block_title": "Investigación cualitativa a fondo",
+    "title": "Rigor en investigación cualitativa",
+    "hours": 4,
+    "objective": "Elegir, ejecutar y reportar estrategias de rigor coherentes con tu enfoque, y defender tu tamaño de muestra sin invocar la saturación como fórmula",
+    "path": "curriculum/32-investigacion-cualitativa/B32C06-rigor-en-investigacion-cualitativa.md"
+  },
+  {
+    "id": "B33C01",
+    "block": 33,
+    "block_title": "Escribir en la academia",
+    "title": "Redacción académica en español",
+    "hours": 4,
+    "objective": "Escribir párrafos académicos en español que una persona pueda seguir, comprobar y discutir en una sola lectura",
+    "path": "curriculum/33-escribir-en-la-academia/B33C01-redaccion-academica-en-espanol.md"
+  },
+  {
+    "id": "B33C02",
+    "block": 33,
+    "block_title": "Escribir en la academia",
+    "title": "Citar con APA 7",
+    "hours": 4,
+    "objective": "Construir citas y referencias en APA 7, distinguiendo la regla de la norma de lo que es convención local o exigencia de tu universidad",
+    "path": "curriculum/33-escribir-en-la-academia/B33C02-citar-con-apa-7.md"
+  },
+  {
+    "id": "B33C03",
+    "block": 33,
+    "block_title": "Escribir en la academia",
+    "title": "Parafrasear sin plagiar",
+    "hours": 4,
+    "objective": "Integrar ideas ajenas con palabras y estructura propias, atribuirlas correctamente y poder demostrar cómo se escribió tu texto",
+    "path": "curriculum/33-escribir-en-la-academia/B33C03-parafrasear-sin-plagiar.md"
+  },
+  {
+    "id": "B33C04",
+    "block": 33,
+    "block_title": "Escribir en la academia",
+    "title": "Inglés académico",
+    "hours": 4,
+    "objective": "Leer un abstract en inglés extrayendo lo que afirma y escribir uno propio, evitando los errores típicos de quien piensa en español",
+    "path": "curriculum/33-escribir-en-la-academia/B33C04-ingles-academico.md"
+  },
+  {
+    "id": "B33C05",
+    "block": 33,
+    "block_title": "Escribir en la academia",
+    "title": "El proyecto de tesis",
+    "hours": 4,
+    "objective": "Escribir un proyecto de tesis acotado, con pregunta, método, factibilidad y plan, que otra persona pueda evaluar antes de que empieces",
+    "path": "curriculum/33-escribir-en-la-academia/B33C05-el-proyecto-de-tesis.md"
+  },
+  {
+    "id": "B33C06",
+    "block": 33,
+    "block_title": "Escribir en la academia",
+    "title": "Escribir la tesis",
+    "hours": 4,
+    "objective": "Planificar y escribir una tesis completa en un orden que se pueda terminar, desbloquearse cuando se detiene y llegar preparado a la entrega y la defensa",
+    "path": "curriculum/33-escribir-en-la-academia/B33C06-escribir-la-tesis.md"
+  },
+  {
+    "id": "B33C07",
+    "block": 33,
+    "block_title": "Escribir en la academia",
+    "title": "Trabajar con quien te dirige",
+    "hours": 4,
+    "objective": "Establecer acuerdos de trabajo con quien dirige tu tesis, obtener retroalimentación útil y saber qué hacer ante la falta de respuesta o ante un abuso",
+    "path": "curriculum/33-escribir-en-la-academia/B33C07-trabajar-con-quien-te-dirige.md"
+  },
+  {
+    "id": "B34C01",
+    "block": 34,
+    "block_title": "Investigar con personas en Chile",
+    "title": "Comités de ética",
+    "hours": 4,
+    "objective": "Identificar qué revisión ética necesita tu tesis, preparar el expediente y organizar el calendario para no recolectar nada antes de tiempo",
+    "path": "curriculum/34-investigar-con-personas-en-chile/B34C01-comites-de-etica.md"
+  },
+  {
+    "id": "B34C02",
+    "block": 34,
+    "block_title": "Investigar con personas en Chile",
+    "title": "Protección de datos personales en Chile",
+    "hours": 4,
+    "objective": "Determinar qué régimen de datos personales rige tu tesis en cada fecha de su calendario y diseñar un plan de datos que resista el cambio de ley",
+    "path": "curriculum/34-investigar-con-personas-en-chile/B34C02-proteccion-de-datos-personales-en-chile.md"
+  },
+  {
+    "id": "B34C03",
+    "block": 34,
+    "block_title": "Investigar con personas en Chile",
+    "title": "Ley 20.120 e investigación en salud",
+    "hours": 4,
+    "objective": "Reconocer qué exigen la Ley 20.120, su reglamento y la Ley 20.584 a una investigación en salud y ubicar cada requisito en el diseño de una tesis",
+    "path": "curriculum/34-investigar-con-personas-en-chile/B34C03-ley-20120-e-investigacion-en-salud.md"
+  },
+  {
+    "id": "B34C04",
+    "block": 34,
+    "block_title": "Investigar con personas en Chile",
+    "title": "Investigar con menores y en colegios",
+    "hours": 4,
+    "objective": "Diseñar un estudio con niños, niñas o adolescentes en un colegio chileno separando permisos, consentimientos, voluntad del propio menor y manejo de revelaciones",
+    "path": "curriculum/34-investigar-con-personas-en-chile/B34C04-investigar-con-menores-y-en-colegios.md"
+  },
+  {
+    "id": "B34C05",
+    "block": 34,
+    "block_title": "Investigar con personas en Chile",
+    "title": "Investigar con pueblos indígenas",
+    "hours": 4,
+    "objective": "Diseñar una investigación con personas o comunidades indígenas distinguiendo qué es obligación legal, qué es consentimiento individual, qué es acuerdo colectivo y qué es buena práctica",
+    "path": "curriculum/34-investigar-con-personas-en-chile/B34C05-investigar-con-pueblos-indigenas.md"
   }
 ]

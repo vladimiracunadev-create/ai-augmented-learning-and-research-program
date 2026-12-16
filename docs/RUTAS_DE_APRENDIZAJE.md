@@ -3,10 +3,10 @@
 
 # 🧭 Rutas de aprendizaje
 
-**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
+**AI-Augmented Learning and Research Program · 34 bloques · 158 clases · 584 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-158-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -36,6 +36,7 @@ El orden numérico es la ruta completa. Estas rutas son recorridos parciales par
 | Investigar fuera de una universidad | [D · Investigación independiente](#d--investigación-independiente) |
 | Usar agentes de IA con control | [E · Agentes y reproducibilidad](#e--agentes-y-reproducibilidad) |
 | Enseñar o dirigir un programa | [F · Docencia y evaluación](#f--docencia-y-evaluación) |
+| Hacer mi tesis | [G · Hacer la tesis](#g--hacer-la-tesis) |
 
 ## A · Aprender con autonomía
 
@@ -72,6 +73,16 @@ Producto de salida: un flujo asistido con contratos, evaluación propia y manifi
 [02](../curriculum/02-marco-de-competencias/README.md) → [08](../curriculum/08-evaluacion/README.md) → [13](../curriculum/13-analitica-de-aprendizaje/README.md) → [15](../curriculum/15-integraciones/README.md) → [16](../curriculum/16-validacion-del-programa/README.md)
 
 Acompaña con la [guía del formador](GUIA_DEL_FORMADOR.md). Producto de salida: una unidad evaluable con rúbrica calibrada y plan de piloto.
+
+## G · Hacer la tesis
+
+Para quien tiene una tesis de pregrado, magíster o doctorado por delante. Recorrido sugerido:
+
+1. **Antes de elegir tema:** [04 · Metodología científica](../curriculum/04-metodologia-cientifica/README.md) y [06 · Motor de conocimiento](../curriculum/06-motor-de-conocimiento/README.md).
+2. **Para el proyecto:** [B33C05](../curriculum/33-escribir-en-la-academia/B33C05-el-proyecto-de-tesis.md) y [B33C07](../curriculum/33-escribir-en-la-academia/B33C07-trabajar-con-quien-te-dirige.md).
+3. **Antes de recolectar datos con personas:** [34 · Investigar con personas en Chile](../curriculum/34-investigar-con-personas-en-chile/README.md).
+4. **Para analizar:** [07 · Laboratorios](../curriculum/07-laboratorios/README.md) y después [31 · Estadística aplicada](../curriculum/31-estadistica-aplicada/README.md) o [32 · Investigación cualitativa a fondo](../curriculum/32-investigacion-cualitativa/README.md).
+5. **Para escribir y defender:** el resto del [33 · Escribir en la academia](../curriculum/33-escribir-en-la-academia/README.md) y [B08C02](../curriculum/08-evaluacion/B08C02-defensa-oral-y-revision.md).
 
 ## Bloques que conviene añadir según el caso
 

@@ -3,10 +3,10 @@
 
 # 📋 Programa académico — versión inicial 0.1.0
 
-**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
+**AI-Augmented Learning and Research Program · 34 bloques · 158 clases · 584 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-158-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -22,7 +22,7 @@
 ---
 <!-- cabecera:fin -->
 
-30 bloques, 132 clases, 480 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
+34 bloques, 158 clases, 584 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
 
 Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluación, integración y validación. Bloques 17–30: sistemas de grados internacionales, investigación independiente, producción científica, publicaciones, trayectoria, agentes, ética y prospectiva.
 
@@ -247,6 +247,44 @@ Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluac
 - [B30C01 — Aprendizaje aumentado y polimatía responsable](../curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C01-aprendizaje-aumentado-y-polimatia-responsable.md): Combinar campos sin perder rigor ni autonomía.
 - [B30C02 — Investigación continua y capital intelectual](../curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C02-investigacion-continua-y-capital-intelectual.md): Construir un sistema personal sostenible de generación de conocimiento.
 - [B30C03 — Proyecto final: una investigación y una ruta de evolución](../curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C03-proyecto-final-una-investigacion-y-una-ruta-de-evolucion.md): Integrar todos los bloques en un expediente verificable.
+
+## 31. Estadística aplicada
+
+- [B31C01 — Regresión lineal](../curriculum/31-estadistica-aplicada/B31C01-regresion-lineal.md): Ajustar, diagnosticar e informar una regresión lineal múltiple sin atribuir a sus coeficientes más de lo que dicen.
+- [B31C02 — Regresión logística](../curriculum/31-estadistica-aplicada/B31C02-regresion-logistica.md): Modelar un desenlace de sí o no y traducir sus coeficientes a probabilidades y diferencias de riesgo que un tribunal de tesis pueda entender.
+- [B31C03 — Modelos multinivel](../curriculum/31-estadistica-aplicada/B31C03-modelos-multinivel.md): Reconocer cuándo tus observaciones vienen agrupadas, medir cuánto se parecen dentro de cada grupo y analizarlas sin fabricar precisión.
+- [B31C04 — Datos faltantes](../curriculum/31-estadistica-aplicada/B31C04-datos-faltantes.md): Hacer una imputación múltiple, combinar sus resultados y acompañarla de un análisis de sensibilidad que puedas defender en tu tesis.
+- [B31C05 — Cuasiexperimentos](../curriculum/31-estadistica-aplicada/B31C05-cuasiexperimentos.md): Estimar e informar un efecto con diferencias en diferencias o con regresión discontinua, atacando antes los supuestos que lo sostienen.
+- [B31C06 — Series de tiempo](../curriculum/31-estadistica-aplicada/B31C06-series-de-tiempo.md): Analizar datos ordenados en el tiempo sin confundir tendencia con relación, y evaluar un pronóstico sin mirar el futuro.
+- [B31C07 — Estadística bayesiana](../curriculum/31-estadistica-aplicada/B31C07-estadistica-bayesiana.md): Combinar una distribución previa con datos, leer la posterior e informar cuánto dependen las conclusiones de lo que se supuso.
+- [B31C08 — Machine learning como método de investigación](../curriculum/31-estadistica-aplicada/B31C08-machine-learning-como-metodo.md): Evaluar un modelo predictivo con validación cruzada, sin fuga de datos y contra una línea base, e informarlo de modo que otra persona pueda comprobarlo.
+
+## 32. Investigación cualitativa a fondo
+
+- [B32C01 — Codificación de datos cualitativos](../curriculum/32-investigacion-cualitativa/B32C01-codificacion-de-datos-cualitativos.md): Codificar material de entrevistas con un libro de códigos que otra persona pueda usar y auditar, sin exponer a quienes participaron.
+- [B32C02 — Análisis temático](../curriculum/32-investigacion-cualitativa/B32C02-analisis-tematico.md): Construir temas a partir de material codificado, ponerlos a prueba contra los datos y redactarlos como un argumento defendible.
+- [B32C03 — Grupos focales](../curriculum/32-investigacion-cualitativa/B32C03-grupos-focales.md): Diseñar, moderar y analizar un grupo focal tratando la interacción entre participantes como dato.
+- [B32C04 — Etnografía y observación](../curriculum/32-investigacion-cualitativa/B32C04-etnografia-y-observacion.md): Planificar el acceso a un lugar, producir notas de campo que separen lo observado de lo interpretado y dar cuenta de cómo tu posición afecta lo que ves.
+- [B32C05 — Estudio de caso](../curriculum/32-investigacion-cualitativa/B32C05-estudio-de-caso.md): Delimitar un caso, justificar por qué ese y no otro, y decir con precisión qué se puede y qué no se puede generalizar a partir de él.
+- [B32C06 — Rigor en investigación cualitativa](../curriculum/32-investigacion-cualitativa/B32C06-rigor-en-investigacion-cualitativa.md): Elegir, ejecutar y reportar estrategias de rigor coherentes con tu enfoque, y defender tu tamaño de muestra sin invocar la saturación como fórmula.
+
+## 33. Escribir en la academia
+
+- [B33C01 — Redacción académica en español](../curriculum/33-escribir-en-la-academia/B33C01-redaccion-academica-en-espanol.md): Escribir párrafos académicos en español que una persona pueda seguir, comprobar y discutir en una sola lectura.
+- [B33C02 — Citar con APA 7](../curriculum/33-escribir-en-la-academia/B33C02-citar-con-apa-7.md): Construir citas y referencias en APA 7, distinguiendo la regla de la norma de lo que es convención local o exigencia de tu universidad.
+- [B33C03 — Parafrasear sin plagiar](../curriculum/33-escribir-en-la-academia/B33C03-parafrasear-sin-plagiar.md): Integrar ideas ajenas con palabras y estructura propias, atribuirlas correctamente y poder demostrar cómo se escribió tu texto.
+- [B33C04 — Inglés académico](../curriculum/33-escribir-en-la-academia/B33C04-ingles-academico.md): Leer un abstract en inglés extrayendo lo que afirma y escribir uno propio, evitando los errores típicos de quien piensa en español.
+- [B33C05 — El proyecto de tesis](../curriculum/33-escribir-en-la-academia/B33C05-el-proyecto-de-tesis.md): Escribir un proyecto de tesis acotado, con pregunta, método, factibilidad y plan, que otra persona pueda evaluar antes de que empieces.
+- [B33C06 — Escribir la tesis](../curriculum/33-escribir-en-la-academia/B33C06-escribir-la-tesis.md): Planificar y escribir una tesis completa en un orden que se pueda terminar, desbloquearse cuando se detiene y llegar preparado a la entrega y la defensa.
+- [B33C07 — Trabajar con quien te dirige](../curriculum/33-escribir-en-la-academia/B33C07-trabajar-con-quien-te-dirige.md): Establecer acuerdos de trabajo con quien dirige tu tesis, obtener retroalimentación útil y saber qué hacer ante la falta de respuesta o ante un abuso.
+
+## 34. Investigar con personas en Chile
+
+- [B34C01 — Comités de ética](../curriculum/34-investigar-con-personas-en-chile/B34C01-comites-de-etica.md): Identificar qué revisión ética necesita tu tesis, preparar el expediente y organizar el calendario para no recolectar nada antes de tiempo.
+- [B34C02 — Protección de datos personales en Chile](../curriculum/34-investigar-con-personas-en-chile/B34C02-proteccion-de-datos-personales-en-chile.md): Determinar qué régimen de datos personales rige tu tesis en cada fecha de su calendario y diseñar un plan de datos que resista el cambio de ley.
+- [B34C03 — Ley 20.120 e investigación en salud](../curriculum/34-investigar-con-personas-en-chile/B34C03-ley-20120-e-investigacion-en-salud.md): Reconocer qué exigen la Ley 20.120, su reglamento y la Ley 20.584 a una investigación en salud y ubicar cada requisito en el diseño de una tesis.
+- [B34C04 — Investigar con menores y en colegios](../curriculum/34-investigar-con-personas-en-chile/B34C04-investigar-con-menores-y-en-colegios.md): Diseñar un estudio con niños, niñas o adolescentes en un colegio chileno separando permisos, consentimientos, voluntad del propio menor y manejo de revelaciones.
+- [B34C05 — Investigar con pueblos indígenas](../curriculum/34-investigar-con-personas-en-chile/B34C05-investigar-con-pueblos-indigenas.md): Diseñar una investigación con personas o comunidades indígenas distinguiendo qué es obligación legal, qué es consentimiento individual, qué es acuerdo colectivo y qué es buena práctica.
 
 <!-- pie:inicio -->
 ---

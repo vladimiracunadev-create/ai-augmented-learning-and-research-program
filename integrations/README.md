@@ -3,10 +3,10 @@
 
 # 🔗 Integración no destructiva
 
-**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
+**AI-Augmented Learning and Research Program · 34 bloques · 158 clases · 584 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-158-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -22,7 +22,7 @@
 ---
 <!-- cabecera:fin -->
 
-El programa puede complementar otros itinerarios; no clones sus 132 clases en cada repositorio. Conserva la estructura, contenidos, convenciones, licencias, historial, identificadores y dependencias del repositorio destino.
+El programa puede complementar otros itinerarios; no clones sus 158 clases en cada repositorio. Conserva la estructura, contenidos, convenciones, licencias, historial, identificadores y dependencias del repositorio destino.
 
 1. Trabaja en una rama y registra el estado de tests inicial.
 2. Lee README, AGENTS.md, programa, índice, clases, laboratorios, agentes, skills y fuentes.

@@ -3,10 +3,10 @@
 
 # 📘 Bloque 30 — Nuevos paradigmas de formación e investigación
 
-**AI-Augmented Learning and Research Program · 30 bloques · 132 clases · 480 horas**
+**AI-Augmented Learning and Research Program · 34 bloques · 158 clases · 584 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-132-7c5cff?style=flat-square)](../INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-158-7c5cff?style=flat-square)](../INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
@@ -27,7 +27,7 @@
 
 ## De qué trata
 
-El último bloque pregunta qué haces con todo lo anterior. Sus tres clases cambian de escala sucesivamente: primero cómo aprender varios campos con ayuda de IA sin engañarte sobre lo que dominas, después cómo sostener una práctica de investigación durante años sin convertirla en una fábrica de textos y finalmente cómo integrar el programa en un expediente que otra persona pueda revisar.
+El último bloque del recorrido principal pregunta qué haces con todo lo anterior. Sus tres clases cambian de escala sucesivamente: primero cómo aprender varios campos con ayuda de IA sin engañarte sobre lo que dominas, después cómo sostener una práctica de investigación durante años sin convertirla en una fábrica de textos y finalmente cómo integrar el programa en un expediente que otra persona pueda revisar.
 
 «Nuevos paradigmas» no es aquí una promesa. Que la asistencia generativa abarate el acceso al conocimiento es observable; que eso produzca mejores investigadores, o una nueva forma legítima de reconocerlos, es una cuestión abierta. El bloque trabaja en esa diferencia. Cada clase incluye una forma de comprobar sin asistencia, un límite declarado y algo que se decide no afirmar.
 
