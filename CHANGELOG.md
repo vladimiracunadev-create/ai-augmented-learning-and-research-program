@@ -27,13 +27,13 @@
 - Clases desarrolladas con diagrama SVG, ejercicios graduados, rúbrica, fuentes de apoyo, solución orientativa y navegación; README por bloque, índice, guías, rutas y glosario.
 - Aprendizaje autónomo, rutas por competencias, evaluación, portafolio y validación científica.
 - Grados académicos, trayectorias avanzadas, investigación independiente, ciencia abierta y publicación.
-- CLI local, 16 perfiles de agentes, laboratorios, datos sintéticos y corpus JSONL.
+- Laboratorios, datos sintéticos, herramientas opcionales de terminal e instrucciones opcionales para asistentes de IA.
 - 22 modelos documentales, ejercicios, soluciones orientativas y pruebas automatizadas.
-- Integración con otros programas, documentación, prompt maestro y flujo CI.
+- Integración con otros programas, documentación y pruebas en CI.
 - Esquema de licencias separado: MIT para código y material de trabajo, CC BY-NC-SA 4.0 para el contenido pedagógico, con inventario de datos, avisos de terceros, auditoría e historial.
 - README principal y documentación con cabecera, navegación, diagramas y pie común.
 
-Todas las iteraciones de preparación y tareas pendientes pertenecen a 0.1.0. No existe una release 0.2 del programa. No incrementar la versión sin autorización del propietario.
+La 0.1.0 es la primera versión y sigue en construcción: ver el [roadmap](docs/ROADMAP.md).
 
 <!-- pie:inicio -->
 ---

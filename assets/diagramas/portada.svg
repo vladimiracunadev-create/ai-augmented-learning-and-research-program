@@ -20,10 +20,10 @@
 <text x="812" y="251" text-anchor="middle" font-size="17" fill="#cbd5e1">soluciones</text>
 <rect x="40" y="300" width="138" height="84" rx="12" fill="#2e8b57"/>
 <text x="109" y="336" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Aprender</text>
-<text x="109" y="363" text-anchor="middle" font-size="16" fill="#ffffff">01–03 · 09</text>
+<text x="109" y="363" text-anchor="middle" font-size="16" fill="#ffffff">01–03</text>
 <rect x="188" y="300" width="138" height="84" rx="12" fill="#2563eb"/>
 <text x="257" y="336" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Investigar</text>
-<text x="257" y="363" text-anchor="middle" font-size="16" fill="#ffffff">04–08</text>
+<text x="257" y="363" text-anchor="middle" font-size="16" fill="#ffffff">04–09</text>
 <rect x="336" y="300" width="138" height="84" rx="12" fill="#7c5cff"/>
 <text x="405" y="336" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Integrar</text>
 <text x="405" y="363" text-anchor="middle" font-size="16" fill="#ffffff">10–16</text>
@@ -34,6 +34,6 @@
 <text x="701" y="336" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Publicar</text>
 <text x="701" y="363" text-anchor="middle" font-size="16" fill="#ffffff">20–25</text>
 <rect x="780" y="300" width="138" height="84" rx="12" fill="#7c4a21"/>
-<text x="849" y="336" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Transformar</text>
+<text x="849" y="336" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Proyectarse</text>
 <text x="849" y="363" text-anchor="middle" font-size="16" fill="#ffffff">26–30</text>
 </svg>

@@ -26,6 +26,9 @@
 
 **En esta página:** [La idea en un minuto](#la-idea-en-un-minuto) · [Mapa del repositorio](#mapa-del-repositorio) · [Contratos](#contratos-que-no-se-rompen) · [Recorrido de un trabajo](#recorrido-de-un-trabajo-de-principio-a-fin) · [Qué hace cada comando](#qué-hace-cada-comando) · [Qué garantiza](#qué-garantiza-y-qué-no) · [Decisiones de diseño](#decisiones-de-diseño-y-su-costo) · [Cómo cambiar algo](#cómo-cambiar-algo-sin-romper-nada) · [Errores frecuentes](#errores-frecuentes)
 
+> [!NOTE]
+> Este documento es **técnico**: explica cómo están organizados los archivos, para quien quiera mantener o adaptar el repositorio. Si vienes a estudiar no lo necesitas; empieza por la [guía del estudiante](GUIA_DEL_ESTUDIANTE.md).
+
 ## La idea en un minuto
 
 Este repositorio es, ante todo, **material de estudio en Markdown**. Se puede cursar entero leyendo archivos en GitHub, sin instalar nada. El código es pequeño y hace solo lo que conviene que haga una máquina: buscar, sumar, comprobar que no falten campos y detectar que un archivo cambió. Lo que requiere juicio (si una fuente sostiene una afirmación, si un aporte es original, si se puede publicar) queda para una persona.
@@ -50,7 +53,7 @@ curriculum + sources -> diagnóstico -> plan -> aprendizaje
 
 CLI Python sin paquetes externos: catálogo JSON, búsqueda por términos, exportación JSONL, cálculo de rúbrica, análisis descriptivo y preparación de expedientes manuales. La carpeta `work/` es local y excluida de Git. Las clases mantienen identificadores estables.
 
-Tareas de implementación inicial contempladas en el prompt maestro: adaptadores Ollama y proveedores externos, políticas de permisos, colas de tareas, RAG con citas y base vectorial. Otras tareas del alcance inicial, cuando aporten valor formativo: plataforma web, revisión colaborativa, métricas longitudinales y auditoría de accesibilidad. No implementar llamadas remotas sin consentimiento, límites de gasto y pruebas.
+Ideas todavía no implementadas: búsqueda con citas sobre las clases, conexión opcional con modelos locales, versión web, revisión colaborativa y auditoría de accesibilidad. Hoy nada de eso existe y el programa se cursa completo sin ello.
 
 El módulo papers.py prepara expedientes, audita registros declarados, calcula costo y citas, verifica hashes y condiciones de checklist; no llama APIs ni publica. Los perfiles editoriales y revisores adicionales se utilizan manualmente.
 

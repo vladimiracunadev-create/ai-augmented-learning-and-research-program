@@ -24,6 +24,12 @@
 
 [← README principal](../README.md) · [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md)
 
+### ¿Esto es un agente de IA?
+No. Es un programa de aprendizaje: 127 clases que se leen y se practican. La IA es uno de los temas que se estudian y, si quieres, una ayuda para estudiar. El repositorio no trae ningún modelo ni ejecuta agentes.
+
+### ¿Necesito saber programar o usar IA?
+Para empezar, no. Algunas clases de datos y de reproducibilidad traen código en Python; las puedes leer igual y volver a ejecutarlas cuando sepas.
+
 ### ¿Obtengo un título o un certificado?
 No. Los niveles del programa son referencias formativas internas. Un grado oficial solo lo concede una institución competente. Ver [grados y trayectorias](GRADOS-Y-TRAYECTORIAS.md).
 
@@ -80,7 +86,7 @@ flowchart TD
 
 Sí. Las plantillas son MIT a propósito: lo que escribas con ellas es tuyo y no hereda la cláusula no comercial. Lo que sí debes cumplir es el reglamento de tu institución.
 
-### ¿Puedo usar los perfiles de IA en mi trabajo remunerado?
+### ¿Puedo usar las instrucciones para asistentes en mi trabajo remunerado?
 
 Sí. `agents/` y `skills/` son MIT. No pegues en ellos información que tu empleador o tus participantes no te permitan enviar a un servicio externo.
 

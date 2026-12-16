@@ -22,9 +22,12 @@
 ---
 <!-- cabecera:fin -->
 
-Perfiles portables para ChatGPT, Claude, Ollama u otra IA. La CLI crea un expediente y prompts manuales, no ejecuta modelos. Una persona revisa cada salida y registra aprobación. No se pasa información sensible; no se otorgan grados.
+> [!IMPORTANT]
+> **Esta carpeta es material opcional.** El programa es un curso y se estudia entero sin ella. Aquí no hay agentes que se ejecuten: son archivos de texto con instrucciones.
 
-La versión 0.1.0 incluye además ocho perfiles manuales para edición, metodología, estadística, citas, reproducibilidad, ética, canales y portafolio. El workflow original conserva ocho roles; los perfiles adicionales se aplican mediante revisión manual del expediente.
+**Cómo se usa:** abre un perfil (por ejemplo [tutor.md](tutor.md)), copia su contenido en ChatGPT, Claude, Ollama o el asistente que ya uses, y a continuación escribe en qué clase estás. El asistente hará de tutor, de crítico o de revisor. Tú revisas lo que responda y no le pases información sensible.
+
+Hay 16. Ocho acompañan el recorrido de una investigación, de la pregunta a la evaluación, y ocho sirven para revisar un manuscrito antes de enviarlo. La última columna de la tabla solo importa si usas la herramienta opcional de terminal.
 
 ## Los 16 perfiles
 
