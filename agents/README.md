@@ -1,4 +1,26 @@
-# Agentes de apoyo
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🤖 Agentes de apoyo
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-MIT-3fb950?style=flat-square)](../LICENSE)
+
+[🏠 Inicio](../README.md) ·
+[📋 Clases](../curriculum/INDEX.md) ·
+[🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](../docs/README.md) ·
+[📚 Fuentes](../docs/FUENTES.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
 
 Perfiles portables para ChatGPT, Claude, Ollama u otra IA. La CLI crea un expediente y prompts manuales, no ejecuta modelos. Una persona revisa cada salida y registra aprobación. No se pasa información sensible; no se otorgan grados.
 
@@ -57,3 +79,28 @@ Cómo aplicarlo:
 5. Ética y privacidad no esperan a su turno: si aparecen personas o datos personales, aplica ese perfil de inmediato.
 
 Ejecutar el flujo completo no equivale a revisión independiente ni a acreditación.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas](../docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES.md)** · **[Roadmap](../docs/ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

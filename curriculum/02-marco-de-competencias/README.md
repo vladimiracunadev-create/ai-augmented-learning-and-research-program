@@ -1,6 +1,29 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 📘 Bloque 02 — Marco de competencias
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[📋 Clases](../INDEX.md) ·
+[🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](../../docs/README.md) ·
+[📚 Fuentes](../../docs/FUENTES.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
 [← Bloque 01 — Fundamentos y cognición](../01-fundamentos-y-cognicion/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 03 — Metodologías de aprendizaje →](../03-metodologias-de-aprendizaje/README.md)
 
-# Bloque 02 — Marco de competencias
 
 ## De qué trata
 Este bloque se ocupa de una operación que suele hacerse mal y en silencio: decidir qué significa que alguien sea capaz de algo. «Saber de datos», «manejar la IA» o «poder investigar» son frases con las que se diseñan cursos, se asignan tareas y se evalúa a personas, y ninguna dice qué habría que observar para darla por cierta.
@@ -72,3 +95,28 @@ Antes de pasar al bloque 03, comprueba:
 - Alguien distinto de ti leyó el expediente y su objeción principal quedó registrada.
 
 El expediente documenta un proceso de aprendizaje. Este programa no otorga grados, no reconoce créditos y no acredita competencias ante terceros.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../../README.md)** · **[Índice](../INDEX.md)** · **[Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](../../docs/GLOSARIO.md)** · **[Fuentes](../../docs/FUENTES.md)** · **[Roadmap](../../docs/ROADMAP.md)** ·
+**[Cambios](../../CHANGELOG.md)** · **[Contribuir](../../CONTRIBUTING.md)** · **[Seguridad](../../SECURITY.md)** ·
+**[Soporte](../../SUPPORT.md)** · **[Licencias](../../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

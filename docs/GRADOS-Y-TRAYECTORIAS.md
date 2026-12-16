@@ -1,4 +1,26 @@
-# Grados, formación y carrera científica: mapa de referencia
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🎓 Grados, formación y carrera científica: mapa de referencia
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[📋 Clases](../curriculum/INDEX.md) ·
+[🧭 Rutas](RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](README.md) ·
+[📚 Fuentes](FUENTES.md) ·
+[❓ FAQ](PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
 
 [← README principal](../README.md) · [Índice de clases](../curriculum/INDEX.md) · [Publicación científica](PUBLICACION-CIENTIFICA.md) · [Fuentes](FUENTES.md)
 
@@ -342,3 +364,28 @@ Enlaces y DOI comprobados en diciembre de 2026 (DOI contra Crossref; páginas po
 - Levecque, K., Anseel, F., De Beuckelaer, A., Van der Heyden, J. y Gisle, L. (2017). *Work organization and mental health problems in PhD students*. Research Policy. [10.1016/j.respol.2017.02.008](https://doi.org/10.1016/j.respol.2017.02.008)
 - Evans, T. M., Bira, L., Gastelum, J. B., Weiss, L. T. y Vanderford, N. L. (2018). *Evidence for a mental health crisis in graduate education*. Nature Biotechnology. [10.1038/nbt.4089](https://doi.org/10.1038/nbt.4089)
 - Sverdlik, A., Hall, N. C., McAlpine, L. y Hubbard, K. (2018). *The PhD experience: A review of the factors influencing doctoral students' completion, achievement, and well-being*. International Journal of Doctoral Studies. [10.28945/4113](https://doi.org/10.28945/4113)
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas](RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](GLOSARIO.md)** · **[Fuentes](FUENTES.md)** · **[Roadmap](ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

@@ -1,4 +1,27 @@
-# Datos de ejemplo
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🗃️ Datos de ejemplo
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[📋 Clases](../curriculum/INDEX.md) ·
+[🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](../docs/README.md) ·
+[📚 Fuentes](../docs/FUENTES.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
 Los nueve registros son completamente sintéticos. No proceden de participantes ni representan un estudio. `mode` identifica el tipo de práctica; `hours` son horas de práctica ficticias, **no tiempo observado hasta alcanzar un criterio**, por lo que no permiten estimar ahorro real. `pre`, `assisted`, `autonomous` y `retention30` son puntuaciones 0–100; para sin IA, assisted es idéntico a autonomous. Las comparaciones de puntajes requieren dificultades equivalentes. Los campos no contienen datos personales.
 
 ## Corpus curricular
@@ -50,3 +73,28 @@ El comando no sobrescribe: si el archivo de destino existe, se detiene. Compara 
 - **Interpretar `gap` = 0 en `sin_ia` como hallazgo.** Ambas columnas se definieron iguales.
 - **Guardar la referencia a un fragmento solo por su `id`.** Tras editar una clase, ese ID puede apuntar a otra sección; conserva también `source` y la versión.
 - **Añadir datos reales a esta carpeta.** Es un espacio para material sintético; los datos de personas requieren permisos, minimización y otro lugar de custodia.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas](../docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES.md)** · **[Roadmap](../docs/ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

@@ -1,4 +1,26 @@
-# Arquitectura
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🏗️ Arquitectura
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[📋 Clases](../curriculum/INDEX.md) ·
+[🧭 Rutas](RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](README.md) ·
+[📚 Fuentes](FUENTES.md) ·
+[❓ FAQ](PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
 
 [← README principal](../README.md) · [Metodología](METODOLOGIA.md) · [Pruebas](PRUEBAS.md) · [Glosario](GLOSARIO.md)
 
@@ -142,3 +164,28 @@ A2,Funciona igual en todas las edades,,,pending,
 - **Editar un expediente después de crear su manifiesto y asustarse con `paper-verify`.** Es el comportamiento esperado: detecta el cambio. Conserva el manifiesto anterior antes de generar otro.
 - **Guardar datos personales en carpetas versionadas.** `work/` está excluida de Git; `datasets/` no. Ver [B14C02](../curriculum/14-etica-seguridad-y-gobernanza/B14C02-privacidad-permisos-y-seguridad.md).
 - **Tratar el JSONL exportado como un RAG.** Son fragmentos de texto; no hay vectorización ni recuperación semántica implementada.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas](RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](GLOSARIO.md)** · **[Fuentes](FUENTES.md)** · **[Roadmap](ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

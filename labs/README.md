@@ -1,4 +1,27 @@
-# Laboratorio computacional
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🧪 Laboratorio computacional
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[📋 Clases](../curriculum/INDEX.md) ·
+[🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](../docs/README.md) ·
+[📚 Fuentes](../docs/FUENTES.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
 1. Ejecuta `python labs/learning_experiment.py`.
 2. Comprueba una fila del CSV a mano, y luego el promedio de su grupo.
 3. Duplica el CSV en `work/`, altera valores de retención y documenta qué cambia.
@@ -44,3 +67,28 @@ Entrega a otra persona tu interpretación, el CSV alterado y la bitácora. Píde
 - **Confundir `loss` con un porcentaje.** Es una diferencia en puntos entre `autonomous` y `retention30`.
 - **Dar por superado el paso 4 porque "salió un error".** Hay que leer el mensaje y comprobar que es el esperado: una ruta mal escrita también falla.
 - **Concluir que un modo de práctica es mejor.** Los datos se inventaron; cualquier patrón fue puesto ahí.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas](../docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES.md)** · **[Roadmap](../docs/ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

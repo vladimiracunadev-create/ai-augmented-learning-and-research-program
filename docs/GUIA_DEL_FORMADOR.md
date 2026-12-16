@@ -1,4 +1,26 @@
-# Guía del formador
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🧑‍🏫 Guía del formador
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[📋 Clases](../curriculum/INDEX.md) ·
+[🧭 Rutas](RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](README.md) ·
+[📚 Fuentes](FUENTES.md) ·
+[❓ FAQ](PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
 
 [← README principal](../README.md) · [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md) · [Índice de clases](../curriculum/INDEX.md)
 
@@ -172,3 +194,28 @@ Agrega dos cláusulas: **no se suben datos personales ni trabajo de terceros a u
 - Nicol, D. J. y Macfarlane-Dick, D. (2006). *Formative assessment and self-regulated learning: a model and seven principles of good feedback practice*. Studies in Higher Education. [DOI](https://doi.org/10.1080/03075070600572090) — Siete principios aplicables directamente a una sesión.
 - Jonsson, A. y Svingby, G. (2007). *The use of scoring rubrics: Reliability, validity and educational consequences*. Educational Research Review. [DOI](https://doi.org/10.1016/j.edurev.2007.05.002) — Por qué una rúbrica no sustituye la calibración.
 - Liang, W. et al. (2023). *GPT detectors are biased against non-native English writers*. Patterns. [DOI](https://doi.org/10.1016/j.patter.2023.100779) — Evidencia del sesgo de los detectores evaluados.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas](RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](GLOSARIO.md)** · **[Fuentes](FUENTES.md)** · **[Roadmap](ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

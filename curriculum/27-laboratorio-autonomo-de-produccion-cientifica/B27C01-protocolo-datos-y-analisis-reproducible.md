@@ -115,7 +115,7 @@ Crea expediente con paper-init, completa protocolo, copia datos sintéticos auto
 
 ## Laboratorio aplicado
 
-Reproduce una métrica a mano y revisa unidades, faltantes y condiciones del diseño. Prueba paper-manifest antes y después de una edición.
+Reproduce una métrica a mano y revisa unidades, faltantes y condiciones del diseño. Genera el manifiesto con `paper-manifest` antes de editar; después de la edición, ejecuta `paper-verify` para ver qué cambió (`paper-manifest` se niega a sobrescribir un manifiesto existente).
 
 Registra insumos, acciones, fecha, versión, resultados, fuentes, costo o tiempo cuando corresponda, y la contribución humana. Si no cuentas con datos reales permitidos, trabaja de manera explícita con un caso sintético.
 

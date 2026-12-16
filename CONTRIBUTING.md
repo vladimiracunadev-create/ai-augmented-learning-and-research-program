@@ -1,4 +1,26 @@
-# Cómo contribuir
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🤝 Cómo contribuir
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+
+[🏠 Inicio](README.md) ·
+[📋 Clases](curriculum/INDEX.md) ·
+[🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](docs/README.md) ·
+[📚 Fuentes](docs/FUENTES.md) ·
+[❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
 
 [← README](README.md)
 
@@ -36,3 +58,47 @@ Describe qué cambiaste, por qué y cómo lo verificaste. Si usaste IA para prod
 ## Versiones
 
 El proyecto permanece en 0.1.0 durante la construcción inicial. No incluyas cambios de versión ni releases en un pull request.
+
+## 🔄 El recorrido de una contribución
+
+```mermaid
+flowchart LR
+    A["💡 Issue<br/>qué y por qué"] --> B["🌿 Rama"]
+    B --> C["✍️ Cambio<br/>con fuentes"]
+    C --> D["🧪 Pruebas<br/>en local"]
+    D --> E["🔎 Pull request"]
+    E --> F["✅ CI + revisión"]
+```
+
+## 📄 Bajo qué licencia entra tu aporte
+
+| Aportas | Se publica bajo |
+|---|---|
+| Código, pruebas, plantillas, perfiles de IA, skills | [MIT](LICENSE) |
+| Clases, soluciones, guías, diagramas | [CC BY-NC-SA 4.0](LICENSE-CONTENT.md) |
+| Material de otra persona | Solo si su licencia lo permite, identificando autor, fuente y licencia |
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](README.md)** · **[Índice](curriculum/INDEX.md)** · **[Rutas](docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](docs/GLOSARIO.md)** · **[Fuentes](docs/FUENTES.md)** · **[Roadmap](docs/ROADMAP.md)** ·
+**[Cambios](CHANGELOG.md)** · **[Contribuir](CONTRIBUTING.md)** · **[Seguridad](SECURITY.md)** ·
+**[Soporte](SUPPORT.md)** · **[Licencias](LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

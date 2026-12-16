@@ -1,4 +1,26 @@
-# Los 20 pilares y su cobertura inicial
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🏛️ Los 20 pilares y su cobertura inicial
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[📋 Clases](../curriculum/INDEX.md) ·
+[🧭 Rutas](RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](README.md) ·
+[📚 Fuentes](FUENTES.md) ·
+[❓ FAQ](PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
 
 [← README principal](../README.md) · [Competencias](COMPETENCIAS.md) · [Rutas](RUTAS_DE_APRENDIZAJE.md) · [Glosario](GLOSARIO.md)
 
@@ -184,3 +206,28 @@ Sí hay investigación sustantiva detrás de algunos componentes. La vigilancia 
 - Flavell, J. H. (1979). *Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry*. American Psychologist. [DOI](https://doi.org/10.1037/0003-066X.34.10.906) — Origen conceptual del pilar de metacognición.
 - Koriat, A. y Bjork, R. A. (2005). *Illusions of competence in monitoring one's knowledge during study*. Journal of Experimental Psychology: Learning, Memory, and Cognition. [DOI](https://doi.org/10.1037/0278-7393.31.2.187) — Por qué la sensación de saber puede engañar; lee la introducción y la discusión general.
 - Munafò, M. R. et al. (2017). *A manifesto for reproducible science*. Nature Human Behaviour. [DOI](https://doi.org/10.1038/s41562-016-0021) — Panorama de amenazas y medidas para método, reporte y reproducibilidad.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas](RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](GLOSARIO.md)** · **[Fuentes](FUENTES.md)** · **[Roadmap](ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

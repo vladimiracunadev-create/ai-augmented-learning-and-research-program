@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Contributors
+Copyright (c) 2026 Vladimir Acuña
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+SCOPE NOTICE (not part of the MIT License text above)
+
+This file applies to the software implementation and to the reusable working
+material (templates, agent profiles and skills). It does not relicense
+educational content, diagrams, cited works or trademarks. See
+LICENSE-CONTENT.md, DATA_LICENSES.md and THIRD_PARTY_NOTICES.md for the
+repository's file-by-file licensing boundaries.

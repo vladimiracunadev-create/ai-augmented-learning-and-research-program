@@ -1,4 +1,26 @@
-# Verificación técnica de la versión inicial 0.1.0
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🧪 Verificación técnica de la versión inicial 0.1.0
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[📋 Clases](../curriculum/INDEX.md) ·
+[🧭 Rutas](RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](README.md) ·
+[📚 Fuentes](FUENTES.md) ·
+[❓ FAQ](PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
 
 Pruebas locales ejecutadas en el proceso de preparación:
 - 17 pruebas automatizadas: catálogo, búsqueda, evaluación, integridad, costos, bibliometría, calendario, flujo manual y exportación.
@@ -18,3 +40,66 @@ Las pruebas técnicas no equivalen a validación científica ni acreditación.
 - SVG comprobados como XML válido.
 - DOI enlazados comprobados contra el registro de doi.org. Esto acredita que existen; no sustituye la lectura de cada fuente.
 - No se realizó revisión disciplinaria humana del contenido nuevo.
+
+## 🧪 Qué se prueba y qué no
+
+```mermaid
+flowchart LR
+    A["Cambio"] --> B{"¿Qué tocaste?"}
+    B -->|Código| C["unittest<br/>17 pruebas"]
+    B -->|Clases o catálogo| D["unittest + regenerar JSONL"]
+    B -->|Markdown| E["Enlaces relativos y anclas"]
+    B -->|SVG| F["XML válido + mirarlo renderizado"]
+    B -->|Fuentes| G["DOI resuelve + leer la fuente"]
+    C --> H["CI en 3.11, 3.12 y 3.13"]
+    D --> H
+```
+
+| Nivel de comprobación | Lo hace | Detecta | No detecta |
+|---|---|---|---|
+| Pruebas unitarias | Máquina, en CI | Regresiones de la CLI y del catálogo | Un párrafo falso |
+| Enlaces | Script | Rutas rotas | Un enlace que abre la página equivocada |
+| SVG como XML | Script | Archivos corruptos | Texto superpuesto o ilegible |
+| DOI | Script contra doi.org | Referencias inexistentes | Una fuente real mal interpretada |
+| Revisión humana experta | Persona | Errores de fondo | **Aún no se ha hecho** |
+
+## ▶️ Reproducirlo en tu equipo
+
+```bash
+uv run --no-project python -m unittest discover -s tests -v
+```
+
+```bash
+uv run --no-project python run.py curriculum
+```
+
+```bash
+uv run --no-project python labs/learning_experiment.py
+```
+
+Sin `uv`, reemplaza `uv run --no-project python` por `python3` o por `py -3`. Qué hacer si algo falla: [INSTALL.md](../INSTALL.md).
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas](RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](GLOSARIO.md)** · **[Fuentes](FUENTES.md)** · **[Roadmap](ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

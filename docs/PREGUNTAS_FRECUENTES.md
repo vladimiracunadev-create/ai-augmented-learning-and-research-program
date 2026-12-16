@@ -1,4 +1,26 @@
-# Preguntas frecuentes
+<!-- cabecera:inicio -->
+<div align="center">
+
+# ❓ Preguntas frecuentes
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[📋 Clases](../curriculum/INDEX.md) ·
+[🧭 Rutas](RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](README.md) ·
+[📚 Fuentes](FUENTES.md) ·
+[❓ FAQ](PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
 
 [← README principal](../README.md) · [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md)
 
@@ -39,4 +61,54 @@ No. El diseño para evaluarlo está en [validación](VALIDACION.md), y todavía 
 Sí, en lo metodológico. Lo referido a grados, normas y sistemas depende del país y hay que comprobarlo localmente.
 
 ### ¿Puedo usarlo para dar clases?
-Sí, en los términos de la [licencia](../LICENSE). Empieza por la [guía del formador](GUIA_DEL_FORMADOR.md).
+Sí, sin fines comerciales, con atribución y compartiendo igual: el contenido es [CC BY-NC-SA 4.0](../LICENSE-CONTENT.md) y el código, las plantillas y los perfiles de IA son [MIT](../LICENSE). Para un curso de pago hace falta permiso. Empieza por la [guía del formador](GUIA_DEL_FORMADOR.md).
+
+## 📄 Licencias y reutilización
+
+```mermaid
+flowchart TD
+    Q["Quiero reutilizar algo"] --> T{"¿Qué es?"}
+    T -->|"CLI o código"| M["MIT<br/>también comercial"]
+    T -->|"Plantilla, perfil de IA o skill"| M
+    T -->|"Clase, solución, guía o diagrama"| C{"¿Uso comercial?"}
+    C -->|No| S["CC BY-NC-SA 4.0<br/>atribuye y comparte igual"]
+    C -->|Sí| P["Pide permiso por escrito"]
+    T -->|"Un artículo citado"| X["No es nuestro<br/>mira la licencia de esa obra"]
+```
+
+### ¿Puedo escribir mi tesis con las plantillas?
+
+Sí. Las plantillas son MIT a propósito: lo que escribas con ellas es tuyo y no hereda la cláusula no comercial. Lo que sí debes cumplir es el reglamento de tu institución.
+
+### ¿Puedo usar los perfiles de IA en mi trabajo remunerado?
+
+Sí. `agents/` y `skills/` son MIT. No pegues en ellos información que tu empleador o tus participantes no te permitan enviar a un servicio externo.
+
+### Bajé el repositorio cuando todo era MIT. ¿Pierdo algo?
+
+No sobre esa copia. El cambio rige hacia adelante; está explicado en el [historial de licencias](LICENSING_HISTORY.md).
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas](RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](GLOSARIO.md)** · **[Fuentes](FUENTES.md)** · **[Roadmap](ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

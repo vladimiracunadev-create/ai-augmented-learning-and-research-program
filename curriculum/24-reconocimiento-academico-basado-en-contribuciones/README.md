@@ -1,6 +1,29 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 📘 Bloque 24 — Reconocimiento académico basado en contribuciones
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[📋 Clases](../INDEX.md) ·
+[🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](../../docs/README.md) ·
+[📚 Fuentes](../../docs/FUENTES.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
 [← Bloque 23](../23-ingenieria-de-papers-asistida-por-ia/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 25 →](../25-metricas-bibliometricas-citas-e-indice-h/README.md)
 
-# Bloque 24 — Reconocimiento académico basado en contribuciones
 
 ## De qué trata
 
@@ -77,3 +100,28 @@ Elige un caso de tu entorno y ficcionalízalo por completo: una decisión de asi
 4. Dos personas calificaron casos comunes y sus desacuerdos están discutidos por escrito.
 5. La escala dice quién puede bajar un nivel y ante qué hechos.
 6. Puedes nombrar a quién perjudicaría tu diseño y qué harías al respecto.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../../README.md)** · **[Índice](../INDEX.md)** · **[Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](../../docs/GLOSARIO.md)** · **[Fuentes](../../docs/FUENTES.md)** · **[Roadmap](../../docs/ROADMAP.md)** ·
+**[Cambios](../../CHANGELOG.md)** · **[Contribuir](../../CONTRIBUTING.md)** · **[Seguridad](../../SECURITY.md)** ·
+**[Soporte](../../SUPPORT.md)** · **[Licencias](../../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

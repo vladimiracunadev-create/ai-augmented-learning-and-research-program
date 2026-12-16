@@ -1,4 +1,26 @@
-# Catálogo de publicación
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🧾 Catálogo de publicación
+
+**AI-Augmented Learning and Research Program · 30 bloques · 127 clases · 460 horas**
+
+[![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Clases](https://img.shields.io/badge/clases-127-7c5cff?style=flat-square)](../../curriculum/INDEX.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-MIT-3fb950?style=flat-square)](../../LICENSE)
+
+[🏠 Inicio](../../README.md) ·
+[📋 Clases](../../curriculum/INDEX.md) ·
+[🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) ·
+[📖 Documentación](../../docs/README.md) ·
+[📚 Fuentes](../../docs/FUENTES.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
 
 22 modelos originales de estructura, no artículos publicados ni formularios oficiales. Cada uno tiene fuente Markdown y LaTeX, y una página de guía en el catálogo Word editable y PDF imprimible. Copia y adapta la estructura a los requisitos reales de tu universidad o publicación. Nunca fabriques autores, datos, citas, revisión ni títulos.
 
@@ -51,3 +73,28 @@ flowchart TD
 ```
 
 El preprint no aparece como rama porque es un estado de difusión: se combina con el tipo de contribución cuando el manuscrito está completo. La guía ampliada está en las fuentes Markdown; comprueba siempre los requisitos vigentes de tu universidad o publicación.
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Pregunta · intenta · contrasta · defiende · corrige**
+
+**[Inicio](../../README.md)** · **[Índice](../../curriculum/INDEX.md)** · **[Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](../../docs/GLOSARIO.md)** · **[Fuentes](../../docs/FUENTES.md)** · **[Roadmap](../../docs/ROADMAP.md)** ·
+**[Cambios](../../CHANGELOG.md)** · **[Contribuir](../../CONTRIBUTING.md)** · **[Seguridad](../../SECURITY.md)** ·
+**[Soporte](../../SUPPORT.md)** · **[Licencias](../../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/ai-augmented-learning-and-research-program?style=social)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🎓 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

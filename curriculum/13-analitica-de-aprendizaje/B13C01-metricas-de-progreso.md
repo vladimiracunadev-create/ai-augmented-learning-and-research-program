@@ -91,7 +91,7 @@ La última frase es parte del resultado: el objetivo de la clase menciona transf
 **No sostiene**, a partir de este dataset, ninguna afirmación sobre qué modalidad enseña mejor: los números fueron construidos. Tampoco sostiene que 30 días sea el intervalo correcto, ni que 70 sea un umbral adecuado; ambos son decisiones de diseño que debe justificar quien mide. Y no hay un índice único de «aprendizaje» que agregue ganancia, tiempo y retención sin introducir pesos discutibles.
 
 ## Laboratorio guiado
-Ejecuta report y calcula ganancia, retención y brecha; separa tiempo hasta dominio de horas totales.
+Ejecuta `python3 run.py report datasets/synthetic_learning.csv` y calcula ganancia, retención y brecha; separa tiempo hasta dominio de horas totales.
 Documenta insumos, decisiones, método, resultados y una limitación. Cuando uses una IA, pide pistas antes de una solución y registra el aporte humano.
 
 ## Prueba de autonomía
