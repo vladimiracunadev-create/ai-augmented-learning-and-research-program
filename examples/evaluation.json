@@ -1,0 +1,43 @@
+{
+  "level": "doctoral",
+  "scores": {
+    "conceptual": 90,
+    "application": 87,
+    "critical": 85,
+    "methods": 88,
+    "originality": 73,
+    "experimentation": 83,
+    "reproducibility": 91,
+    "communication": 85,
+    "autonomy": 82
+  },
+  "evidence": {
+    "conceptual": "Ejemplo ficticio: portafolio/conceptual.md (no existe; reemplazar con evidencia real).",
+    "application": "Ejemplo ficticio: portafolio/application.md (no existe; reemplazar con evidencia real).",
+    "critical": "Ejemplo ficticio: portafolio/critical.md (no existe; reemplazar con evidencia real).",
+    "methods": "Ejemplo ficticio: portafolio/methods.md (no existe; reemplazar con evidencia real).",
+    "originality": "Ejemplo ficticio: portafolio/originality.md (no existe; reemplazar con evidencia real).",
+    "experimentation": "Ejemplo ficticio: portafolio/experimentation.md (no existe; reemplazar con evidencia real).",
+    "reproducibility": "Ejemplo ficticio: portafolio/reproducibility.md (no existe; reemplazar con evidencia real).",
+    "communication": "Ejemplo ficticio: portafolio/communication.md (no existe; reemplazar con evidencia real).",
+    "autonomy": "Ejemplo ficticio: portafolio/autonomy.md (no existe; reemplazar con evidencia real)."
+  },
+  "gates": {
+    "integrity": {
+      "confirmed": true,
+      "reference": "Ejemplo ficticio, no acredita integridad real."
+    },
+    "external_review": {
+      "confirmed": false,
+      "reference": ""
+    },
+    "defense": {
+      "confirmed": false,
+      "reference": ""
+    },
+    "original_contribution": {
+      "confirmed": false,
+      "reference": ""
+    }
+  }
+}

@@ -1,0 +1,3 @@
+id,claim,source,locator,status,reviewer_note
+C01,El CSV de ejemplo tiene datos sintéticos,datasets/README.md,Datos de ejemplo,verified,Comprobación documental local; no acredita eficacia educativa.
+C02,La IA socrática mejora la retención de todo estudiante,,,pending,No hay evidencia experimental real en el ejemplo.

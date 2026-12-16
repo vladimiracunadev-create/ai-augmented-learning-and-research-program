@@ -1,0 +1,185 @@
+# Programa académico — versión inicial 0.1.0
+
+30 bloques, 90 clases, 312 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
+
+Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluación, integración y validación. Bloques 17–30: sistemas de grados internacionales, investigación independiente, producción científica, publicaciones, trayectoria, agentes, ética y prospectiva.
+
+## 01. Fundamentos y cognición
+
+- [B01C01 — Epistemología y conocimiento](../curriculum/01-fundamentos-y-cognicion/B01C01-epistemologia-y-conocimiento.md): Distinguir evidencia, creencia e inferencia.
+- [B01C02 — Metacognición y objetivos](../curriculum/01-fundamentos-y-cognicion/B01C02-metacognicion-y-objetivos.md): Diagnosticar qué sabes y qué ignoras.
+- [B01C03 — Pensamiento crítico y creatividad](../curriculum/01-fundamentos-y-cognicion/B01C03-pensamiento-critico-y-creatividad.md): Proponer y refutar alternativas.
+
+## 02. Marco de competencias
+
+- [B02C01 — Niveles y prerrequisitos](../curriculum/02-marco-de-competencias/B02C01-niveles-y-prerrequisitos.md): Traducir un objetivo a competencias observables.
+- [B02C02 — Reconocimiento de experiencia previa](../curriculum/02-marco-de-competencias/B02C02-reconocimiento-de-experiencia-previa.md): Evitar repetición sin omitir brechas.
+- [B02C03 — Evidencia y niveles avanzados](../curriculum/02-marco-de-competencias/B02C03-evidencia-y-niveles-avanzados.md): Diferenciar aplicación, integración y aporte original.
+
+## 03. Metodologías de aprendizaje
+
+- [B03C01 — Recuperación activa y práctica espaciada](../curriculum/03-metodologias-de-aprendizaje/B03C01-recuperacion-activa-y-practica-espaciada.md): Diseñar pruebas de retención.
+- [B03C02 — Tutoría socrática y andamiaje](../curriculum/03-metodologias-de-aprendizaje/B03C02-tutoria-socratica-y-andamiaje.md): Usar pistas sin delegar la solución.
+- [B03C03 — Transferencia e intercalado](../curriculum/03-metodologias-de-aprendizaje/B03C03-transferencia-e-intercalado.md): Aplicar principios fuera del contexto inicial.
+
+## 04. Metodología científica
+
+- [B04C01 — Preguntas, hipótesis y operacionalización](../curriculum/04-metodologia-cientifica/B04C01-preguntas-hipotesis-y-operacionalizacion.md): Convertir curiosidad en variables observables.
+- [B04C02 — Revisión del estado del arte](../curriculum/04-metodologia-cientifica/B04C02-revision-del-estado-del-arte.md): Identificar una brecha verificable.
+- [B04C03 — Diseño y análisis de investigación](../curriculum/04-metodologia-cientifica/B04C03-diseno-y-analisis-de-investigacion.md): Elegir métodos coherentes con la pregunta.
+
+## 05. Agentes e IA
+
+- [B05C01 — Roles y orquestación humana](../curriculum/05-agentes-e-ia/B05C01-roles-y-orquestacion-humana.md): Asignar tareas y responsabilidades.
+- [B05C02 — Prompts, contexto y trazabilidad](../curriculum/05-agentes-e-ia/B05C02-prompts-contexto-y-trazabilidad.md): Diseñar entradas verificables.
+- [B05C03 — Verificación y colaboración crítica](../curriculum/05-agentes-e-ia/B05C03-verificacion-y-colaboracion-critica.md): Controlar errores correlacionados.
+
+## 06. Motor de conocimiento
+
+- [B06C01 — Búsqueda bibliográfica y fuentes](../curriculum/06-motor-de-conocimiento/B06C01-busqueda-bibliografica-y-fuentes.md): Seleccionar literatura apropiada.
+- [B06C02 — RAG y fragmentación](../curriculum/06-motor-de-conocimiento/B06C02-rag-y-fragmentacion.md): Construir una recuperación trazable.
+- [B06C03 — Grafos y gestión de contradicciones](../curriculum/06-motor-de-conocimiento/B06C03-grafos-y-gestion-de-contradicciones.md): Modelar conceptos y procedencia.
+
+## 07. Laboratorios
+
+- [B07C01 — Entorno reproducible](../curriculum/07-laboratorios/B07C01-entorno-reproducible.md): Preparar un laboratorio verificable.
+- [B07C02 — Estadística descriptiva e incertidumbre](../curriculum/07-laboratorios/B07C02-estadistica-descriptiva-e-incertidumbre.md): Interpretar variabilidad sin exagerar.
+- [B07C03 — Simulación y experimentos controlados](../curriculum/07-laboratorios/B07C03-simulacion-y-experimentos-controlados.md): Probar mecanismos con escenarios.
+
+## 08. Evaluación
+
+- [B08C01 — Rúbricas y anclajes](../curriculum/08-evaluacion/B08C01-rubricas-y-anclajes.md): Calificar evidencias de manera explícita.
+- [B08C02 — Defensa oral y revisión](../curriculum/08-evaluacion/B08C02-defensa-oral-y-revision.md): Comprobar comprensión auténtica.
+- [B08C03 — Validez y confiabilidad](../curriculum/08-evaluacion/B08C03-validez-y-confiabilidad.md): Distinguir puntuación de competencia.
+
+## 09. Independencia cognitiva
+
+- [B09C01 — Auditoría de dependencia](../curriculum/09-independencia-cognitiva/B09C01-auditoria-de-dependencia.md): Medir diferencias con y sin IA.
+- [B09C02 — Retención y reconstrucción](../curriculum/09-independencia-cognitiva/B09C02-retencion-y-reconstruccion.md): Verificar aprendizaje durable.
+- [B09C03 — Agencia humana y límites de ayuda](../curriculum/09-independencia-cognitiva/B09C03-agencia-humana-y-limites-de-ayuda.md): Decidir cuándo, cómo y por qué usar IA.
+
+## 10. Trayectorias avanzadas
+
+- [B10C01 — Proyecto integrador tipo magíster](../curriculum/10-trayectorias-avanzadas/B10C01-proyecto-integrador-tipo-magister.md): Resolver un problema de complejidad avanzada.
+- [B10C02 — Contribución de investigación doctoral](../curriculum/10-trayectorias-avanzadas/B10C02-contribucion-de-investigacion-doctoral.md): Formular y evaluar una aportación original.
+- [B10C03 — Programa posdoctoral orientativo](../curriculum/10-trayectorias-avanzadas/B10C03-programa-posdoctoral-orientativo.md): Construir una línea acumulativa.
+
+## 11. Publicación científica
+
+- [B11C01 — Escritura científica](../curriculum/11-publicacion-cientifica/B11C01-escritura-cientifica.md): Comunicar método, resultado y límites.
+- [B11C02 — Replicación y artefactos abiertos](../curriculum/11-publicacion-cientifica/B11C02-replicacion-y-artefactos-abiertos.md): Preparar una publicación reproducible.
+- [B11C03 — Revisión por pares y respuesta](../curriculum/11-publicacion-cientifica/B11C03-revision-por-pares-y-respuesta.md): Incorporar críticas sin ocultar errores.
+
+## 12. Investigación interdisciplinaria
+
+- [B12C01 — Pensamiento sistémico](../curriculum/12-investigacion-interdisciplinaria/B12C01-pensamiento-sistemico.md): Identificar interacciones, demoras y retroalimentación.
+- [B12C02 — Traducción entre disciplinas](../curriculum/12-investigacion-interdisciplinaria/B12C02-traduccion-entre-disciplinas.md): Transferir modelos sin forzar equivalencias.
+- [B12C03 — Proyecto con equipos mixtos](../curriculum/12-investigacion-interdisciplinaria/B12C03-proyecto-con-equipos-mixtos.md): Coordinar saberes y responsabilidades.
+
+## 13. Analítica de aprendizaje
+
+- [B13C01 — Métricas de progreso](../curriculum/13-analitica-de-aprendizaje/B13C01-metricas-de-progreso.md): Medir dominio, tiempo y transferencia.
+- [B13C02 — Diseño comparativo de intervención](../curriculum/13-analitica-de-aprendizaje/B13C02-diseno-comparativo-de-intervencion.md): Comparar modalidades de enseñanza.
+- [B13C03 — Interpretación y mejora continua](../curriculum/13-analitica-de-aprendizaje/B13C03-interpretacion-y-mejora-continua.md): Tomar decisiones a partir de resultados limitados.
+
+## 14. Ética, seguridad y gobernanza
+
+- [B14C01 — Integridad, autoría y datos](../curriculum/14-etica-seguridad-y-gobernanza/B14C01-integridad-autoria-y-datos.md): Prevenir fabricación y plagio.
+- [B14C02 — Privacidad, permisos y seguridad](../curriculum/14-etica-seguridad-y-gobernanza/B14C02-privacidad-permisos-y-seguridad.md): Reducir exposición de datos y contenido no confiable.
+- [B14C03 — Inclusión, acceso y costos](../curriculum/14-etica-seguridad-y-gobernanza/B14C03-inclusion-acceso-y-costos.md): Adaptar el programa a condiciones diversas.
+
+## 15. Integraciones
+
+- [B15C01 — Auditoría curricular no destructiva](../curriculum/15-integraciones/B15C01-auditoria-curricular-no-destructiva.md): Conectar programas existentes sin duplicar contenido.
+- [B15C02 — Interoperabilidad y versionado](../curriculum/15-integraciones/B15C02-interoperabilidad-y-versionado.md): Compartir evidencia con identificadores estables.
+- [B15C03 — Integración de agentes y laboratorios](../curriculum/15-integraciones/B15C03-integracion-de-agentes-y-laboratorios.md): Extender herramientas por adaptadores.
+
+## 16. Validación del programa
+
+- [B16C01 — Piloto y verificación de instrumentos](../curriculum/16-validacion-del-programa/B16C01-piloto-y-verificacion-de-instrumentos.md): Probar antes de afirmar eficacia.
+- [B16C02 — Preregistro y replicación](../curriculum/16-validacion-del-programa/B16C02-preregistro-y-replicacion.md): Reducir flexibilidad retrospectiva.
+- [B16C03 — Auditoría final y evolución](../curriculum/16-validacion-del-programa/B16C03-auditoria-final-y-evolucion.md): Evaluar el sistema como un todo.
+
+## 17. Sistemas y grados académicos internacionales
+
+- [B17C01 — Sistema chileno y títulos](../curriculum/17-sistemas-y-grados-academicos-internacionales/B17C01-sistema-chileno-y-titulos.md): Distinguir grado académico, título profesional, postítulo y diploma.
+- [B17C02 — Marcos internacionales y equivalencias](../curriculum/17-sistemas-y-grados-academicos-internacionales/B17C02-marcos-internacionales-y-equivalencias.md): Interpretar Bachelor, Master, PhD y marcos de cualificaciones.
+- [B17C03 — Variedades de magíster y doctorado](../curriculum/17-sistemas-y-grados-academicos-internacionales/B17C03-variedades-de-magister-y-doctorado.md): Clasificar grados por propósito y sistema.
+
+## 18. Doctorados superiores y formación posdoctoral
+
+- [B18C01 — Posdoctorado y carrera académica](../curriculum/18-doctorados-superiores-y-formacion-posdoctoral/B18C01-posdoctorado-y-carrera-academica.md): Distinguir grados, puestos y reconocimientos.
+- [B18C02 — Habilitación y Higher Doctorate](../curriculum/18-doctorados-superiores-y-formacion-posdoctoral/B18C02-habilitacion-y-higher-doctorate.md): Interpretar cualificaciones superiores sin extrapolarlas.
+- [B18C03 — Doctorado por publicaciones y portafolio](../curriculum/18-doctorados-superiores-y-formacion-posdoctoral/B18C03-doctorado-por-publicaciones-y-portafolio.md): Diferenciar evaluación por publicaciones y autoacreditación.
+
+## 19. Investigación científica independiente
+
+- [B19C01 — Carrera sin afiliación universitaria](../curriculum/19-investigacion-cientifica-independiente/B19C01-carrera-sin-afiliacion-universitaria.md): Organizar un proyecto de investigador independiente responsable.
+- [B19C02 — Recursos, tiempo y costo de investigación](../curriculum/19-investigacion-cientifica-independiente/B19C02-recursos-tiempo-y-costo-de-investigacion.md): Presupuestar tokens, cómputo, fuentes y revisión.
+- [B19C03 — Redes, mentores y laboratorios abiertos](../curriculum/19-investigacion-cientifica-independiente/B19C03-redes-mentores-y-laboratorios-abiertos.md): Construir una colaboración verificable y sostenible.
+
+## 20. Tipología de artículos, tesis y publicaciones
+
+- [B20C01 — Ensayos, memorias, tesinas y tesis](../curriculum/20-tipologia-de-articulos-tesis-y-publicaciones/B20C01-ensayos-memorias-tesinas-y-tesis.md): Seleccionar el documento apropiado para un objetivo educativo.
+- [B20C02 — Papers empíricos, teóricos y de revisión](../curriculum/20-tipologia-de-articulos-tesis-y-publicaciones/B20C02-papers-empiricos-teoricos-y-de-revision.md): Diferenciar métodos y estructura de artículos.
+- [B20C03 — Preprints, informes, datos y software](../curriculum/20-tipologia-de-articulos-tesis-y-publicaciones/B20C03-preprints-informes-datos-y-software.md): Elegir productos científicos complementarios.
+
+## 21. Ecosistema mundial de publicación científica
+
+- [B21C01 — Preprint servers y requisitos](../curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C01-preprint-servers-y-requisitos.md): Identificar requisitos de difusión sin confundir moderación y arbitraje.
+- [B21C02 — Revistas, editoriales, congresos e índices](../curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C02-revistas-editoriales-congresos-e-indices.md): Evaluar un canal de publicación y detectar prácticas engañosas.
+- [B21C03 — Archivos, buscadores e infraestructura](../curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C03-archivos-buscadores-e-infraestructura.md): Relacionar arXiv, Zenodo, HAL, SciELO y buscadores.
+
+## 22. Identidad, reputación y trayectoria científica
+
+- [B22C01 — ORCID, DOI y afiliación](../curriculum/22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md): Construir identidad científica sin afirmar credenciales falsas.
+- [B22C02 — Portafolio, contribuciones y trayectoria](../curriculum/22-identidad-reputacion-y-trayectoria-cientifica/B22C02-portafolio-contribuciones-y-trayectoria.md): Documentar resultados rastreables y evolución.
+- [B22C03 — Ciencia como trayectoria acumulativa](../curriculum/22-identidad-reputacion-y-trayectoria-cientifica/B22C03-ciencia-como-trayectoria-acumulativa.md): Construir líneas sostenibles y comunicación profesional.
+
+## 23. Ingeniería de papers asistida por IA
+
+- [B23C01 — Arquitectura del manuscrito e IMRaD](../curriculum/23-ingenieria-de-papers-asistida-por-ia/B23C01-arquitectura-del-manuscrito-e-imrad.md): Redactar un texto científico a partir de evidencias.
+- [B23C02 — LaTeX, Markdown, Word y referencias](../curriculum/23-ingenieria-de-papers-asistida-por-ia/B23C02-latex-markdown-word-y-referencias.md): Crear manuscritos y citas reproducibles.
+- [B23C03 — Revisión editorial, defensa y respuesta a pares](../curriculum/23-ingenieria-de-papers-asistida-por-ia/B23C03-revision-editorial-defensa-y-respuesta-a-pares.md): Corregir manuscritos sin esconder resultados negativos.
+
+## 24. Reconocimiento académico basado en contribuciones
+
+- [B24C01 — Credenciales, microcredenciales y evidencia](../curriculum/24-reconocimiento-academico-basado-en-contribuciones/B24C01-credenciales-microcredenciales-y-evidencia.md): Comparar reconocimiento formal y evaluación de capacidades.
+- [B24C02 — Evaluación por resultados y defensas](../curriculum/24-reconocimiento-academico-basado-en-contribuciones/B24C02-evaluacion-por-resultados-y-defensas.md): Establecer criterios de dominio sin depender de años cumplidos.
+- [B24C03 — Escala alternativa de aportes científicos](../curriculum/24-reconocimiento-academico-basado-en-contribuciones/B24C03-escala-alternativa-de-aportes-cientificos.md): Proponer niveles internos de madurez sin crear títulos ficticios.
+
+## 25. Métricas bibliométricas, citas e índice h
+
+- [B25C01 — Citas, índice h y métricas básicas](../curriculum/25-metricas-bibliometricas-citas-e-indice-h/B25C01-citas-indice-h-y-metricas-basicas.md): Calcular indicadores sin confundirlos con calidad.
+- [B25C02 — Evaluación responsable y métricas editoriales](../curriculum/25-metricas-bibliometricas-citas-e-indice-h/B25C02-evaluacion-responsable-y-metricas-editoriales.md): Entender impacto, citación, altmetrics y límites.
+- [B25C03 — Bibliometría, redes y sesgos](../curriculum/25-metricas-bibliometricas-citas-e-indice-h/B25C03-bibliometria-redes-y-sesgos.md): Analizar datos académicos sin inferir más de lo que permiten.
+
+## 26. Metaciencia y transformación del sistema académico
+
+- [B26C01 — Estudio de la ciencia y reproducibilidad](../curriculum/26-metaciencia-y-transformacion-del-sistema-academico/B26C01-estudio-de-la-ciencia-y-reproducibilidad.md): Analizar científicamente la producción de ciencia.
+- [B26C02 — Disrupción, acceso y nuevas barreras](../curriculum/26-metaciencia-y-transformacion-del-sistema-academico/B26C02-disrupcion-acceso-y-nuevas-barreras.md): Analizar qué tiempos reduce la IA y cuáles permanecen.
+- [B26C03 — Escenarios de evolución del doctorado](../curriculum/26-metaciencia-y-transformacion-del-sistema-academico/B26C03-escenarios-de-evolucion-del-doctorado.md): Modelar futuros plausibles sin presentar predicciones como hechos.
+
+## 27. Laboratorio autónomo de producción científica
+
+- [B27C01 — Protocolo, datos y análisis reproducible](../curriculum/27-laboratorio-autonomo-de-produccion-cientifica/B27C01-protocolo-datos-y-analisis-reproducible.md): Ejecutar una investigación computacional trazable.
+- [B27C02 — Laboratorio de citas y fuentes verificables](../curriculum/27-laboratorio-autonomo-de-produccion-cientifica/B27C02-laboratorio-de-citas-y-fuentes-verificables.md): Prevenir referencias inventadas y afirmaciones sin respaldo.
+- [B27C03 — Empaquetado y depósito preparado](../curriculum/27-laboratorio-autonomo-de-produccion-cientifica/B27C03-empaquetado-y-deposito-preparado.md): Crear un paquete científico listo para revisión humana.
+
+## 28. Agentes de investigación, revisión y publicación
+
+- [B28C01 — Orquestación multiagente y contratos](../curriculum/28-agentes-de-investigacion-revision-y-publicacion/B28C01-orquestacion-multiagente-y-contratos.md): Dividir un proceso de investigación sin delegar responsabilidad.
+- [B28C02 — Agentes revisores y adversariales](../curriculum/28-agentes-de-investigacion-revision-y-publicacion/B28C02-agentes-revisores-y-adversariales.md): Evaluar métodos, estadísticas, fuentes y reproducibilidad.
+- [B28C03 — Seguridad y publicación supervisada](../curriculum/28-agentes-de-investigacion-revision-y-publicacion/B28C03-seguridad-y-publicacion-supervisada.md): Impedir que agentes suban datos o publiquen sin permiso.
+
+## 29. Ética, propiedad intelectual y autoría científica con IA
+
+- [B29C01 — Autoría y roles de contribución](../curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C01-autoria-y-roles-de-contribucion.md): Declarar responsabilidades humanas de una investigación.
+- [B29C02 — Licencias, derechos, privacidad y permisos](../curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C02-licencias-derechos-privacidad-y-permisos.md): Compartir contenido respetando derechos y restricciones.
+- [B29C03 — Fraude científico, conflicto y corrección](../curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C03-fraude-cientifico-conflicto-y-correccion.md): Reconocer fabricación, falsificación, plagio y sesgos.
+
+## 30. Nuevos paradigmas de formación e investigación
+
+- [B30C01 — Aprendizaje aumentado y polimatía responsable](../curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C01-aprendizaje-aumentado-y-polimatia-responsable.md): Combinar campos sin perder rigor ni autonomía.
+- [B30C02 — Investigación continua y capital intelectual](../curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C02-investigacion-continua-y-capital-intelectual.md): Construir un sistema personal sostenible de generación de conocimiento.
+- [B30C03 — Proyecto final: una investigación y una ruta de evolución](../curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C03-proyecto-final-una-investigacion-y-una-ruta-de-evolucion.md): Integrar todos los bloques en un expediente verificable.

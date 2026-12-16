@@ -1,0 +1,332 @@
+[
+  {
+    "id": "ensayo",
+    "title": "Ensayo académico",
+    "purpose": "Defender una tesis razonada, no presentar una opinión como evidencia.",
+    "sections": [
+      "Tesis y pregunta",
+      "Antecedentes",
+      "Argumentos",
+      "Contraargumentos",
+      "Conclusión",
+      "Referencias"
+    ],
+    "markdown": "markdown/ensayo.md",
+    "latex": "latex/ensayo.tex"
+  },
+  {
+    "id": "monografia",
+    "title": "Monografía",
+    "purpose": "Estudiar de forma delimitada un tema, con síntesis propia.",
+    "sections": [
+      "Tema y alcance",
+      "Método documental",
+      "Marco conceptual",
+      "Desarrollo temático",
+      "Discusión",
+      "Conclusiones y bibliografía"
+    ],
+    "markdown": "markdown/monografia.md",
+    "latex": "latex/monografia.tex"
+  },
+  {
+    "id": "tesina",
+    "title": "Tesina",
+    "purpose": "Resolver una pregunta académica acotada según reglas del programa.",
+    "sections": [
+      "Problema y justificación",
+      "Objetivos",
+      "Antecedentes",
+      "Método",
+      "Resultados y discusión",
+      "Conclusiones y referencias"
+    ],
+    "markdown": "markdown/tesina.md",
+    "latex": "latex/tesina.tex"
+  },
+  {
+    "id": "memoria",
+    "title": "Memoria de título",
+    "purpose": "Demostrar competencias profesionales mediante un proyecto y evaluación.",
+    "sections": [
+      "Contexto y requisitos",
+      "Diseño",
+      "Implementación",
+      "Pruebas",
+      "Evaluación",
+      "Conclusiones y anexos"
+    ],
+    "markdown": "markdown/memoria.md",
+    "latex": "latex/memoria.tex"
+  },
+  {
+    "id": "tesis-licenciatura",
+    "title": "Tesis de licenciatura",
+    "purpose": "Aplicar fundamentos disciplinares a una pregunta investigable.",
+    "sections": [
+      "Problema y objetivos",
+      "Marco teórico",
+      "Método",
+      "Resultados",
+      "Discusión",
+      "Conclusiones y referencias"
+    ],
+    "markdown": "markdown/tesis-licenciatura.md",
+    "latex": "latex/tesis-licenciatura.tex"
+  },
+  {
+    "id": "tesis-magister",
+    "title": "Tesis de magíster",
+    "purpose": "Integrar conocimiento avanzado y resolver una pregunta con rigor.",
+    "sections": [
+      "Pregunta y aporte",
+      "Estado del arte",
+      "Método",
+      "Resultados",
+      "Discusión y aplicación",
+      "Defensa y referencias"
+    ],
+    "markdown": "markdown/tesis-magister.md",
+    "latex": "latex/tesis-magister.tex"
+  },
+  {
+    "id": "tesis-doctoral",
+    "title": "Tesis doctoral",
+    "purpose": "Presentar contribución original; requiere evaluación de institución competente.",
+    "sections": [
+      "Problema y contribución",
+      "Estado del arte",
+      "Metodología",
+      "Resultados",
+      "Discusión",
+      "Defensa y referencias"
+    ],
+    "markdown": "markdown/tesis-doctoral.md",
+    "latex": "latex/tesis-doctoral.tex"
+  },
+  {
+    "id": "paper-empirico",
+    "title": "Artículo de investigación empírica",
+    "purpose": "Comunicar hallazgos de un estudio de manera reproducible.",
+    "sections": [
+      "Resumen",
+      "Introducción",
+      "Métodos",
+      "Resultados",
+      "Discusión",
+      "Referencias"
+    ],
+    "markdown": "markdown/paper-empirico.md",
+    "latex": "latex/paper-empirico.tex"
+  },
+  {
+    "id": "paper-teorico",
+    "title": "Artículo teórico",
+    "purpose": "Desarrollar un argumento, modelo o resultado formal verificable.",
+    "sections": [
+      "Problema",
+      "Antecedentes",
+      "Definiciones y supuestos",
+      "Desarrollo",
+      "Contraejemplos y límites",
+      "Conclusión y referencias"
+    ],
+    "markdown": "markdown/paper-teorico.md",
+    "latex": "latex/paper-teorico.tex"
+  },
+  {
+    "id": "review",
+    "title": "Artículo de revisión narrativa",
+    "purpose": "Sintetizar y contrastar literatura con alcance transparente.",
+    "sections": [
+      "Pregunta y alcance",
+      "Búsqueda",
+      "Temas y evidencia",
+      "Controversias",
+      "Brechas",
+      "Referencias"
+    ],
+    "markdown": "markdown/review.md",
+    "latex": "latex/review.tex"
+  },
+  {
+    "id": "revision-sistematica",
+    "title": "Revisión sistemática",
+    "purpose": "Sintetizar evidencia según protocolo reproducible.",
+    "sections": [
+      "Pregunta y protocolo",
+      "Fuentes y consultas",
+      "Selección",
+      "Extracción y sesgo",
+      "Síntesis",
+      "Límites y anexos"
+    ],
+    "markdown": "markdown/revision-sistematica.md",
+    "latex": "latex/revision-sistematica.tex"
+  },
+  {
+    "id": "meta-analisis",
+    "title": "Meta-análisis",
+    "purpose": "Combinar efectos compatibles con método explícito.",
+    "sections": [
+      "Pregunta y población",
+      "Revisión sistemática",
+      "Modelo",
+      "Resultados",
+      "Sensibilidad",
+      "Referencias y datos"
+    ],
+    "markdown": "markdown/meta-analisis.md",
+    "latex": "latex/meta-analisis.tex"
+  },
+  {
+    "id": "working-paper",
+    "title": "Working paper",
+    "purpose": "Difundir un trabajo aún en desarrollo con estado claro.",
+    "sections": [
+      "Pregunta",
+      "Estado actual",
+      "Métodos",
+      "Resultados preliminares",
+      "Trabajo pendiente",
+      "Referencias"
+    ],
+    "markdown": "markdown/working-paper.md",
+    "latex": "latex/working-paper.tex"
+  },
+  {
+    "id": "preprint",
+    "title": "Preprint",
+    "purpose": "Difundir manuscrito no arbitrado de acuerdo con política del servidor.",
+    "sections": [
+      "Título, versión y estado",
+      "Resumen e introducción",
+      "Métodos y resultados",
+      "Discusión",
+      "Disponibilidad",
+      "Declaraciones y referencias"
+    ],
+    "markdown": "markdown/preprint.md",
+    "latex": "latex/preprint.tex"
+  },
+  {
+    "id": "white-paper",
+    "title": "White paper",
+    "purpose": "Explicar un problema y proponer una respuesta técnica o estratégica.",
+    "sections": [
+      "Problema",
+      "Contexto",
+      "Alternativas",
+      "Propuesta",
+      "Viabilidad",
+      "Conclusiones y fuentes"
+    ],
+    "markdown": "markdown/white-paper.md",
+    "latex": "latex/white-paper.tex"
+  },
+  {
+    "id": "technical-report",
+    "title": "Informe técnico",
+    "purpose": "Documentar una investigación o implementación con trazabilidad.",
+    "sections": [
+      "Objetivo y contexto",
+      "Requisitos y diseño",
+      "Procedimiento",
+      "Resultados",
+      "Limitaciones",
+      "Anexos y fuentes"
+    ],
+    "markdown": "markdown/technical-report.md",
+    "latex": "latex/technical-report.tex"
+  },
+  {
+    "id": "position-paper",
+    "title": "Position paper",
+    "purpose": "Defender una posición discutible con razones verificables.",
+    "sections": [
+      "Posición",
+      "Contexto",
+      "Argumentos",
+      "Objeciones",
+      "Consecuencias",
+      "Referencias"
+    ],
+    "markdown": "markdown/position-paper.md",
+    "latex": "latex/position-paper.tex"
+  },
+  {
+    "id": "replication-paper",
+    "title": "Artículo de replicación",
+    "purpose": "Examinar si un resultado previo se sostiene con un diseño transparente.",
+    "sections": [
+      "Estudio objetivo",
+      "Método original",
+      "Diseño de réplica",
+      "Resultados",
+      "Discusión",
+      "Datos, código y citas"
+    ],
+    "markdown": "markdown/replication-paper.md",
+    "latex": "latex/replication-paper.tex"
+  },
+  {
+    "id": "data-paper",
+    "title": "Data paper",
+    "purpose": "Describir datos reutilizables, no afirmar resultados que no se analizaron.",
+    "sections": [
+      "Propósito",
+      "Origen y obtención",
+      "Diccionario",
+      "Control de calidad",
+      "Acceso y licencia",
+      "Referencias y versiones"
+    ],
+    "markdown": "markdown/data-paper.md",
+    "latex": "latex/data-paper.tex"
+  },
+  {
+    "id": "software-paper",
+    "title": "Software paper",
+    "purpose": "Describir software de utilidad científica y sus validaciones.",
+    "sections": [
+      "Problema y antecedentes",
+      "Arquitectura",
+      "Disponibilidad",
+      "Validación",
+      "Limitaciones",
+      "Citación"
+    ],
+    "markdown": "markdown/software-paper.md",
+    "latex": "latex/software-paper.tex"
+  },
+  {
+    "id": "protocol",
+    "title": "Protocolo de investigación",
+    "purpose": "Predefinir pregunta, diseño y análisis antes de recolectar o interpretar datos.",
+    "sections": [
+      "Pregunta y objetivos",
+      "Diseño y población",
+      "Instrumentos y variables",
+      "Análisis",
+      "Ética y permisos",
+      "Cambios y fuentes"
+    ],
+    "markdown": "markdown/protocol.md",
+    "latex": "latex/protocol.tex"
+  },
+  {
+    "id": "tratado",
+    "title": "Tratado científico",
+    "purpose": "Desarrollar sistemáticamente un campo, con alcance y fuentes claros.",
+    "sections": [
+      "Objeto y organización",
+      "Fundamentos",
+      "Desarrollo",
+      "Aplicaciones",
+      "Perspectivas",
+      "Bibliografía e índices"
+    ],
+    "markdown": "markdown/tratado.md",
+    "latex": "latex/tratado.tex"
+  }
+]

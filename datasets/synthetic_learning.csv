@@ -1,0 +1,10 @@
+participant,mode,hours,pre,assisted,autonomous,retention30
+S01,sin_ia,12,45,80,80,77
+S02,sin_ia,11,50,84,84,81
+S03,sin_ia,13,40,79,79,76
+S04,ia_directa,7,48,95,70,62
+S05,ia_directa,8,49,94,73,65
+S06,ia_directa,9,41,91,66,61
+S07,ia_socratica,9,44,87,81,78
+S08,ia_socratica,10,51,90,86,83
+S09,ia_socratica,9,42,85,79,75

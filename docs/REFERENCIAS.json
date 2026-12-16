@@ -1,0 +1,58 @@
+{
+  "BCN": {
+    "title": "Biblioteca del Congreso Nacional de Chile, DFL 2 de Educación, art. 54",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1014974"
+  },
+  "EHEA": {
+    "title": "European Higher Education Area, Qualification Frameworks",
+    "url": "https://ehea.info/bologna-policy/qualification-frameworks/"
+  },
+  "CAM": {
+    "title": "University of Cambridge, Higher Doctorates",
+    "url": "https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/higher-doctorates"
+  },
+  "CAMPUB": {
+    "title": "University of Cambridge, PhD under Special Regulations",
+    "url": "https://www.cambridgestudents.cam.ac.uk/your-course/higher-degrees/phd-under-special-regulations"
+  },
+  "DFG": {
+    "title": "DFG, Guidance for pursuing an academic career",
+    "url": "https://www.dfg.de/en/research-funding/funding-opportunities/research-careers/guidance-for-pursuing-an-academic-career-"
+  },
+  "ORCID": {
+    "title": "ORCID, What is an ORCID iD?",
+    "url": "https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it"
+  },
+  "ARXIV": {
+    "title": "arXiv, endorsement",
+    "url": "https://info.arxiv.org/help/endorsement.html"
+  },
+  "OSF": {
+    "title": "OSF preprints moderation policies",
+    "url": "https://help.osf.io/article/691-preprint-moderation-policies"
+  },
+  "ZENODO": {
+    "title": "Zenodo, Digital Object Identifier",
+    "url": "https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/"
+  },
+  "HAL": {
+    "title": "HAL, open archive and policies",
+    "url": "https://about.hal.science/en/"
+  },
+  "CRediT": {
+    "title": "NISO, Contributor Role Taxonomy",
+    "url": "https://credit.niso.org/"
+  },
+  "DOAJ": {
+    "title": "Directory of Open Access Journals",
+    "url": "https://doaj.org/"
+  },
+  "DORA": {
+    "title": "San Francisco Declaration on Research Assessment",
+    "url": "https://sfdora.org/read/"
+  },
+  "UNESCO": {
+    "title": "UNESCO, Guidance for generative AI in education and research",
+    "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research"
+  }
+}

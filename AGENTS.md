@@ -1,0 +1,11 @@
+# Reglas de mantenimiento
+- Identidad: ai-augmented-learning-and-research-program, programa de aprendizaje e investigación.
+- Mantener 0.1.0 durante toda la construcción inicial; no incrementar versión ni crear release sin autorización expresa. Todo el alcance del prompt maestro corresponde a 0.1.0.
+- Priorizar calidad pedagógica, clases, práctica, evaluación y evidencia antes que infraestructura técnica.
+- Leer README, catálogo y documentación antes de editar.
+- Preservar identificadores, contratos y clases existentes; ampliar sin eliminar.
+- Documentar conceptos simples y formales, ejemplos, ejercicios y referencias verificadas.
+- Toda modificación de código requiere pruebas ejecutadas; utilizar Python 3.11+ y uv.
+- No publicar, atribuir grados, inventar fuentes ni manipular evidencias. Registrar limitaciones.
+- Usar nombres neutrales y respetar privacidad, licencias y permisos.
+- Consultar PROMPT-MAESTRO.md para ampliaciones.

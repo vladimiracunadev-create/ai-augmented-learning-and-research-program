@@ -1,0 +1,1 @@
+{"program_version":"0.1.0","destination":"ejemplo-no-real","mappings":[{"competency":"B04C01","existing_lesson":"LESSON-001","status":"partial","action":"extend","evidence":"Agregar hipótesis contrastable y prueba autónoma."},{"competency":"B07C01","existing_lesson":null,"status":"missing","action":"add","evidence":"Crear laboratorio reproducible solo después de auditoría."}]}

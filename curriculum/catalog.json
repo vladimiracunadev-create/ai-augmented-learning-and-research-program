@@ -1,0 +1,812 @@
+[
+  {
+    "id": "B01C01",
+    "block": 1,
+    "block_title": "Fundamentos y cognición",
+    "title": "Epistemología y conocimiento",
+    "hours": 3,
+    "objective": "Distinguir evidencia, creencia e inferencia",
+    "path": "curriculum/01-fundamentos-y-cognicion/B01C01-epistemologia-y-conocimiento.md"
+  },
+  {
+    "id": "B01C02",
+    "block": 1,
+    "block_title": "Fundamentos y cognición",
+    "title": "Metacognición y objetivos",
+    "hours": 3,
+    "objective": "Diagnosticar qué sabes y qué ignoras",
+    "path": "curriculum/01-fundamentos-y-cognicion/B01C02-metacognicion-y-objetivos.md"
+  },
+  {
+    "id": "B01C03",
+    "block": 1,
+    "block_title": "Fundamentos y cognición",
+    "title": "Pensamiento crítico y creatividad",
+    "hours": 3,
+    "objective": "Proponer y refutar alternativas",
+    "path": "curriculum/01-fundamentos-y-cognicion/B01C03-pensamiento-critico-y-creatividad.md"
+  },
+  {
+    "id": "B02C01",
+    "block": 2,
+    "block_title": "Marco de competencias",
+    "title": "Niveles y prerrequisitos",
+    "hours": 3,
+    "objective": "Traducir un objetivo a competencias observables",
+    "path": "curriculum/02-marco-de-competencias/B02C01-niveles-y-prerrequisitos.md"
+  },
+  {
+    "id": "B02C02",
+    "block": 2,
+    "block_title": "Marco de competencias",
+    "title": "Reconocimiento de experiencia previa",
+    "hours": 3,
+    "objective": "Evitar repetición sin omitir brechas",
+    "path": "curriculum/02-marco-de-competencias/B02C02-reconocimiento-de-experiencia-previa.md"
+  },
+  {
+    "id": "B02C03",
+    "block": 2,
+    "block_title": "Marco de competencias",
+    "title": "Evidencia y niveles avanzados",
+    "hours": 3,
+    "objective": "Diferenciar aplicación, integración y aporte original",
+    "path": "curriculum/02-marco-de-competencias/B02C03-evidencia-y-niveles-avanzados.md"
+  },
+  {
+    "id": "B03C01",
+    "block": 3,
+    "block_title": "Metodologías de aprendizaje",
+    "title": "Recuperación activa y práctica espaciada",
+    "hours": 3,
+    "objective": "Diseñar pruebas de retención",
+    "path": "curriculum/03-metodologias-de-aprendizaje/B03C01-recuperacion-activa-y-practica-espaciada.md"
+  },
+  {
+    "id": "B03C02",
+    "block": 3,
+    "block_title": "Metodologías de aprendizaje",
+    "title": "Tutoría socrática y andamiaje",
+    "hours": 3,
+    "objective": "Usar pistas sin delegar la solución",
+    "path": "curriculum/03-metodologias-de-aprendizaje/B03C02-tutoria-socratica-y-andamiaje.md"
+  },
+  {
+    "id": "B03C03",
+    "block": 3,
+    "block_title": "Metodologías de aprendizaje",
+    "title": "Transferencia e intercalado",
+    "hours": 3,
+    "objective": "Aplicar principios fuera del contexto inicial",
+    "path": "curriculum/03-metodologias-de-aprendizaje/B03C03-transferencia-e-intercalado.md"
+  },
+  {
+    "id": "B04C01",
+    "block": 4,
+    "block_title": "Metodología científica",
+    "title": "Preguntas, hipótesis y operacionalización",
+    "hours": 3,
+    "objective": "Convertir curiosidad en variables observables",
+    "path": "curriculum/04-metodologia-cientifica/B04C01-preguntas-hipotesis-y-operacionalizacion.md"
+  },
+  {
+    "id": "B04C02",
+    "block": 4,
+    "block_title": "Metodología científica",
+    "title": "Revisión del estado del arte",
+    "hours": 3,
+    "objective": "Identificar una brecha verificable",
+    "path": "curriculum/04-metodologia-cientifica/B04C02-revision-del-estado-del-arte.md"
+  },
+  {
+    "id": "B04C03",
+    "block": 4,
+    "block_title": "Metodología científica",
+    "title": "Diseño y análisis de investigación",
+    "hours": 3,
+    "objective": "Elegir métodos coherentes con la pregunta",
+    "path": "curriculum/04-metodologia-cientifica/B04C03-diseno-y-analisis-de-investigacion.md"
+  },
+  {
+    "id": "B05C01",
+    "block": 5,
+    "block_title": "Agentes e IA",
+    "title": "Roles y orquestación humana",
+    "hours": 3,
+    "objective": "Asignar tareas y responsabilidades",
+    "path": "curriculum/05-agentes-e-ia/B05C01-roles-y-orquestacion-humana.md"
+  },
+  {
+    "id": "B05C02",
+    "block": 5,
+    "block_title": "Agentes e IA",
+    "title": "Prompts, contexto y trazabilidad",
+    "hours": 3,
+    "objective": "Diseñar entradas verificables",
+    "path": "curriculum/05-agentes-e-ia/B05C02-prompts-contexto-y-trazabilidad.md"
+  },
+  {
+    "id": "B05C03",
+    "block": 5,
+    "block_title": "Agentes e IA",
+    "title": "Verificación y colaboración crítica",
+    "hours": 3,
+    "objective": "Controlar errores correlacionados",
+    "path": "curriculum/05-agentes-e-ia/B05C03-verificacion-y-colaboracion-critica.md"
+  },
+  {
+    "id": "B06C01",
+    "block": 6,
+    "block_title": "Motor de conocimiento",
+    "title": "Búsqueda bibliográfica y fuentes",
+    "hours": 3,
+    "objective": "Seleccionar literatura apropiada",
+    "path": "curriculum/06-motor-de-conocimiento/B06C01-busqueda-bibliografica-y-fuentes.md"
+  },
+  {
+    "id": "B06C02",
+    "block": 6,
+    "block_title": "Motor de conocimiento",
+    "title": "RAG y fragmentación",
+    "hours": 3,
+    "objective": "Construir una recuperación trazable",
+    "path": "curriculum/06-motor-de-conocimiento/B06C02-rag-y-fragmentacion.md"
+  },
+  {
+    "id": "B06C03",
+    "block": 6,
+    "block_title": "Motor de conocimiento",
+    "title": "Grafos y gestión de contradicciones",
+    "hours": 3,
+    "objective": "Modelar conceptos y procedencia",
+    "path": "curriculum/06-motor-de-conocimiento/B06C03-grafos-y-gestion-de-contradicciones.md"
+  },
+  {
+    "id": "B07C01",
+    "block": 7,
+    "block_title": "Laboratorios",
+    "title": "Entorno reproducible",
+    "hours": 3,
+    "objective": "Preparar un laboratorio verificable",
+    "path": "curriculum/07-laboratorios/B07C01-entorno-reproducible.md"
+  },
+  {
+    "id": "B07C02",
+    "block": 7,
+    "block_title": "Laboratorios",
+    "title": "Estadística descriptiva e incertidumbre",
+    "hours": 3,
+    "objective": "Interpretar variabilidad sin exagerar",
+    "path": "curriculum/07-laboratorios/B07C02-estadistica-descriptiva-e-incertidumbre.md"
+  },
+  {
+    "id": "B07C03",
+    "block": 7,
+    "block_title": "Laboratorios",
+    "title": "Simulación y experimentos controlados",
+    "hours": 3,
+    "objective": "Probar mecanismos con escenarios",
+    "path": "curriculum/07-laboratorios/B07C03-simulacion-y-experimentos-controlados.md"
+  },
+  {
+    "id": "B08C01",
+    "block": 8,
+    "block_title": "Evaluación",
+    "title": "Rúbricas y anclajes",
+    "hours": 3,
+    "objective": "Calificar evidencias de manera explícita",
+    "path": "curriculum/08-evaluacion/B08C01-rubricas-y-anclajes.md"
+  },
+  {
+    "id": "B08C02",
+    "block": 8,
+    "block_title": "Evaluación",
+    "title": "Defensa oral y revisión",
+    "hours": 3,
+    "objective": "Comprobar comprensión auténtica",
+    "path": "curriculum/08-evaluacion/B08C02-defensa-oral-y-revision.md"
+  },
+  {
+    "id": "B08C03",
+    "block": 8,
+    "block_title": "Evaluación",
+    "title": "Validez y confiabilidad",
+    "hours": 3,
+    "objective": "Distinguir puntuación de competencia",
+    "path": "curriculum/08-evaluacion/B08C03-validez-y-confiabilidad.md"
+  },
+  {
+    "id": "B09C01",
+    "block": 9,
+    "block_title": "Independencia cognitiva",
+    "title": "Auditoría de dependencia",
+    "hours": 3,
+    "objective": "Medir diferencias con y sin IA",
+    "path": "curriculum/09-independencia-cognitiva/B09C01-auditoria-de-dependencia.md"
+  },
+  {
+    "id": "B09C02",
+    "block": 9,
+    "block_title": "Independencia cognitiva",
+    "title": "Retención y reconstrucción",
+    "hours": 3,
+    "objective": "Verificar aprendizaje durable",
+    "path": "curriculum/09-independencia-cognitiva/B09C02-retencion-y-reconstruccion.md"
+  },
+  {
+    "id": "B09C03",
+    "block": 9,
+    "block_title": "Independencia cognitiva",
+    "title": "Agencia humana y límites de ayuda",
+    "hours": 3,
+    "objective": "Decidir cuándo, cómo y por qué usar IA",
+    "path": "curriculum/09-independencia-cognitiva/B09C03-agencia-humana-y-limites-de-ayuda.md"
+  },
+  {
+    "id": "B10C01",
+    "block": 10,
+    "block_title": "Trayectorias avanzadas",
+    "title": "Proyecto integrador tipo magíster",
+    "hours": 3,
+    "objective": "Resolver un problema de complejidad avanzada",
+    "path": "curriculum/10-trayectorias-avanzadas/B10C01-proyecto-integrador-tipo-magister.md"
+  },
+  {
+    "id": "B10C02",
+    "block": 10,
+    "block_title": "Trayectorias avanzadas",
+    "title": "Contribución de investigación doctoral",
+    "hours": 3,
+    "objective": "Formular y evaluar una aportación original",
+    "path": "curriculum/10-trayectorias-avanzadas/B10C02-contribucion-de-investigacion-doctoral.md"
+  },
+  {
+    "id": "B10C03",
+    "block": 10,
+    "block_title": "Trayectorias avanzadas",
+    "title": "Programa posdoctoral orientativo",
+    "hours": 3,
+    "objective": "Construir una línea acumulativa",
+    "path": "curriculum/10-trayectorias-avanzadas/B10C03-programa-posdoctoral-orientativo.md"
+  },
+  {
+    "id": "B11C01",
+    "block": 11,
+    "block_title": "Publicación científica",
+    "title": "Escritura científica",
+    "hours": 3,
+    "objective": "Comunicar método, resultado y límites",
+    "path": "curriculum/11-publicacion-cientifica/B11C01-escritura-cientifica.md"
+  },
+  {
+    "id": "B11C02",
+    "block": 11,
+    "block_title": "Publicación científica",
+    "title": "Replicación y artefactos abiertos",
+    "hours": 3,
+    "objective": "Preparar una publicación reproducible",
+    "path": "curriculum/11-publicacion-cientifica/B11C02-replicacion-y-artefactos-abiertos.md"
+  },
+  {
+    "id": "B11C03",
+    "block": 11,
+    "block_title": "Publicación científica",
+    "title": "Revisión por pares y respuesta",
+    "hours": 3,
+    "objective": "Incorporar críticas sin ocultar errores",
+    "path": "curriculum/11-publicacion-cientifica/B11C03-revision-por-pares-y-respuesta.md"
+  },
+  {
+    "id": "B12C01",
+    "block": 12,
+    "block_title": "Investigación interdisciplinaria",
+    "title": "Pensamiento sistémico",
+    "hours": 3,
+    "objective": "Identificar interacciones, demoras y retroalimentación",
+    "path": "curriculum/12-investigacion-interdisciplinaria/B12C01-pensamiento-sistemico.md"
+  },
+  {
+    "id": "B12C02",
+    "block": 12,
+    "block_title": "Investigación interdisciplinaria",
+    "title": "Traducción entre disciplinas",
+    "hours": 3,
+    "objective": "Transferir modelos sin forzar equivalencias",
+    "path": "curriculum/12-investigacion-interdisciplinaria/B12C02-traduccion-entre-disciplinas.md"
+  },
+  {
+    "id": "B12C03",
+    "block": 12,
+    "block_title": "Investigación interdisciplinaria",
+    "title": "Proyecto con equipos mixtos",
+    "hours": 3,
+    "objective": "Coordinar saberes y responsabilidades",
+    "path": "curriculum/12-investigacion-interdisciplinaria/B12C03-proyecto-con-equipos-mixtos.md"
+  },
+  {
+    "id": "B13C01",
+    "block": 13,
+    "block_title": "Analítica de aprendizaje",
+    "title": "Métricas de progreso",
+    "hours": 3,
+    "objective": "Medir dominio, tiempo y transferencia",
+    "path": "curriculum/13-analitica-de-aprendizaje/B13C01-metricas-de-progreso.md"
+  },
+  {
+    "id": "B13C02",
+    "block": 13,
+    "block_title": "Analítica de aprendizaje",
+    "title": "Diseño comparativo de intervención",
+    "hours": 3,
+    "objective": "Comparar modalidades de enseñanza",
+    "path": "curriculum/13-analitica-de-aprendizaje/B13C02-diseno-comparativo-de-intervencion.md"
+  },
+  {
+    "id": "B13C03",
+    "block": 13,
+    "block_title": "Analítica de aprendizaje",
+    "title": "Interpretación y mejora continua",
+    "hours": 3,
+    "objective": "Tomar decisiones a partir de resultados limitados",
+    "path": "curriculum/13-analitica-de-aprendizaje/B13C03-interpretacion-y-mejora-continua.md"
+  },
+  {
+    "id": "B14C01",
+    "block": 14,
+    "block_title": "Ética, seguridad y gobernanza",
+    "title": "Integridad, autoría y datos",
+    "hours": 3,
+    "objective": "Prevenir fabricación y plagio",
+    "path": "curriculum/14-etica-seguridad-y-gobernanza/B14C01-integridad-autoria-y-datos.md"
+  },
+  {
+    "id": "B14C02",
+    "block": 14,
+    "block_title": "Ética, seguridad y gobernanza",
+    "title": "Privacidad, permisos y seguridad",
+    "hours": 3,
+    "objective": "Reducir exposición de datos y contenido no confiable",
+    "path": "curriculum/14-etica-seguridad-y-gobernanza/B14C02-privacidad-permisos-y-seguridad.md"
+  },
+  {
+    "id": "B14C03",
+    "block": 14,
+    "block_title": "Ética, seguridad y gobernanza",
+    "title": "Inclusión, acceso y costos",
+    "hours": 3,
+    "objective": "Adaptar el programa a condiciones diversas",
+    "path": "curriculum/14-etica-seguridad-y-gobernanza/B14C03-inclusion-acceso-y-costos.md"
+  },
+  {
+    "id": "B15C01",
+    "block": 15,
+    "block_title": "Integraciones",
+    "title": "Auditoría curricular no destructiva",
+    "hours": 3,
+    "objective": "Conectar programas existentes sin duplicar contenido",
+    "path": "curriculum/15-integraciones/B15C01-auditoria-curricular-no-destructiva.md"
+  },
+  {
+    "id": "B15C02",
+    "block": 15,
+    "block_title": "Integraciones",
+    "title": "Interoperabilidad y versionado",
+    "hours": 3,
+    "objective": "Compartir evidencia con identificadores estables",
+    "path": "curriculum/15-integraciones/B15C02-interoperabilidad-y-versionado.md"
+  },
+  {
+    "id": "B15C03",
+    "block": 15,
+    "block_title": "Integraciones",
+    "title": "Integración de agentes y laboratorios",
+    "hours": 3,
+    "objective": "Extender herramientas por adaptadores",
+    "path": "curriculum/15-integraciones/B15C03-integracion-de-agentes-y-laboratorios.md"
+  },
+  {
+    "id": "B16C01",
+    "block": 16,
+    "block_title": "Validación del programa",
+    "title": "Piloto y verificación de instrumentos",
+    "hours": 3,
+    "objective": "Probar antes de afirmar eficacia",
+    "path": "curriculum/16-validacion-del-programa/B16C01-piloto-y-verificacion-de-instrumentos.md"
+  },
+  {
+    "id": "B16C02",
+    "block": 16,
+    "block_title": "Validación del programa",
+    "title": "Preregistro y replicación",
+    "hours": 3,
+    "objective": "Reducir flexibilidad retrospectiva",
+    "path": "curriculum/16-validacion-del-programa/B16C02-preregistro-y-replicacion.md"
+  },
+  {
+    "id": "B16C03",
+    "block": 16,
+    "block_title": "Validación del programa",
+    "title": "Auditoría final y evolución",
+    "hours": 3,
+    "objective": "Evaluar el sistema como un todo",
+    "path": "curriculum/16-validacion-del-programa/B16C03-auditoria-final-y-evolucion.md"
+  },
+  {
+    "id": "B17C01",
+    "block": 17,
+    "block_title": "Sistemas y grados académicos internacionales",
+    "title": "Sistema chileno y títulos",
+    "hours": 4,
+    "objective": "Distinguir grado académico, título profesional, postítulo y diploma",
+    "path": "curriculum/17-sistemas-y-grados-academicos-internacionales/B17C01-sistema-chileno-y-titulos.md"
+  },
+  {
+    "id": "B17C02",
+    "block": 17,
+    "block_title": "Sistemas y grados académicos internacionales",
+    "title": "Marcos internacionales y equivalencias",
+    "hours": 4,
+    "objective": "Interpretar Bachelor, Master, PhD y marcos de cualificaciones",
+    "path": "curriculum/17-sistemas-y-grados-academicos-internacionales/B17C02-marcos-internacionales-y-equivalencias.md"
+  },
+  {
+    "id": "B17C03",
+    "block": 17,
+    "block_title": "Sistemas y grados académicos internacionales",
+    "title": "Variedades de magíster y doctorado",
+    "hours": 4,
+    "objective": "Clasificar grados por propósito y sistema",
+    "path": "curriculum/17-sistemas-y-grados-academicos-internacionales/B17C03-variedades-de-magister-y-doctorado.md"
+  },
+  {
+    "id": "B18C01",
+    "block": 18,
+    "block_title": "Doctorados superiores y formación posdoctoral",
+    "title": "Posdoctorado y carrera académica",
+    "hours": 4,
+    "objective": "Distinguir grados, puestos y reconocimientos",
+    "path": "curriculum/18-doctorados-superiores-y-formacion-posdoctoral/B18C01-posdoctorado-y-carrera-academica.md"
+  },
+  {
+    "id": "B18C02",
+    "block": 18,
+    "block_title": "Doctorados superiores y formación posdoctoral",
+    "title": "Habilitación y Higher Doctorate",
+    "hours": 4,
+    "objective": "Interpretar cualificaciones superiores sin extrapolarlas",
+    "path": "curriculum/18-doctorados-superiores-y-formacion-posdoctoral/B18C02-habilitacion-y-higher-doctorate.md"
+  },
+  {
+    "id": "B18C03",
+    "block": 18,
+    "block_title": "Doctorados superiores y formación posdoctoral",
+    "title": "Doctorado por publicaciones y portafolio",
+    "hours": 4,
+    "objective": "Diferenciar evaluación por publicaciones y autoacreditación",
+    "path": "curriculum/18-doctorados-superiores-y-formacion-posdoctoral/B18C03-doctorado-por-publicaciones-y-portafolio.md"
+  },
+  {
+    "id": "B19C01",
+    "block": 19,
+    "block_title": "Investigación científica independiente",
+    "title": "Carrera sin afiliación universitaria",
+    "hours": 4,
+    "objective": "Organizar un proyecto de investigador independiente responsable",
+    "path": "curriculum/19-investigacion-cientifica-independiente/B19C01-carrera-sin-afiliacion-universitaria.md"
+  },
+  {
+    "id": "B19C02",
+    "block": 19,
+    "block_title": "Investigación científica independiente",
+    "title": "Recursos, tiempo y costo de investigación",
+    "hours": 4,
+    "objective": "Presupuestar tokens, cómputo, fuentes y revisión",
+    "path": "curriculum/19-investigacion-cientifica-independiente/B19C02-recursos-tiempo-y-costo-de-investigacion.md"
+  },
+  {
+    "id": "B19C03",
+    "block": 19,
+    "block_title": "Investigación científica independiente",
+    "title": "Redes, mentores y laboratorios abiertos",
+    "hours": 4,
+    "objective": "Construir una colaboración verificable y sostenible",
+    "path": "curriculum/19-investigacion-cientifica-independiente/B19C03-redes-mentores-y-laboratorios-abiertos.md"
+  },
+  {
+    "id": "B20C01",
+    "block": 20,
+    "block_title": "Tipología de artículos, tesis y publicaciones",
+    "title": "Ensayos, memorias, tesinas y tesis",
+    "hours": 4,
+    "objective": "Seleccionar el documento apropiado para un objetivo educativo",
+    "path": "curriculum/20-tipologia-de-articulos-tesis-y-publicaciones/B20C01-ensayos-memorias-tesinas-y-tesis.md"
+  },
+  {
+    "id": "B20C02",
+    "block": 20,
+    "block_title": "Tipología de artículos, tesis y publicaciones",
+    "title": "Papers empíricos, teóricos y de revisión",
+    "hours": 4,
+    "objective": "Diferenciar métodos y estructura de artículos",
+    "path": "curriculum/20-tipologia-de-articulos-tesis-y-publicaciones/B20C02-papers-empiricos-teoricos-y-de-revision.md"
+  },
+  {
+    "id": "B20C03",
+    "block": 20,
+    "block_title": "Tipología de artículos, tesis y publicaciones",
+    "title": "Preprints, informes, datos y software",
+    "hours": 4,
+    "objective": "Elegir productos científicos complementarios",
+    "path": "curriculum/20-tipologia-de-articulos-tesis-y-publicaciones/B20C03-preprints-informes-datos-y-software.md"
+  },
+  {
+    "id": "B21C01",
+    "block": 21,
+    "block_title": "Ecosistema mundial de publicación científica",
+    "title": "Preprint servers y requisitos",
+    "hours": 4,
+    "objective": "Identificar requisitos de difusión sin confundir moderación y arbitraje",
+    "path": "curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C01-preprint-servers-y-requisitos.md"
+  },
+  {
+    "id": "B21C02",
+    "block": 21,
+    "block_title": "Ecosistema mundial de publicación científica",
+    "title": "Revistas, editoriales, congresos e índices",
+    "hours": 4,
+    "objective": "Evaluar un canal de publicación y detectar prácticas engañosas",
+    "path": "curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C02-revistas-editoriales-congresos-e-indices.md"
+  },
+  {
+    "id": "B21C03",
+    "block": 21,
+    "block_title": "Ecosistema mundial de publicación científica",
+    "title": "Archivos, buscadores e infraestructura",
+    "hours": 4,
+    "objective": "Relacionar arXiv, Zenodo, HAL, SciELO y buscadores",
+    "path": "curriculum/21-ecosistema-mundial-de-publicacion-cientifica/B21C03-archivos-buscadores-e-infraestructura.md"
+  },
+  {
+    "id": "B22C01",
+    "block": 22,
+    "block_title": "Identidad, reputación y trayectoria científica",
+    "title": "ORCID, DOI y afiliación",
+    "hours": 4,
+    "objective": "Construir identidad científica sin afirmar credenciales falsas",
+    "path": "curriculum/22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md"
+  },
+  {
+    "id": "B22C02",
+    "block": 22,
+    "block_title": "Identidad, reputación y trayectoria científica",
+    "title": "Portafolio, contribuciones y trayectoria",
+    "hours": 4,
+    "objective": "Documentar resultados rastreables y evolución",
+    "path": "curriculum/22-identidad-reputacion-y-trayectoria-cientifica/B22C02-portafolio-contribuciones-y-trayectoria.md"
+  },
+  {
+    "id": "B22C03",
+    "block": 22,
+    "block_title": "Identidad, reputación y trayectoria científica",
+    "title": "Ciencia como trayectoria acumulativa",
+    "hours": 4,
+    "objective": "Construir líneas sostenibles y comunicación profesional",
+    "path": "curriculum/22-identidad-reputacion-y-trayectoria-cientifica/B22C03-ciencia-como-trayectoria-acumulativa.md"
+  },
+  {
+    "id": "B23C01",
+    "block": 23,
+    "block_title": "Ingeniería de papers asistida por IA",
+    "title": "Arquitectura del manuscrito e IMRaD",
+    "hours": 4,
+    "objective": "Redactar un texto científico a partir de evidencias",
+    "path": "curriculum/23-ingenieria-de-papers-asistida-por-ia/B23C01-arquitectura-del-manuscrito-e-imrad.md"
+  },
+  {
+    "id": "B23C02",
+    "block": 23,
+    "block_title": "Ingeniería de papers asistida por IA",
+    "title": "LaTeX, Markdown, Word y referencias",
+    "hours": 4,
+    "objective": "Crear manuscritos y citas reproducibles",
+    "path": "curriculum/23-ingenieria-de-papers-asistida-por-ia/B23C02-latex-markdown-word-y-referencias.md"
+  },
+  {
+    "id": "B23C03",
+    "block": 23,
+    "block_title": "Ingeniería de papers asistida por IA",
+    "title": "Revisión editorial, defensa y respuesta a pares",
+    "hours": 4,
+    "objective": "Corregir manuscritos sin esconder resultados negativos",
+    "path": "curriculum/23-ingenieria-de-papers-asistida-por-ia/B23C03-revision-editorial-defensa-y-respuesta-a-pares.md"
+  },
+  {
+    "id": "B24C01",
+    "block": 24,
+    "block_title": "Reconocimiento académico basado en contribuciones",
+    "title": "Credenciales, microcredenciales y evidencia",
+    "hours": 4,
+    "objective": "Comparar reconocimiento formal y evaluación de capacidades",
+    "path": "curriculum/24-reconocimiento-academico-basado-en-contribuciones/B24C01-credenciales-microcredenciales-y-evidencia.md"
+  },
+  {
+    "id": "B24C02",
+    "block": 24,
+    "block_title": "Reconocimiento académico basado en contribuciones",
+    "title": "Evaluación por resultados y defensas",
+    "hours": 4,
+    "objective": "Establecer criterios de dominio sin depender de años cumplidos",
+    "path": "curriculum/24-reconocimiento-academico-basado-en-contribuciones/B24C02-evaluacion-por-resultados-y-defensas.md"
+  },
+  {
+    "id": "B24C03",
+    "block": 24,
+    "block_title": "Reconocimiento académico basado en contribuciones",
+    "title": "Escala alternativa de aportes científicos",
+    "hours": 4,
+    "objective": "Proponer niveles internos de madurez sin crear títulos ficticios",
+    "path": "curriculum/24-reconocimiento-academico-basado-en-contribuciones/B24C03-escala-alternativa-de-aportes-cientificos.md"
+  },
+  {
+    "id": "B25C01",
+    "block": 25,
+    "block_title": "Métricas bibliométricas, citas e índice h",
+    "title": "Citas, índice h y métricas básicas",
+    "hours": 4,
+    "objective": "Calcular indicadores sin confundirlos con calidad",
+    "path": "curriculum/25-metricas-bibliometricas-citas-e-indice-h/B25C01-citas-indice-h-y-metricas-basicas.md"
+  },
+  {
+    "id": "B25C02",
+    "block": 25,
+    "block_title": "Métricas bibliométricas, citas e índice h",
+    "title": "Evaluación responsable y métricas editoriales",
+    "hours": 4,
+    "objective": "Entender impacto, citación, altmetrics y límites",
+    "path": "curriculum/25-metricas-bibliometricas-citas-e-indice-h/B25C02-evaluacion-responsable-y-metricas-editoriales.md"
+  },
+  {
+    "id": "B25C03",
+    "block": 25,
+    "block_title": "Métricas bibliométricas, citas e índice h",
+    "title": "Bibliometría, redes y sesgos",
+    "hours": 4,
+    "objective": "Analizar datos académicos sin inferir más de lo que permiten",
+    "path": "curriculum/25-metricas-bibliometricas-citas-e-indice-h/B25C03-bibliometria-redes-y-sesgos.md"
+  },
+  {
+    "id": "B26C01",
+    "block": 26,
+    "block_title": "Metaciencia y transformación del sistema académico",
+    "title": "Estudio de la ciencia y reproducibilidad",
+    "hours": 4,
+    "objective": "Analizar científicamente la producción de ciencia",
+    "path": "curriculum/26-metaciencia-y-transformacion-del-sistema-academico/B26C01-estudio-de-la-ciencia-y-reproducibilidad.md"
+  },
+  {
+    "id": "B26C02",
+    "block": 26,
+    "block_title": "Metaciencia y transformación del sistema académico",
+    "title": "Disrupción, acceso y nuevas barreras",
+    "hours": 4,
+    "objective": "Analizar qué tiempos reduce la IA y cuáles permanecen",
+    "path": "curriculum/26-metaciencia-y-transformacion-del-sistema-academico/B26C02-disrupcion-acceso-y-nuevas-barreras.md"
+  },
+  {
+    "id": "B26C03",
+    "block": 26,
+    "block_title": "Metaciencia y transformación del sistema académico",
+    "title": "Escenarios de evolución del doctorado",
+    "hours": 4,
+    "objective": "Modelar futuros plausibles sin presentar predicciones como hechos",
+    "path": "curriculum/26-metaciencia-y-transformacion-del-sistema-academico/B26C03-escenarios-de-evolucion-del-doctorado.md"
+  },
+  {
+    "id": "B27C01",
+    "block": 27,
+    "block_title": "Laboratorio autónomo de producción científica",
+    "title": "Protocolo, datos y análisis reproducible",
+    "hours": 4,
+    "objective": "Ejecutar una investigación computacional trazable",
+    "path": "curriculum/27-laboratorio-autonomo-de-produccion-cientifica/B27C01-protocolo-datos-y-analisis-reproducible.md"
+  },
+  {
+    "id": "B27C02",
+    "block": 27,
+    "block_title": "Laboratorio autónomo de producción científica",
+    "title": "Laboratorio de citas y fuentes verificables",
+    "hours": 4,
+    "objective": "Prevenir referencias inventadas y afirmaciones sin respaldo",
+    "path": "curriculum/27-laboratorio-autonomo-de-produccion-cientifica/B27C02-laboratorio-de-citas-y-fuentes-verificables.md"
+  },
+  {
+    "id": "B27C03",
+    "block": 27,
+    "block_title": "Laboratorio autónomo de producción científica",
+    "title": "Empaquetado y depósito preparado",
+    "hours": 4,
+    "objective": "Crear un paquete científico listo para revisión humana",
+    "path": "curriculum/27-laboratorio-autonomo-de-produccion-cientifica/B27C03-empaquetado-y-deposito-preparado.md"
+  },
+  {
+    "id": "B28C01",
+    "block": 28,
+    "block_title": "Agentes de investigación, revisión y publicación",
+    "title": "Orquestación multiagente y contratos",
+    "hours": 4,
+    "objective": "Dividir un proceso de investigación sin delegar responsabilidad",
+    "path": "curriculum/28-agentes-de-investigacion-revision-y-publicacion/B28C01-orquestacion-multiagente-y-contratos.md"
+  },
+  {
+    "id": "B28C02",
+    "block": 28,
+    "block_title": "Agentes de investigación, revisión y publicación",
+    "title": "Agentes revisores y adversariales",
+    "hours": 4,
+    "objective": "Evaluar métodos, estadísticas, fuentes y reproducibilidad",
+    "path": "curriculum/28-agentes-de-investigacion-revision-y-publicacion/B28C02-agentes-revisores-y-adversariales.md"
+  },
+  {
+    "id": "B28C03",
+    "block": 28,
+    "block_title": "Agentes de investigación, revisión y publicación",
+    "title": "Seguridad y publicación supervisada",
+    "hours": 4,
+    "objective": "Impedir que agentes suban datos o publiquen sin permiso",
+    "path": "curriculum/28-agentes-de-investigacion-revision-y-publicacion/B28C03-seguridad-y-publicacion-supervisada.md"
+  },
+  {
+    "id": "B29C01",
+    "block": 29,
+    "block_title": "Ética, propiedad intelectual y autoría científica con IA",
+    "title": "Autoría y roles de contribución",
+    "hours": 4,
+    "objective": "Declarar responsabilidades humanas de una investigación",
+    "path": "curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C01-autoria-y-roles-de-contribucion.md"
+  },
+  {
+    "id": "B29C02",
+    "block": 29,
+    "block_title": "Ética, propiedad intelectual y autoría científica con IA",
+    "title": "Licencias, derechos, privacidad y permisos",
+    "hours": 4,
+    "objective": "Compartir contenido respetando derechos y restricciones",
+    "path": "curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C02-licencias-derechos-privacidad-y-permisos.md"
+  },
+  {
+    "id": "B29C03",
+    "block": 29,
+    "block_title": "Ética, propiedad intelectual y autoría científica con IA",
+    "title": "Fraude científico, conflicto y corrección",
+    "hours": 4,
+    "objective": "Reconocer fabricación, falsificación, plagio y sesgos",
+    "path": "curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C03-fraude-cientifico-conflicto-y-correccion.md"
+  },
+  {
+    "id": "B30C01",
+    "block": 30,
+    "block_title": "Nuevos paradigmas de formación e investigación",
+    "title": "Aprendizaje aumentado y polimatía responsable",
+    "hours": 4,
+    "objective": "Combinar campos sin perder rigor ni autonomía",
+    "path": "curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C01-aprendizaje-aumentado-y-polimatia-responsable.md"
+  },
+  {
+    "id": "B30C02",
+    "block": 30,
+    "block_title": "Nuevos paradigmas de formación e investigación",
+    "title": "Investigación continua y capital intelectual",
+    "hours": 4,
+    "objective": "Construir un sistema personal sostenible de generación de conocimiento",
+    "path": "curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C02-investigacion-continua-y-capital-intelectual.md"
+  },
+  {
+    "id": "B30C03",
+    "block": 30,
+    "block_title": "Nuevos paradigmas de formación e investigación",
+    "title": "Proyecto final: una investigación y una ruta de evolución",
+    "hours": 4,
+    "objective": "Integrar todos los bloques en un expediente verificable",
+    "path": "curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/B30C03-proyecto-final-una-investigacion-y-una-ruta-de-evolucion.md"
+  }
+]

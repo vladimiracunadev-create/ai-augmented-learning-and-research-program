@@ -1,0 +1,15 @@
+# Protocolo de investigación
+- ID, versión, fecha, responsable:
+- Pregunta y alcance:
+- Motivación y revisión de literatura verificable:
+- Hipótesis o preguntas exploratorias:
+- Variables, definiciones operacionales, unidades:
+- Población/datos, criterios de inclusión/exclusión:
+- Ética, permisos, privacidad y licencias:
+- Diseño, comparación, controles, sesgos:
+- Tamaño muestral y justificación, si corresponde:
+- Plan de análisis, métricas, incertidumbre, faltantes:
+- Criterios de éxito, refutación y detención:
+- Entorno, código, versiones y semillas:
+- Revisión y autorización humana:
+- Cambios después de preregistro, fecha y razón:
