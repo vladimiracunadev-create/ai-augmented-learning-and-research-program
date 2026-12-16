@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>Cobertura exige enseñar, practicar y evaluar</title><desc>Matriz de mapeo de seis competencias con estado cubierta, parcial o ausente. Matriz ficticia: 2 cubiertas, 2 parciales, 2 ausentes.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<rect x="30" y="75" width="296" height="48" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="178.0" y="105" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Competencia</text>
+<rect x="330" y="75" width="146" height="48" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="403.0" y="105" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Se enseña</text>
+<rect x="480" y="75" width="146" height="48" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="553.0" y="105" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Se practica</text>
+<rect x="630" y="75" width="146" height="48" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="703.0" y="105" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Se evalúa</text>
+<rect x="780" y="75" width="150" height="48" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="855.0" y="105" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Acción</text>
+<rect x="30" y="131" width="296" height="52" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="178.0" y="163" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">K1 hipótesis refutable</text>
+<rect x="330" y="131" width="146" height="52" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="403.0" y="163" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">sí</text>
+<rect x="480" y="131" width="146" height="52" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="553.0" y="163" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no</text>
+<rect x="630" y="131" width="146" height="52" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="703.0" y="163" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no</text>
+<rect x="780" y="131" width="150" height="52" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="855.0" y="163" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">ampliar</text>
+<rect x="30" y="191" width="296" height="52" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="178.0" y="223" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">K2 evitar fuga de datos</text>
+<rect x="330" y="191" width="146" height="52" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="403.0" y="223" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">sí</text>
+<rect x="480" y="191" width="146" height="52" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="553.0" y="223" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">sí</text>
+<rect x="630" y="191" width="146" height="52" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="703.0" y="223" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">sí</text>
+<rect x="780" y="191" width="150" height="52" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="855.0" y="223" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">reutilizar</text>
+<rect x="30" y="251" width="296" height="52" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="178.0" y="283" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">K3 dimensionar A/B</text>
+<rect x="330" y="251" width="146" height="52" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="403.0" y="283" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">sí</text>
+<rect x="480" y="251" width="146" height="52" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="553.0" y="283" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">sí</text>
+<rect x="630" y="251" width="146" height="52" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="703.0" y="283" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no</text>
+<rect x="780" y="251" width="150" height="52" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="855.0" y="283" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">ampliar</text>
+<rect x="30" y="311" width="296" height="52" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="178.0" y="343" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">K4 validez de encuesta</text>
+<rect x="330" y="311" width="146" height="52" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="403.0" y="343" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no</text>
+<rect x="480" y="311" width="146" height="52" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="553.0" y="343" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no</text>
+<rect x="630" y="311" width="146" height="52" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="703.0" y="343" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no</text>
+<rect x="780" y="311" width="150" height="52" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="855.0" y="343" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">crear</text>
+<rect x="30" y="371" width="296" height="52" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="178.0" y="403" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">K5 análisis reproducible</text>
+<rect x="330" y="371" width="146" height="52" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="403.0" y="403" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">sí</text>
+<rect x="480" y="371" width="146" height="52" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="553.0" y="403" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">sí</text>
+<rect x="630" y="371" width="146" height="52" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="703.0" y="403" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">sí</text>
+<rect x="780" y="371" width="150" height="52" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="855.0" y="403" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">reutilizar</text>
+<rect x="30" y="431" width="296" height="52" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="178.0" y="463" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">K6 revisión ética</text>
+<rect x="330" y="431" width="146" height="52" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="403.0" y="463" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no</text>
+<rect x="480" y="431" width="146" height="52" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="553.0" y="463" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no</text>
+<rect x="630" y="431" width="146" height="52" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="703.0" y="463" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no</text>
+<rect x="780" y="431" width="150" height="52" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="855.0" y="463" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">ampliar</text>
+<text x="480" y="42" font-size="25" text-anchor="middle" font-weight="bold" fill="#1f2937">Cobertura exige enseñar, practicar y evaluar</text>
+<text x="480" y="518" font-size="16" text-anchor="middle" font-weight="normal" fill="#475569">Matriz ficticia: 2 cubiertas, 2 parciales, 2 ausentes.</text>
+</svg>

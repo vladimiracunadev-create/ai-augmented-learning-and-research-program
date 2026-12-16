@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Cinco preguntas a una referencia</title><desc>Escalera de cinco controles: existe, es la que se dice, sostiene la afirmación, tiene localizador y sigue vigente. Un DOI válido cubre solo los dos primeros.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Que el DOI abra es el principio</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Cinco controles en orden. Los dos primeros se automatizan; el tercero exige leer</text>
+<rect x="30" y="95" width="620" height="68" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="340.0" y="123" font-size="18" fill="#1e7a3c" font-weight="bold" text-anchor="middle">1. Existe: el DOI resuelve</text>
+<rect x="85" y="181" width="620" height="68" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="395.0" y="209" font-size="18" fill="#1e7a3c" font-weight="bold" text-anchor="middle">2. Es esa: título y autores coinciden</text>
+<rect x="140" y="267" width="620" height="68" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="450.0" y="295" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">3. Sostiene lo que le atribuyo</text>
+<rect x="195" y="353" width="620" height="68" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="505.0" y="381" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">4. Tiene localizador: página, tabla, sección</text>
+<rect x="250" y="439" width="620" height="68" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="560.0" y="467" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">5. Sigue vigente: sin retractación, con fecha</text>
+<text x="930" y="155" font-size="18" fill="#1e7a3c" font-weight="normal" text-anchor="end">máquina</text>
+<text x="930" y="320" font-size="18" fill="#a32b1d" font-weight="normal" text-anchor="end">persona</text>
+<text x="930" y="480" font-size="18" fill="#8a6100" font-weight="normal" text-anchor="end">ambas</text>
+</svg>

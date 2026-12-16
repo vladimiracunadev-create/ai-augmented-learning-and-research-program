@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>Qué comprueba la CLI y qué no puede comprobar</title><desc>Dos columnas: comprobaciones mecánicas que hace la herramienta y juicios que quedan para una persona.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">Qué comprueba la máquina y qué queda para una persona</text>
+<text x="245" y="88" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">La CLI comprueba</text>
+<text x="715" y="88" font-size="20" fill="#b91c1c" text-anchor="middle" font-weight="bold">La CLI no puede saber</text>
+<rect x="30" y="108" width="430" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="245.0" y="140.9" font-size="17" fill="#0f172a" text-anchor="middle">Los nueve criterios están</text>
+<rect x="500" y="108" width="430" height="54" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="715.0" y="140.9" font-size="17" fill="#0f172a" text-anchor="middle">Si el puntaje es justo</text>
+<line x1="460" y1="135" x2="500" y2="135" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="176" width="430" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="245.0" y="208.9" font-size="17" fill="#0f172a" text-anchor="middle">Cada criterio trae texto</text>
+<rect x="500" y="176" width="430" height="54" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="715.0" y="208.9" font-size="17" fill="#0f172a" text-anchor="middle">Si esa evidencia es auténtica</text>
+<line x1="460" y1="203" x2="500" y2="203" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="244" width="430" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="245.0" y="276.9" font-size="17" fill="#0f172a" text-anchor="middle">La fila tiene localizador</text>
+<rect x="500" y="244" width="430" height="54" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="715.0" y="276.9" font-size="17" fill="#0f172a" text-anchor="middle">Si la página dice eso</text>
+<line x1="460" y1="271" x2="500" y2="271" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="312" width="430" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="245.0" y="344.9" font-size="17" fill="#0f172a" text-anchor="middle">El hash no cambió</text>
+<rect x="500" y="312" width="430" height="54" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="715.0" y="344.9" font-size="17" fill="#0f172a" text-anchor="middle">Si el archivo era correcto</text>
+<line x1="460" y1="339" x2="500" y2="339" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="380" width="430" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="245.0" y="412.9" font-size="17" fill="#0f172a" text-anchor="middle">La casilla tiene referencia</text>
+<rect x="500" y="380" width="430" height="54" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="715.0" y="412.9" font-size="17" fill="#0f172a" text-anchor="middle">Si hubo aprobación ética</text>
+<line x1="460" y1="407" x2="500" y2="407" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="448" width="430" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="245.0" y="480.9" font-size="17" fill="#0f172a" text-anchor="middle">El h-index de una lista</text>
+<rect x="500" y="448" width="430" height="54" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="715.0" y="480.9" font-size="17" fill="#0f172a" text-anchor="middle">Si la persona investiga bien</text>
+<line x1="460" y1="475" x2="500" y2="475" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+</svg>

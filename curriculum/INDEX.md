@@ -1,0 +1,377 @@
+# Índice general de clases
+
+[← README principal](../README.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Glosario](../docs/GLOSARIO.md)
+
+**30 bloques · 127 clases · 460 horas orientativas.** Cada bloque tiene entre 3 y 7 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
+
+## Bloques
+
+| Bloque | Clases | Horas |
+|---|---:|---:|
+| [01 · Fundamentos y cognición](01-fundamentos-y-cognicion/README.md) | 5 | 17 |
+| [02 · Marco de competencias](02-marco-de-competencias/README.md) | 3 | 9 |
+| [03 · Metodologías de aprendizaje](03-metodologias-de-aprendizaje/README.md) | 6 | 21 |
+| [04 · Metodología científica](04-metodologia-cientifica/README.md) | 7 | 25 |
+| [05 · Agentes e IA](05-agentes-e-ia/README.md) | 5 | 17 |
+| [06 · Motor de conocimiento](06-motor-de-conocimiento/README.md) | 4 | 13 |
+| [07 · Laboratorios](07-laboratorios/README.md) | 6 | 21 |
+| [08 · Evaluación](08-evaluacion/README.md) | 4 | 13 |
+| [09 · Independencia cognitiva](09-independencia-cognitiva/README.md) | 3 | 9 |
+| [10 · Trayectorias avanzadas](10-trayectorias-avanzadas/README.md) | 3 | 9 |
+| [11 · Publicación científica](11-publicacion-cientifica/README.md) | 5 | 17 |
+| [12 · Investigación interdisciplinaria](12-investigacion-interdisciplinaria/README.md) | 4 | 13 |
+| [13 · Analítica de aprendizaje](13-analitica-de-aprendizaje/README.md) | 4 | 13 |
+| [14 · Ética, seguridad y gobernanza](14-etica-seguridad-y-gobernanza/README.md) | 5 | 17 |
+| [15 · Integraciones](15-integraciones/README.md) | 3 | 9 |
+| [16 · Validación del programa](16-validacion-del-programa/README.md) | 4 | 13 |
+| [17 · Sistemas y grados académicos internacionales](17-sistemas-y-grados-academicos-internacionales/README.md) | 3 | 12 |
+| [18 · Doctorados superiores y formación posdoctoral](18-doctorados-superiores-y-formacion-posdoctoral/README.md) | 3 | 12 |
+| [19 · Investigación científica independiente](19-investigacion-cientifica-independiente/README.md) | 5 | 20 |
+| [20 · Tipología de artículos, tesis y publicaciones](20-tipologia-de-articulos-tesis-y-publicaciones/README.md) | 6 | 24 |
+| [21 · Ecosistema mundial de publicación científica](21-ecosistema-mundial-de-publicacion-cientifica/README.md) | 4 | 16 |
+| [22 · Identidad, reputación y trayectoria científica](22-identidad-reputacion-y-trayectoria-cientifica/README.md) | 3 | 12 |
+| [23 · Ingeniería de papers asistida por IA](23-ingenieria-de-papers-asistida-por-ia/README.md) | 5 | 20 |
+| [24 · Reconocimiento académico basado en contribuciones](24-reconocimiento-academico-basado-en-contribuciones/README.md) | 3 | 12 |
+| [25 · Métricas bibliométricas, citas e índice h](25-metricas-bibliometricas-citas-e-indice-h/README.md) | 4 | 16 |
+| [26 · Metaciencia y transformación del sistema académico](26-metaciencia-y-transformacion-del-sistema-academico/README.md) | 4 | 16 |
+| [27 · Laboratorio autónomo de producción científica](27-laboratorio-autonomo-de-produccion-cientifica/README.md) | 5 | 20 |
+| [28 · Agentes de investigación, revisión y publicación](28-agentes-de-investigacion-revision-y-publicacion/README.md) | 4 | 16 |
+| [29 · Ética, propiedad intelectual y autoría científica con IA](29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/README.md) | 4 | 16 |
+| [30 · Nuevos paradigmas de formación e investigación](30-nuevos-paradigmas-de-formacion-e-investigacion/README.md) | 3 | 12 |
+
+## 01 · Fundamentos y cognición
+
+[Presentación del bloque](01-fundamentos-y-cognicion/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B01C01 · Epistemología y conocimiento](01-fundamentos-y-cognicion/B01C01-epistemologia-y-conocimiento.md) | Distinguir evidencia, creencia e inferencia | 3 | [Solución](../solutions/B01C01.md) · [Diagrama](../assets/diagramas/clases/B01C01.svg) |
+| [B01C02 · Metacognición y objetivos](01-fundamentos-y-cognicion/B01C02-metacognicion-y-objetivos.md) | Diagnosticar qué sabes y qué ignoras | 3 | [Solución](../solutions/B01C02.md) · [Diagrama](../assets/diagramas/clases/B01C02.svg) |
+| [B01C03 · Pensamiento crítico y creatividad](01-fundamentos-y-cognicion/B01C03-pensamiento-critico-y-creatividad.md) | Proponer y refutar alternativas | 3 | [Solución](../solutions/B01C03.md) · [Diagrama](../assets/diagramas/clases/B01C03.svg) |
+| [B01C04 · Lógica y argumentación](01-fundamentos-y-cognicion/B01C04-logica-y-argumentacion.md) | Reconstruir un argumento y detectar inferencias inválidas | 4 | [Solución](../solutions/B01C04.md) · [Diagrama](../assets/diagramas/clases/B01C04.svg) |
+| [B01C05 · Carga cognitiva y atención](01-fundamentos-y-cognicion/B01C05-carga-cognitiva-y-atencion.md) | Diseñar sesiones de estudio dentro de los límites de la memoria de trabajo | 4 | [Solución](../solutions/B01C05.md) · [Diagrama](../assets/diagramas/clases/B01C05.svg) |
+
+## 02 · Marco de competencias
+
+[Presentación del bloque](02-marco-de-competencias/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B02C01 · Niveles y prerrequisitos](02-marco-de-competencias/B02C01-niveles-y-prerrequisitos.md) | Traducir un objetivo a competencias observables | 3 | [Solución](../solutions/B02C01.md) · [Diagrama](../assets/diagramas/clases/B02C01.svg) |
+| [B02C02 · Reconocimiento de experiencia previa](02-marco-de-competencias/B02C02-reconocimiento-de-experiencia-previa.md) | Evitar repetición sin omitir brechas | 3 | [Solución](../solutions/B02C02.md) · [Diagrama](../assets/diagramas/clases/B02C02.svg) |
+| [B02C03 · Evidencia y niveles avanzados](02-marco-de-competencias/B02C03-evidencia-y-niveles-avanzados.md) | Diferenciar aplicación, integración y aporte original | 3 | [Solución](../solutions/B02C03.md) · [Diagrama](../assets/diagramas/clases/B02C03.svg) |
+
+## 03 · Metodologías de aprendizaje
+
+[Presentación del bloque](03-metodologias-de-aprendizaje/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B03C01 · Recuperación activa y práctica espaciada](03-metodologias-de-aprendizaje/B03C01-recuperacion-activa-y-practica-espaciada.md) | Diseñar pruebas de retención | 3 | [Solución](../solutions/B03C01.md) · [Diagrama](../assets/diagramas/clases/B03C01.svg) |
+| [B03C02 · Tutoría socrática y andamiaje](03-metodologias-de-aprendizaje/B03C02-tutoria-socratica-y-andamiaje.md) | Usar pistas sin delegar la solución | 3 | [Solución](../solutions/B03C02.md) · [Diagrama](../assets/diagramas/clases/B03C02.svg) |
+| [B03C03 · Transferencia e intercalado](03-metodologias-de-aprendizaje/B03C03-transferencia-e-intercalado.md) | Aplicar principios fuera del contexto inicial | 3 | [Solución](../solutions/B03C03.md) · [Diagrama](../assets/diagramas/clases/B03C03.svg) |
+| [B03C04 · Práctica deliberada y retroalimentación](03-metodologias-de-aprendizaje/B03C04-practica-deliberada-y-retroalimentacion.md) | Diseñar ciclos de práctica con criterio y corrección | 4 | [Solución](../solutions/B03C04.md) · [Diagrama](../assets/diagramas/clases/B03C04.svg) |
+| [B03C05 · Ejemplos resueltos y desvanecimiento](03-metodologias-de-aprendizaje/B03C05-ejemplos-resueltos-y-desvanecimiento.md) | Pasar de estudiar soluciones a producirlas | 4 | [Solución](../solutions/B03C05.md) · [Diagrama](../assets/diagramas/clases/B03C05.svg) |
+| [B03C06 · Autoexplicación y enseñar a otros](03-metodologias-de-aprendizaje/B03C06-autoexplicacion-y-ensenar-a-otros.md) | Usar la explicación como prueba de comprensión | 4 | [Solución](../solutions/B03C06.md) · [Diagrama](../assets/diagramas/clases/B03C06.svg) |
+
+## 04 · Metodología científica
+
+[Presentación del bloque](04-metodologia-cientifica/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B04C01 · Preguntas, hipótesis y operacionalización](04-metodologia-cientifica/B04C01-preguntas-hipotesis-y-operacionalizacion.md) | Convertir curiosidad en variables observables | 3 | [Solución](../solutions/B04C01.md) · [Diagrama](../assets/diagramas/clases/B04C01.svg) |
+| [B04C02 · Revisión del estado del arte](04-metodologia-cientifica/B04C02-revision-del-estado-del-arte.md) | Identificar una brecha verificable | 3 | [Solución](../solutions/B04C02.md) · [Diagrama](../assets/diagramas/clases/B04C02.svg) |
+| [B04C03 · Diseño y análisis de investigación](04-metodologia-cientifica/B04C03-diseno-y-analisis-de-investigacion.md) | Elegir métodos coherentes con la pregunta | 3 | [Solución](../solutions/B04C03.md) · [Diagrama](../assets/diagramas/clases/B04C03.svg) |
+| [B04C04 · Validez y amenazas a la inferencia](04-metodologia-cientifica/B04C04-validez-y-amenazas-a-la-inferencia.md) | Anticipar explicaciones rivales antes de recolectar datos | 4 | [Solución](../solutions/B04C04.md) · [Diagrama](../assets/diagramas/clases/B04C04.svg) |
+| [B04C05 · Inferencia causal](04-metodologia-cientifica/B04C05-inferencia-causal.md) | Distinguir asociación, confusión y efecto | 4 | [Solución](../solutions/B04C05.md) · [Diagrama](../assets/diagramas/clases/B04C05.svg) |
+| [B04C06 · Métodos cualitativos y mixtos](04-metodologia-cientifica/B04C06-metodos-cualitativos-y-mixtos.md) | Producir y auditar evidencia cualitativa | 4 | [Solución](../solutions/B04C06.md) · [Diagrama](../assets/diagramas/clases/B04C06.svg) |
+| [B04C07 · Muestreo y potencia](04-metodologia-cientifica/B04C07-muestreo-y-potencia.md) | Justificar a quién se observa y cuántos casos bastan | 4 | [Solución](../solutions/B04C07.md) · [Diagrama](../assets/diagramas/clases/B04C07.svg) |
+
+## 05 · Agentes e IA
+
+[Presentación del bloque](05-agentes-e-ia/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B05C01 · Roles y orquestación humana](05-agentes-e-ia/B05C01-roles-y-orquestacion-humana.md) | Asignar tareas y responsabilidades | 3 | [Solución](../solutions/B05C01.md) · [Diagrama](../assets/diagramas/clases/B05C01.svg) |
+| [B05C02 · Prompts, contexto y trazabilidad](05-agentes-e-ia/B05C02-prompts-contexto-y-trazabilidad.md) | Diseñar entradas verificables | 3 | [Solución](../solutions/B05C02.md) · [Diagrama](../assets/diagramas/clases/B05C02.svg) |
+| [B05C03 · Verificación y colaboración crítica](05-agentes-e-ia/B05C03-verificacion-y-colaboracion-critica.md) | Controlar errores correlacionados | 3 | [Solución](../solutions/B05C03.md) · [Diagrama](../assets/diagramas/clases/B05C03.svg) |
+| [B05C04 · Alucinaciones y citas fabricadas](05-agentes-e-ia/B05C04-alucinaciones-y-citas-fabricadas.md) | Detectar y prevenir contenido inventado por modelos | 4 | [Solución](../solutions/B05C04.md) · [Diagrama](../assets/diagramas/clases/B05C04.svg) |
+| [B05C05 · Evaluar un modelo para tu tarea](05-agentes-e-ia/B05C05-evaluar-un-modelo-para-tu-tarea.md) | Construir una batería propia de casos de prueba | 4 | [Solución](../solutions/B05C05.md) · [Diagrama](../assets/diagramas/clases/B05C05.svg) |
+
+## 06 · Motor de conocimiento
+
+[Presentación del bloque](06-motor-de-conocimiento/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B06C01 · Búsqueda bibliográfica y fuentes](06-motor-de-conocimiento/B06C01-busqueda-bibliografica-y-fuentes.md) | Seleccionar literatura apropiada | 3 | [Solución](../solutions/B06C01.md) · [Diagrama](../assets/diagramas/clases/B06C01.svg) |
+| [B06C02 · RAG y fragmentación](06-motor-de-conocimiento/B06C02-rag-y-fragmentacion.md) | Construir una recuperación trazable | 3 | [Solución](../solutions/B06C02.md) · [Diagrama](../assets/diagramas/clases/B06C02.svg) |
+| [B06C03 · Grafos y gestión de contradicciones](06-motor-de-conocimiento/B06C03-grafos-y-gestion-de-contradicciones.md) | Modelar conceptos y procedencia | 3 | [Solución](../solutions/B06C03.md) · [Diagrama](../assets/diagramas/clases/B06C03.svg) |
+| [B06C04 · Gestión de referencias y notas](06-motor-de-conocimiento/B06C04-gestion-de-referencias-y-notas.md) | Mantener trazable el camino de la fuente al manuscrito | 4 | [Solución](../solutions/B06C04.md) · [Diagrama](../assets/diagramas/clases/B06C04.svg) |
+
+## 07 · Laboratorios
+
+[Presentación del bloque](07-laboratorios/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B07C01 · Entorno reproducible](07-laboratorios/B07C01-entorno-reproducible.md) | Preparar un laboratorio verificable | 3 | [Solución](../solutions/B07C01.md) · [Diagrama](../assets/diagramas/clases/B07C01.svg) |
+| [B07C02 · Estadística descriptiva e incertidumbre](07-laboratorios/B07C02-estadistica-descriptiva-e-incertidumbre.md) | Interpretar variabilidad sin exagerar | 3 | [Solución](../solutions/B07C02.md) · [Diagrama](../assets/diagramas/clases/B07C02.svg) |
+| [B07C03 · Simulación y experimentos controlados](07-laboratorios/B07C03-simulacion-y-experimentos-controlados.md) | Probar mecanismos con escenarios | 3 | [Solución](../solutions/B07C03.md) · [Diagrama](../assets/diagramas/clases/B07C03.svg) |
+| [B07C04 · Limpieza y documentación de datos](07-laboratorios/B07C04-limpieza-y-documentacion-de-datos.md) | Transformar datos sin perder procedencia | 4 | [Solución](../solutions/B07C04.md) · [Diagrama](../assets/diagramas/clases/B07C04.svg) |
+| [B07C05 · Visualización honesta](07-laboratorios/B07C05-visualizacion-honesta.md) | Elegir y auditar gráficos que no induzcan a error | 4 | [Solución](../solutions/B07C05.md) · [Diagrama](../assets/diagramas/clases/B07C05.svg) |
+| [B07C06 · Control de versiones para investigación](07-laboratorios/B07C06-control-de-versiones-para-investigacion.md) | Usar Git para reconstruir cualquier resultado | 4 | [Solución](../solutions/B07C06.md) · [Diagrama](../assets/diagramas/clases/B07C06.svg) |
+
+## 08 · Evaluación
+
+[Presentación del bloque](08-evaluacion/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B08C01 · Rúbricas y anclajes](08-evaluacion/B08C01-rubricas-y-anclajes.md) | Calificar evidencias de manera explícita | 3 | [Solución](../solutions/B08C01.md) · [Diagrama](../assets/diagramas/clases/B08C01.svg) |
+| [B08C02 · Defensa oral y revisión](08-evaluacion/B08C02-defensa-oral-y-revision.md) | Comprobar comprensión auténtica | 3 | [Solución](../solutions/B08C02.md) · [Diagrama](../assets/diagramas/clases/B08C02.svg) |
+| [B08C03 · Validez y confiabilidad](08-evaluacion/B08C03-validez-y-confiabilidad.md) | Distinguir puntuación de competencia | 3 | [Solución](../solutions/B08C03.md) · [Diagrama](../assets/diagramas/clases/B08C03.svg) |
+| [B08C04 · Calibración entre evaluadores](08-evaluacion/B08C04-calibracion-entre-evaluadores.md) | Medir y mejorar el acuerdo entre quienes califican | 4 | [Solución](../solutions/B08C04.md) · [Diagrama](../assets/diagramas/clases/B08C04.svg) |
+
+## 09 · Independencia cognitiva
+
+[Presentación del bloque](09-independencia-cognitiva/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B09C01 · Auditoría de dependencia](09-independencia-cognitiva/B09C01-auditoria-de-dependencia.md) | Medir diferencias con y sin IA | 3 | [Solución](../solutions/B09C01.md) · [Diagrama](../assets/diagramas/clases/B09C01.svg) |
+| [B09C02 · Retención y reconstrucción](09-independencia-cognitiva/B09C02-retencion-y-reconstruccion.md) | Verificar aprendizaje durable | 3 | [Solución](../solutions/B09C02.md) · [Diagrama](../assets/diagramas/clases/B09C02.svg) |
+| [B09C03 · Agencia humana y límites de ayuda](09-independencia-cognitiva/B09C03-agencia-humana-y-limites-de-ayuda.md) | Decidir cuándo, cómo y por qué usar IA | 3 | [Solución](../solutions/B09C03.md) · [Diagrama](../assets/diagramas/clases/B09C03.svg) |
+
+## 10 · Trayectorias avanzadas
+
+[Presentación del bloque](10-trayectorias-avanzadas/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B10C01 · Proyecto integrador tipo magíster](10-trayectorias-avanzadas/B10C01-proyecto-integrador-tipo-magister.md) | Resolver un problema de complejidad avanzada | 3 | [Solución](../solutions/B10C01.md) · [Diagrama](../assets/diagramas/clases/B10C01.svg) |
+| [B10C02 · Contribución de investigación doctoral](10-trayectorias-avanzadas/B10C02-contribucion-de-investigacion-doctoral.md) | Formular y evaluar una aportación original | 3 | [Solución](../solutions/B10C02.md) · [Diagrama](../assets/diagramas/clases/B10C02.svg) |
+| [B10C03 · Programa posdoctoral orientativo](10-trayectorias-avanzadas/B10C03-programa-posdoctoral-orientativo.md) | Construir una línea acumulativa | 3 | [Solución](../solutions/B10C03.md) · [Diagrama](../assets/diagramas/clases/B10C03.svg) |
+
+## 11 · Publicación científica
+
+[Presentación del bloque](11-publicacion-cientifica/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B11C01 · Escritura científica](11-publicacion-cientifica/B11C01-escritura-cientifica.md) | Comunicar método, resultado y límites | 3 | [Solución](../solutions/B11C01.md) · [Diagrama](../assets/diagramas/clases/B11C01.svg) |
+| [B11C02 · Replicación y artefactos abiertos](11-publicacion-cientifica/B11C02-replicacion-y-artefactos-abiertos.md) | Preparar una publicación reproducible | 3 | [Solución](../solutions/B11C02.md) · [Diagrama](../assets/diagramas/clases/B11C02.svg) |
+| [B11C03 · Revisión por pares y respuesta](11-publicacion-cientifica/B11C03-revision-por-pares-y-respuesta.md) | Incorporar críticas sin ocultar errores | 3 | [Solución](../solutions/B11C03.md) · [Diagrama](../assets/diagramas/clases/B11C03.svg) |
+| [B11C04 · Figuras y tablas científicas](11-publicacion-cientifica/B11C04-figuras-y-tablas-cientificas.md) | Componer figuras y tablas que se sostengan sin el texto | 4 | [Solución](../solutions/B11C04.md) · [Diagrama](../assets/diagramas/clases/B11C04.svg) |
+| [B11C05 · Resultados nulos y negativos](11-publicacion-cientifica/B11C05-resultados-nulos-y-negativos.md) | Informar lo que no funcionó con el mismo rigor | 4 | [Solución](../solutions/B11C05.md) · [Diagrama](../assets/diagramas/clases/B11C05.svg) |
+
+## 12 · Investigación interdisciplinaria
+
+[Presentación del bloque](12-investigacion-interdisciplinaria/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B12C01 · Pensamiento sistémico](12-investigacion-interdisciplinaria/B12C01-pensamiento-sistemico.md) | Identificar interacciones, demoras y retroalimentación | 3 | [Solución](../solutions/B12C01.md) · [Diagrama](../assets/diagramas/clases/B12C01.svg) |
+| [B12C02 · Traducción entre disciplinas](12-investigacion-interdisciplinaria/B12C02-traduccion-entre-disciplinas.md) | Transferir modelos sin forzar equivalencias | 3 | [Solución](../solutions/B12C02.md) · [Diagrama](../assets/diagramas/clases/B12C02.svg) |
+| [B12C03 · Proyecto con equipos mixtos](12-investigacion-interdisciplinaria/B12C03-proyecto-con-equipos-mixtos.md) | Coordinar saberes y responsabilidades | 3 | [Solución](../solutions/B12C03.md) · [Diagrama](../assets/diagramas/clases/B12C03.svg) |
+| [B12C04 · Síntesis de evidencia entre disciplinas](12-investigacion-interdisciplinaria/B12C04-sintesis-de-evidencia-entre-disciplinas.md) | Integrar hallazgos producidos con estándares distintos | 4 | [Solución](../solutions/B12C04.md) · [Diagrama](../assets/diagramas/clases/B12C04.svg) |
+
+## 13 · Analítica de aprendizaje
+
+[Presentación del bloque](13-analitica-de-aprendizaje/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B13C01 · Métricas de progreso](13-analitica-de-aprendizaje/B13C01-metricas-de-progreso.md) | Medir dominio, tiempo y transferencia | 3 | [Solución](../solutions/B13C01.md) · [Diagrama](../assets/diagramas/clases/B13C01.svg) |
+| [B13C02 · Diseño comparativo de intervención](13-analitica-de-aprendizaje/B13C02-diseno-comparativo-de-intervencion.md) | Comparar modalidades de enseñanza | 3 | [Solución](../solutions/B13C02.md) · [Diagrama](../assets/diagramas/clases/B13C02.svg) |
+| [B13C03 · Interpretación y mejora continua](13-analitica-de-aprendizaje/B13C03-interpretacion-y-mejora-continua.md) | Tomar decisiones a partir de resultados limitados | 3 | [Solución](../solutions/B13C03.md) · [Diagrama](../assets/diagramas/clases/B13C03.svg) |
+| [B13C04 · Datos faltantes y abandono](13-analitica-de-aprendizaje/B13C04-datos-faltantes-y-abandono.md) | Analizar quién deja de aparecer y qué sesgo introduce | 4 | [Solución](../solutions/B13C04.md) · [Diagrama](../assets/diagramas/clases/B13C04.svg) |
+
+## 14 · Ética, seguridad y gobernanza
+
+[Presentación del bloque](14-etica-seguridad-y-gobernanza/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B14C01 · Integridad, autoría y datos](14-etica-seguridad-y-gobernanza/B14C01-integridad-autoria-y-datos.md) | Prevenir fabricación y plagio | 3 | [Solución](../solutions/B14C01.md) · [Diagrama](../assets/diagramas/clases/B14C01.svg) |
+| [B14C02 · Privacidad, permisos y seguridad](14-etica-seguridad-y-gobernanza/B14C02-privacidad-permisos-y-seguridad.md) | Reducir exposición de datos y contenido no confiable | 3 | [Solución](../solutions/B14C02.md) · [Diagrama](../assets/diagramas/clases/B14C02.svg) |
+| [B14C03 · Inclusión, acceso y costos](14-etica-seguridad-y-gobernanza/B14C03-inclusion-acceso-y-costos.md) | Adaptar el programa a condiciones diversas | 3 | [Solución](../solutions/B14C03.md) · [Diagrama](../assets/diagramas/clases/B14C03.svg) |
+| [B14C04 · Investigación con participantes](14-etica-seguridad-y-gobernanza/B14C04-investigacion-con-participantes.md) | Preparar consentimiento, riesgos y revisión ética | 4 | [Solución](../solutions/B14C04.md) · [Diagrama](../assets/diagramas/clases/B14C04.svg) |
+| [B14C05 · Inyección de instrucciones en flujos de investigación](14-etica-seguridad-y-gobernanza/B14C05-inyeccion-de-instrucciones.md) | Defender un flujo con IA frente a documentos hostiles | 4 | [Solución](../solutions/B14C05.md) · [Diagrama](../assets/diagramas/clases/B14C05.svg) |
+
+## 15 · Integraciones
+
+[Presentación del bloque](15-integraciones/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B15C01 · Auditoría curricular no destructiva](15-integraciones/B15C01-auditoria-curricular-no-destructiva.md) | Conectar programas existentes sin duplicar contenido | 3 | [Solución](../solutions/B15C01.md) · [Diagrama](../assets/diagramas/clases/B15C01.svg) |
+| [B15C02 · Interoperabilidad y versionado](15-integraciones/B15C02-interoperabilidad-y-versionado.md) | Compartir evidencia con identificadores estables | 3 | [Solución](../solutions/B15C02.md) · [Diagrama](../assets/diagramas/clases/B15C02.svg) |
+| [B15C03 · Integración de agentes y laboratorios](15-integraciones/B15C03-integracion-de-agentes-y-laboratorios.md) | Extender herramientas por adaptadores | 3 | [Solución](../solutions/B15C03.md) · [Diagrama](../assets/diagramas/clases/B15C03.svg) |
+
+## 16 · Validación del programa
+
+[Presentación del bloque](16-validacion-del-programa/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B16C01 · Piloto y verificación de instrumentos](16-validacion-del-programa/B16C01-piloto-y-verificacion-de-instrumentos.md) | Probar antes de afirmar eficacia | 3 | [Solución](../solutions/B16C01.md) · [Diagrama](../assets/diagramas/clases/B16C01.svg) |
+| [B16C02 · Preregistro y replicación](16-validacion-del-programa/B16C02-preregistro-y-replicacion.md) | Reducir flexibilidad retrospectiva | 3 | [Solución](../solutions/B16C02.md) · [Diagrama](../assets/diagramas/clases/B16C02.svg) |
+| [B16C03 · Auditoría final y evolución](16-validacion-del-programa/B16C03-auditoria-final-y-evolucion.md) | Evaluar el sistema como un todo | 3 | [Solución](../solutions/B16C03.md) · [Diagrama](../assets/diagramas/clases/B16C03.svg) |
+| [B16C04 · Medir si el programa enseña](16-validacion-del-programa/B16C04-medir-si-el-programa-ensena.md) | Diseñar la evaluación del propio programa | 4 | [Solución](../solutions/B16C04.md) · [Diagrama](../assets/diagramas/clases/B16C04.svg) |
+
+## 17 · Sistemas y grados académicos internacionales
+
+[Presentación del bloque](17-sistemas-y-grados-academicos-internacionales/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B17C01 · Sistema chileno y títulos](17-sistemas-y-grados-academicos-internacionales/B17C01-sistema-chileno-y-titulos.md) | Distinguir grado académico, título profesional, postítulo y diploma | 4 | [Solución](../solutions/B17C01.md) · [Diagrama](../assets/diagramas/clases/B17C01.svg) |
+| [B17C02 · Marcos internacionales y equivalencias](17-sistemas-y-grados-academicos-internacionales/B17C02-marcos-internacionales-y-equivalencias.md) | Interpretar Bachelor, Master, PhD y marcos de cualificaciones | 4 | [Solución](../solutions/B17C02.md) · [Diagrama](../assets/diagramas/clases/B17C02.svg) |
+| [B17C03 · Variedades de magíster y doctorado](17-sistemas-y-grados-academicos-internacionales/B17C03-variedades-de-magister-y-doctorado.md) | Clasificar grados por propósito y sistema | 4 | [Solución](../solutions/B17C03.md) · [Diagrama](../assets/diagramas/clases/B17C03.svg) |
+
+## 18 · Doctorados superiores y formación posdoctoral
+
+[Presentación del bloque](18-doctorados-superiores-y-formacion-posdoctoral/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B18C01 · Posdoctorado y carrera académica](18-doctorados-superiores-y-formacion-posdoctoral/B18C01-posdoctorado-y-carrera-academica.md) | Distinguir grados, puestos y reconocimientos | 4 | [Solución](../solutions/B18C01.md) · [Diagrama](../assets/diagramas/clases/B18C01.svg) |
+| [B18C02 · Habilitación y Higher Doctorate](18-doctorados-superiores-y-formacion-posdoctoral/B18C02-habilitacion-y-higher-doctorate.md) | Interpretar cualificaciones superiores sin extrapolarlas | 4 | [Solución](../solutions/B18C02.md) · [Diagrama](../assets/diagramas/clases/B18C02.svg) |
+| [B18C03 · Doctorado por publicaciones y portafolio](18-doctorados-superiores-y-formacion-posdoctoral/B18C03-doctorado-por-publicaciones-y-portafolio.md) | Diferenciar evaluación por publicaciones y autoacreditación | 4 | [Solución](../solutions/B18C03.md) · [Diagrama](../assets/diagramas/clases/B18C03.svg) |
+
+## 19 · Investigación científica independiente
+
+[Presentación del bloque](19-investigacion-cientifica-independiente/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B19C01 · Carrera sin afiliación universitaria](19-investigacion-cientifica-independiente/B19C01-carrera-sin-afiliacion-universitaria.md) | Organizar un proyecto de investigador independiente responsable | 4 | [Solución](../solutions/B19C01.md) · [Diagrama](../assets/diagramas/clases/B19C01.svg) |
+| [B19C02 · Recursos, tiempo y costo de investigación](19-investigacion-cientifica-independiente/B19C02-recursos-tiempo-y-costo-de-investigacion.md) | Presupuestar tokens, cómputo, fuentes y revisión | 4 | [Solución](../solutions/B19C02.md) · [Diagrama](../assets/diagramas/clases/B19C02.svg) |
+| [B19C03 · Redes, mentores y laboratorios abiertos](19-investigacion-cientifica-independiente/B19C03-redes-mentores-y-laboratorios-abiertos.md) | Construir una colaboración verificable y sostenible | 4 | [Solución](../solutions/B19C03.md) · [Diagrama](../assets/diagramas/clases/B19C03.svg) |
+| [B19C04 · Financiamiento y postulaciones](19-investigacion-cientifica-independiente/B19C04-financiamiento-y-postulaciones.md) | Preparar una solicitud de fondos verificable | 4 | [Solución](../solutions/B19C04.md) · [Diagrama](../assets/diagramas/clases/B19C04.svg) |
+| [B19C05 · Ciencia ciudadana y comunidades](19-investigacion-cientifica-independiente/B19C05-ciencia-ciudadana-y-comunidades.md) | Investigar con comunidades sin extraerles valor | 4 | [Solución](../solutions/B19C05.md) · [Diagrama](../assets/diagramas/clases/B19C05.svg) |
+
+## 20 · Tipología de artículos, tesis y publicaciones
+
+[Presentación del bloque](20-tipologia-de-articulos-tesis-y-publicaciones/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B20C01 · Ensayos, memorias, tesinas y tesis](20-tipologia-de-articulos-tesis-y-publicaciones/B20C01-ensayos-memorias-tesinas-y-tesis.md) | Seleccionar el documento apropiado para un objetivo educativo | 4 | [Solución](../solutions/B20C01.md) · [Diagrama](../assets/diagramas/clases/B20C01.svg) |
+| [B20C02 · Papers empíricos, teóricos y de revisión](20-tipologia-de-articulos-tesis-y-publicaciones/B20C02-papers-empiricos-teoricos-y-de-revision.md) | Diferenciar métodos y estructura de artículos | 4 | [Solución](../solutions/B20C02.md) · [Diagrama](../assets/diagramas/clases/B20C02.svg) |
+| [B20C03 · Preprints, informes, datos y software](20-tipologia-de-articulos-tesis-y-publicaciones/B20C03-preprints-informes-datos-y-software.md) | Elegir productos científicos complementarios | 4 | [Solución](../solutions/B20C03.md) · [Diagrama](../assets/diagramas/clases/B20C03.svg) |
+| [B20C04 · Revisión sistemática paso a paso](20-tipologia-de-articulos-tesis-y-publicaciones/B20C04-revision-sistematica-paso-a-paso.md) | Ejecutar y reportar una búsqueda reproducible | 4 | [Solución](../solutions/B20C04.md) · [Diagrama](../assets/diagramas/clases/B20C04.svg) |
+| [B20C05 · Metaanálisis](20-tipologia-de-articulos-tesis-y-publicaciones/B20C05-metanalisis.md) | Combinar estimaciones y leer su heterogeneidad | 4 | [Solución](../solutions/B20C05.md) · [Diagrama](../assets/diagramas/clases/B20C05.svg) |
+| [B20C06 · Protocolos y registered reports](20-tipologia-de-articulos-tesis-y-publicaciones/B20C06-protocolos-y-registered-reports.md) | Comprometer el método antes de conocer el resultado | 4 | [Solución](../solutions/B20C06.md) · [Diagrama](../assets/diagramas/clases/B20C06.svg) |
+
+## 21 · Ecosistema mundial de publicación científica
+
+[Presentación del bloque](21-ecosistema-mundial-de-publicacion-cientifica/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B21C01 · Preprint servers y requisitos](21-ecosistema-mundial-de-publicacion-cientifica/B21C01-preprint-servers-y-requisitos.md) | Identificar requisitos de difusión sin confundir moderación y arbitraje | 4 | [Solución](../solutions/B21C01.md) · [Diagrama](../assets/diagramas/clases/B21C01.svg) |
+| [B21C02 · Revistas, editoriales, congresos e índices](21-ecosistema-mundial-de-publicacion-cientifica/B21C02-revistas-editoriales-congresos-e-indices.md) | Evaluar un canal de publicación y detectar prácticas engañosas | 4 | [Solución](../solutions/B21C02.md) · [Diagrama](../assets/diagramas/clases/B21C02.svg) |
+| [B21C03 · Archivos, buscadores e infraestructura](21-ecosistema-mundial-de-publicacion-cientifica/B21C03-archivos-buscadores-e-infraestructura.md) | Relacionar arXiv, Zenodo, HAL, SciELO y buscadores | 4 | [Solución](../solutions/B21C03.md) · [Diagrama](../assets/diagramas/clases/B21C03.svg) |
+| [B21C04 · Revistas y congresos depredadores](21-ecosistema-mundial-de-publicacion-cientifica/B21C04-revistas-y-congresos-depredadores.md) | Evaluar un canal antes de enviar o pagar | 4 | [Solución](../solutions/B21C04.md) · [Diagrama](../assets/diagramas/clases/B21C04.svg) |
+
+## 22 · Identidad, reputación y trayectoria científica
+
+[Presentación del bloque](22-identidad-reputacion-y-trayectoria-cientifica/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B22C01 · ORCID, DOI y afiliación](22-identidad-reputacion-y-trayectoria-cientifica/B22C01-orcid-doi-y-afiliacion.md) | Construir identidad científica sin afirmar credenciales falsas | 4 | [Solución](../solutions/B22C01.md) · [Diagrama](../assets/diagramas/clases/B22C01.svg) |
+| [B22C02 · Portafolio, contribuciones y trayectoria](22-identidad-reputacion-y-trayectoria-cientifica/B22C02-portafolio-contribuciones-y-trayectoria.md) | Documentar resultados rastreables y evolución | 4 | [Solución](../solutions/B22C02.md) · [Diagrama](../assets/diagramas/clases/B22C02.svg) |
+| [B22C03 · Ciencia como trayectoria acumulativa](22-identidad-reputacion-y-trayectoria-cientifica/B22C03-ciencia-como-trayectoria-acumulativa.md) | Construir líneas sostenibles y comunicación profesional | 4 | [Solución](../solutions/B22C03.md) · [Diagrama](../assets/diagramas/clases/B22C03.svg) |
+
+## 23 · Ingeniería de papers asistida por IA
+
+[Presentación del bloque](23-ingenieria-de-papers-asistida-por-ia/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B23C01 · Arquitectura del manuscrito e IMRaD](23-ingenieria-de-papers-asistida-por-ia/B23C01-arquitectura-del-manuscrito-e-imrad.md) | Redactar un texto científico a partir de evidencias | 4 | [Solución](../solutions/B23C01.md) · [Diagrama](../assets/diagramas/clases/B23C01.svg) |
+| [B23C02 · LaTeX, Markdown, Word y referencias](23-ingenieria-de-papers-asistida-por-ia/B23C02-latex-markdown-word-y-referencias.md) | Crear manuscritos y citas reproducibles | 4 | [Solución](../solutions/B23C02.md) · [Diagrama](../assets/diagramas/clases/B23C02.svg) |
+| [B23C03 · Revisión editorial, defensa y respuesta a pares](23-ingenieria-de-papers-asistida-por-ia/B23C03-revision-editorial-defensa-y-respuesta-a-pares.md) | Corregir manuscritos sin esconder resultados negativos | 4 | [Solución](../solutions/B23C03.md) · [Diagrama](../assets/diagramas/clases/B23C03.svg) |
+| [B23C04 · Título, resumen y palabras clave](23-ingenieria-de-papers-asistida-por-ia/B23C04-titulo-resumen-y-palabras-clave.md) | Hacer encontrable un trabajo sin exagerarlo | 4 | [Solución](../solutions/B23C04.md) · [Diagrama](../assets/diagramas/clases/B23C04.svg) |
+| [B23C05 · Preparar un envío editorial](23-ingenieria-de-papers-asistida-por-ia/B23C05-preparar-un-envio-editorial.md) | Armar carta, declaraciones y paquete de envío | 4 | [Solución](../solutions/B23C05.md) · [Diagrama](../assets/diagramas/clases/B23C05.svg) |
+
+## 24 · Reconocimiento académico basado en contribuciones
+
+[Presentación del bloque](24-reconocimiento-academico-basado-en-contribuciones/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B24C01 · Credenciales, microcredenciales y evidencia](24-reconocimiento-academico-basado-en-contribuciones/B24C01-credenciales-microcredenciales-y-evidencia.md) | Comparar reconocimiento formal y evaluación de capacidades | 4 | [Solución](../solutions/B24C01.md) · [Diagrama](../assets/diagramas/clases/B24C01.svg) |
+| [B24C02 · Evaluación por resultados y defensas](24-reconocimiento-academico-basado-en-contribuciones/B24C02-evaluacion-por-resultados-y-defensas.md) | Establecer criterios de dominio sin depender de años cumplidos | 4 | [Solución](../solutions/B24C02.md) · [Diagrama](../assets/diagramas/clases/B24C02.svg) |
+| [B24C03 · Escala alternativa de aportes científicos](24-reconocimiento-academico-basado-en-contribuciones/B24C03-escala-alternativa-de-aportes-cientificos.md) | Proponer niveles internos de madurez sin crear títulos ficticios | 4 | [Solución](../solutions/B24C03.md) · [Diagrama](../assets/diagramas/clases/B24C03.svg) |
+
+## 25 · Métricas bibliométricas, citas e índice h
+
+[Presentación del bloque](25-metricas-bibliometricas-citas-e-indice-h/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B25C01 · Citas, índice h y métricas básicas](25-metricas-bibliometricas-citas-e-indice-h/B25C01-citas-indice-h-y-metricas-basicas.md) | Calcular indicadores sin confundirlos con calidad | 4 | [Solución](../solutions/B25C01.md) · [Diagrama](../assets/diagramas/clases/B25C01.svg) |
+| [B25C02 · Evaluación responsable y métricas editoriales](25-metricas-bibliometricas-citas-e-indice-h/B25C02-evaluacion-responsable-y-metricas-editoriales.md) | Entender impacto, citación, altmetrics y límites | 4 | [Solución](../solutions/B25C02.md) · [Diagrama](../assets/diagramas/clases/B25C02.svg) |
+| [B25C03 · Bibliometría, redes y sesgos](25-metricas-bibliometricas-citas-e-indice-h/B25C03-bibliometria-redes-y-sesgos.md) | Analizar datos académicos sin inferir más de lo que permiten | 4 | [Solución](../solutions/B25C03.md) · [Diagrama](../assets/diagramas/clases/B25C03.svg) |
+| [B25C04 · Manipulación de métricas](25-metricas-bibliometricas-citas-e-indice-h/B25C04-manipulacion-de-metricas.md) | Reconocer cómo se inflan citas e indicadores | 4 | [Solución](../solutions/B25C04.md) · [Diagrama](../assets/diagramas/clases/B25C04.svg) |
+
+## 26 · Metaciencia y transformación del sistema académico
+
+[Presentación del bloque](26-metaciencia-y-transformacion-del-sistema-academico/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B26C01 · Estudio de la ciencia y reproducibilidad](26-metaciencia-y-transformacion-del-sistema-academico/B26C01-estudio-de-la-ciencia-y-reproducibilidad.md) | Analizar científicamente la producción de ciencia | 4 | [Solución](../solutions/B26C01.md) · [Diagrama](../assets/diagramas/clases/B26C01.svg) |
+| [B26C02 · Disrupción, acceso y nuevas barreras](26-metaciencia-y-transformacion-del-sistema-academico/B26C02-disrupcion-acceso-y-nuevas-barreras.md) | Analizar qué tiempos reduce la IA y cuáles permanecen | 4 | [Solución](../solutions/B26C02.md) · [Diagrama](../assets/diagramas/clases/B26C02.svg) |
+| [B26C03 · Escenarios de evolución del doctorado](26-metaciencia-y-transformacion-del-sistema-academico/B26C03-escenarios-de-evolucion-del-doctorado.md) | Modelar futuros plausibles sin presentar predicciones como hechos | 4 | [Solución](../solutions/B26C03.md) · [Diagrama](../assets/diagramas/clases/B26C03.svg) |
+| [B26C04 · Prácticas cuestionables de investigación](26-metaciencia-y-transformacion-del-sistema-academico/B26C04-practicas-cuestionables-de-investigacion.md) | Identificar p-hacking, HARKing y flexibilidad analítica | 4 | [Solución](../solutions/B26C04.md) · [Diagrama](../assets/diagramas/clases/B26C04.svg) |
+
+## 27 · Laboratorio autónomo de producción científica
+
+[Presentación del bloque](27-laboratorio-autonomo-de-produccion-cientifica/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B27C01 · Protocolo, datos y análisis reproducible](27-laboratorio-autonomo-de-produccion-cientifica/B27C01-protocolo-datos-y-analisis-reproducible.md) | Ejecutar una investigación computacional trazable | 4 | [Solución](../solutions/B27C01.md) · [Diagrama](../assets/diagramas/clases/B27C01.svg) |
+| [B27C02 · Laboratorio de citas y fuentes verificables](27-laboratorio-autonomo-de-produccion-cientifica/B27C02-laboratorio-de-citas-y-fuentes-verificables.md) | Prevenir referencias inventadas y afirmaciones sin respaldo | 4 | [Solución](../solutions/B27C02.md) · [Diagrama](../assets/diagramas/clases/B27C02.svg) |
+| [B27C03 · Empaquetado y depósito preparado](27-laboratorio-autonomo-de-produccion-cientifica/B27C03-empaquetado-y-deposito-preparado.md) | Crear un paquete científico listo para revisión humana | 4 | [Solución](../solutions/B27C03.md) · [Diagrama](../assets/diagramas/clases/B27C03.svg) |
+| [B27C04 · Notebooks y pipelines reproducibles](27-laboratorio-autonomo-de-produccion-cientifica/B27C04-notebooks-y-pipelines-reproducibles.md) | Pasar de la exploración a un análisis que corre de cero | 4 | [Solución](../solutions/B27C04.md) · [Diagrama](../assets/diagramas/clases/B27C04.svg) |
+| [B27C05 · Replicar un paper ajeno](27-laboratorio-autonomo-de-produccion-cientifica/B27C05-replicar-un-paper-ajeno.md) | Planificar, ejecutar e informar una replicación | 4 | [Solución](../solutions/B27C05.md) · [Diagrama](../assets/diagramas/clases/B27C05.svg) |
+
+## 28 · Agentes de investigación, revisión y publicación
+
+[Presentación del bloque](28-agentes-de-investigacion-revision-y-publicacion/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B28C01 · Orquestación multiagente y contratos](28-agentes-de-investigacion-revision-y-publicacion/B28C01-orquestacion-multiagente-y-contratos.md) | Dividir un proceso de investigación sin delegar responsabilidad | 4 | [Solución](../solutions/B28C01.md) · [Diagrama](../assets/diagramas/clases/B28C01.svg) |
+| [B28C02 · Agentes revisores y adversariales](28-agentes-de-investigacion-revision-y-publicacion/B28C02-agentes-revisores-y-adversariales.md) | Evaluar métodos, estadísticas, fuentes y reproducibilidad | 4 | [Solución](../solutions/B28C02.md) · [Diagrama](../assets/diagramas/clases/B28C02.svg) |
+| [B28C03 · Seguridad y publicación supervisada](28-agentes-de-investigacion-revision-y-publicacion/B28C03-seguridad-y-publicacion-supervisada.md) | Impedir que agentes suban datos o publiquen sin permiso | 4 | [Solución](../solutions/B28C03.md) · [Diagrama](../assets/diagramas/clases/B28C03.svg) |
+| [B28C04 · Evaluación de agentes de investigación](28-agentes-de-investigacion-revision-y-publicacion/B28C04-evaluacion-de-agentes-de-investigacion.md) | Medir si un agente hace bien lo que dice hacer | 4 | [Solución](../solutions/B28C04.md) · [Diagrama](../assets/diagramas/clases/B28C04.svg) |
+
+## 29 · Ética, propiedad intelectual y autoría científica con IA
+
+[Presentación del bloque](29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B29C01 · Autoría y roles de contribución](29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C01-autoria-y-roles-de-contribucion.md) | Declarar responsabilidades humanas de una investigación | 4 | [Solución](../solutions/B29C01.md) · [Diagrama](../assets/diagramas/clases/B29C01.svg) |
+| [B29C02 · Licencias, derechos, privacidad y permisos](29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C02-licencias-derechos-privacidad-y-permisos.md) | Compartir contenido respetando derechos y restricciones | 4 | [Solución](../solutions/B29C02.md) · [Diagrama](../assets/diagramas/clases/B29C02.svg) |
+| [B29C03 · Fraude científico, conflicto y corrección](29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C03-fraude-cientifico-conflicto-y-correccion.md) | Reconocer fabricación, falsificación, plagio y sesgos | 4 | [Solución](../solutions/B29C03.md) · [Diagrama](../assets/diagramas/clases/B29C03.svg) |
+| [B29C04 · Retractaciones y corrección del registro](29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/B29C04-retractaciones-y-correccion-del-registro.md) | Actuar cuando un resultado publicado está mal | 4 | [Solución](../solutions/B29C04.md) · [Diagrama](../assets/diagramas/clases/B29C04.svg) |
+
+## 30 · Nuevos paradigmas de formación e investigación
+
+[Presentación del bloque](30-nuevos-paradigmas-de-formacion-e-investigacion/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B30C01 · Aprendizaje aumentado y polimatía responsable](30-nuevos-paradigmas-de-formacion-e-investigacion/B30C01-aprendizaje-aumentado-y-polimatia-responsable.md) | Combinar campos sin perder rigor ni autonomía | 4 | [Solución](../solutions/B30C01.md) · [Diagrama](../assets/diagramas/clases/B30C01.svg) |
+| [B30C02 · Investigación continua y capital intelectual](30-nuevos-paradigmas-de-formacion-e-investigacion/B30C02-investigacion-continua-y-capital-intelectual.md) | Construir un sistema personal sostenible de generación de conocimiento | 4 | [Solución](../solutions/B30C02.md) · [Diagrama](../assets/diagramas/clases/B30C02.svg) |
+| [B30C03 · Proyecto final: una investigación y una ruta de evolución](30-nuevos-paradigmas-de-formacion-e-investigacion/B30C03-proyecto-final-una-investigacion-y-una-ruta-de-evolucion.md) | Integrar todos los bloques en un expediente verificable | 4 | [Solución](../solutions/B30C03.md) · [Diagrama](../assets/diagramas/clases/B30C03.svg) |

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>De la pregunta a la conclusión</title><desc>Cadena de términos: constructo, operacionalización, medición, dato, análisis, inferencia y conclusión, con el riesgo característico de cada enlace.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">Dónde vive cada término</text>
+<rect x="60" y="65" width="330" height="66" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="225.0" y="92.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Constructo</text>
+<text x="225.0" y="115.0" font-size="17" fill="#0f172a" text-anchor="middle">«retención»</text>
+<line x1="225" y1="131" x2="225" y2="159" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="520" y="117" width="380" height="56" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="710.0" y="150.9" font-size="17" fill="#0f172a" text-anchor="middle">Riesgo: validez de constructo</text>
+<line x1="225" y1="145" x2="520" y2="145" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="60" y="159" width="330" height="66" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="225.0" y="186.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Operacionalización</text>
+<text x="225.0" y="209.0" font-size="17" fill="#0f172a" text-anchor="middle">% a los 30 días</text>
+<line x1="225" y1="225" x2="225" y2="253" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="520" y="211" width="380" height="56" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="710.0" y="244.9" font-size="17" fill="#0f172a" text-anchor="middle">Riesgo: error de medición</text>
+<line x1="225" y1="239" x2="520" y2="239" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="60" y="253" width="330" height="66" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="225.0" y="280.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Dato</text>
+<text x="225.0" y="303.0" font-size="17" fill="#0f172a" text-anchor="middle">14 de 20</text>
+<line x1="225" y1="319" x2="225" y2="347" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="520" y="305" width="380" height="56" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="710.0" y="338.9" font-size="17" fill="#0f172a" text-anchor="middle">Riesgo: error de muestreo</text>
+<line x1="225" y1="333" x2="520" y2="333" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="60" y="347" width="330" height="66" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="225.0" y="374.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Estimación</text>
+<text x="225.0" y="397.0" font-size="17" fill="#0f172a" text-anchor="middle">70 %</text>
+<line x1="225" y1="413" x2="225" y2="441" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="520" y="399" width="380" height="56" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="710.0" y="432.9" font-size="17" fill="#0f172a" text-anchor="middle">Riesgo: confusión</text>
+<line x1="225" y1="427" x2="520" y2="427" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="60" y="441" width="330" height="66" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="225.0" y="468.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Inferencia</text>
+<text x="225.0" y="491.0" font-size="17" fill="#0f172a" text-anchor="middle">«mejora»</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>Capas del repositorio y sentido de la dependencia</title><desc>Tres capas: contenido en Markdown y catálogo JSON, herramientas locales en Python y trabajo del usuario en la carpeta work. Las personas revisan; nada se publica solo.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">Tres capas, una sola dirección</text>
+<rect x="30" y="75" width="900" height="110" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="480.0" y="113.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Contenido versionado</text>
+<text x="480.0" y="136.0" font-size="17" fill="#0f172a" text-anchor="middle">curriculum/ · solutions/ · docs/ · assets/ · agents/ · templates/ · datasets/</text>
+<text x="480.0" y="158.1" font-size="17" fill="#0f172a" text-anchor="middle">Se lee sin ejecutar nada</text>
+<rect x="30" y="230" width="900" height="110" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="480.0" y="268.8" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Herramientas locales</text>
+<text x="480.0" y="290.9" font-size="17" fill="#0f172a" text-anchor="middle">run.py → src/advanced_learning/cli.py y papers.py</text>
+<text x="480.0" y="313.0" font-size="17" fill="#0f172a" text-anchor="middle">Solo biblioteca estándar, sin llamadas de red</text>
+<rect x="30" y="385" width="900" height="110" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="480.0" y="423.8" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Trabajo de quien usa el programa</text>
+<text x="480.0" y="445.9" font-size="17" fill="#0f172a" text-anchor="middle">work/: expedientes, informes, exportaciones</text>
+<text x="480.0" y="468.0" font-size="17" fill="#0f172a" text-anchor="middle">Excluido de Git; revisarlo y publicarlo es decisión humana</text>
+<line x1="480" y1="185" x2="480" y2="230" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<line x1="480" y1="340" x2="480" y2="385" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<text x="495" y="215" font-size="16" fill="#475569" text-anchor="start">lee</text>
+<text x="495" y="370" font-size="16" fill="#475569" text-anchor="start">escribe en destinos nuevos</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>La misma tarea con menos carga extrínseca</title>
+<desc>Comparación entre una sesión con seis demandas simultáneas y otra con material integrado, con tiempos y aciertos ficticios.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="42" font-size="24" font-weight="700" text-anchor="middle" fill="#0f172a">La misma tarea con menos carga extrínseca</text>
+<rect x="40" y="90" width="410" height="330" rx="10" fill="#fee2e2" stroke="#334155"/>
+<rect x="510" y="90" width="410" height="330" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="245" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">Antes: seis frentes a la vez</text>
+<text x="715" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">Después: un objetivo</text>
+<rect x="85" y="152" width="320" height="36" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="245.0" y="175.6" font-size="16" text-anchor="middle" fill="#0f172a">video en inglés</text>
+<rect x="85" y="195" width="320" height="36" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="245.0" y="218.6" font-size="16" text-anchor="middle" fill="#0f172a">manual aparte</text>
+<rect x="85" y="238" width="320" height="36" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="245.0" y="261.6" font-size="16" text-anchor="middle" fill="#0f172a">programa en el teléfono</text>
+<rect x="85" y="281" width="320" height="36" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="245.0" y="304.6" font-size="16" text-anchor="middle" fill="#0f172a">chat de IA</text>
+<rect x="85" y="324" width="320" height="36" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="245.0" y="347.6" font-size="16" text-anchor="middle" fill="#0f172a">notificaciones</text>
+<rect x="85" y="367" width="320" height="36" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="245.0" y="390.6" font-size="16" text-anchor="middle" fill="#0f172a">regla de conciliación</text>
+<rect x="555" y="190" width="320" height="50" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="715.0" y="220.6" font-size="16" text-anchor="middle" fill="#0f172a">regla de conciliación</text>
+<rect x="555" y="255" width="320" height="50" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="715.0" y="285.6" font-size="16" text-anchor="middle" fill="#0f172a">hoja con capturas integradas</text>
+<rect x="555" y="320" width="320" height="50" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="715.0" y="350.6" font-size="16" text-anchor="middle" fill="#0f172a">programa en pantalla principal</text>
+<text x="245" y="455" font-size="17" text-anchor="middle" fill="#0f172a">34 min por extracto · 60 % de líneas correctas</text>
+<text x="715" y="455" font-size="17" text-anchor="middle" fill="#0f172a">20 min por extracto · 90 % de líneas correctas</text>
+<text x="480" y="512" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">Datos ficticios; la comparación no controla el efecto de haber practicado más</text>
+</svg>

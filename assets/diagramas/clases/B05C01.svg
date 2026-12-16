@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Los ocho roles del comando workflow</title><desc>Secuencia de los ocho perfiles que genera el comando workflow, con revisión humana en cada traspaso</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><rect x="30" y="90" width="200" height="76" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="130.0" y="133.9">01 tutor</tspan></text>
+<rect x="265" y="90" width="200" height="76" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="365.0" y="133.9">02 mentor</tspan></text>
+<rect x="500" y="90" width="200" height="76" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="600.0" y="133.9">03 bibliographer</tspan></text>
+<rect x="735" y="90" width="200" height="76" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="835.0" y="133.9">04 critic</tspan></text>
+<rect x="735" y="270" width="200" height="76" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="835.0" y="313.9">05 specialist</tspan></text>
+<rect x="500" y="270" width="200" height="76" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="600.0" y="313.9">06 experimenter</tspan></text>
+<rect x="265" y="270" width="200" height="76" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="365.0" y="313.9">07 verifier</tspan></text>
+<rect x="30" y="270" width="200" height="76" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="130.0" y="313.9">08 committee</tspan></text>
+<line x1="230" y1="128" x2="265" y2="128" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="735" y1="308" x2="700" y2="308" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="465" y1="128" x2="500" y2="128" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="500" y1="308" x2="465" y2="308" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="700" y1="128" x2="735" y2="128" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="265" y1="308" x2="230" y2="308" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="835" y1="166" x2="835" y2="270" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="180" y="410" width="600" height="100" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text font-size="18" fill="#0f172a" text-anchor="middle"><tspan x="480.0" y="443.8">Puerta humana en cada traspaso: aprobar, devolver o</tspan><tspan x="480.0" y="466.3">detener</tspan><tspan x="480.0" y="488.8">con fecha, qué se revisó y qué quedó sin fuente</tspan></text>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Los ocho roles del comando workflow</text></svg>

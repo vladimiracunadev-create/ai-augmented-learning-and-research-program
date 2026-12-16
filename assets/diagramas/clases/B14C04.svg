@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>Mitigar no baja todos los riesgos por igual</title><desc>Matriz de probabilidad y gravedad de riesgos en un estudio educativo ficticio. Puntajes ficticios de 1 a 9: ordenan la conversación, no miden el riesgo.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="88" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2937">Puntaje P × G antes y después de mitigar</text>
+<rect x="30" y="125" width="400" height="62" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="230.0" y="162" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">R1  presión para aceptar</text>
+<rect x="470" y="125" width="160" height="62" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="550.0" y="163" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2937">antes: 6</text>
+<line x1="632" y1="156" x2="708" y2="156" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="710" y="125" width="210" height="62" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="815.0" y="163" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2937">después: 2</text>
+<rect x="30" y="215" width="400" height="62" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="230.0" y="252" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">R2  reidentificación por una cita</text>
+<rect x="470" y="215" width="160" height="62" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="550.0" y="253" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2937">antes: 6</text>
+<line x1="632" y1="246" x2="708" y2="246" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="710" y="215" width="210" height="62" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="815.0" y="253" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2937">después: 2</text>
+<rect x="30" y="305" width="400" height="62" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="230.0" y="342" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">R3  crisis personal que nadie ve</text>
+<rect x="470" y="305" width="160" height="62" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="550.0" y="343" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2937">antes: 3</text>
+<line x1="632" y1="336" x2="708" y2="336" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="710" y="305" width="210" height="62" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="815.0" y="343" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2937">después: 3</text>
+<rect x="30" y="395" width="400" height="62" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="230.0" y="432" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">R4  desventaja del grupo sin tutor</text>
+<rect x="470" y="395" width="160" height="62" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="550.0" y="433" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2937">antes: 4</text>
+<line x1="632" y1="426" x2="708" y2="426" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="710" y="395" width="210" height="62" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="815.0" y="433" font-size="19" text-anchor="middle" font-weight="normal" fill="#1f2937">después: 2</text>
+<text x="480" y="42" font-size="25" text-anchor="middle" font-weight="bold" fill="#1f2937">Mitigar no baja todos los riesgos por igual</text>
+<text x="480" y="518" font-size="16" text-anchor="middle" font-weight="normal" fill="#475569">Puntajes ficticios de 1 a 9: ordenan la conversación, no miden el riesgo.</text>
+</svg>

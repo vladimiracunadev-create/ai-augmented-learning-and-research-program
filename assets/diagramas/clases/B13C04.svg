@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>La misma cohorte, tres conclusiones</title><desc>Cómo cambia la media de un grupo ficticio según lo que se suponga sobre quienes abandonaron. Datos ficticios: rindieron 25 de 40 con tutor y 36 de 40 en la referencia.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="30" y="90" font-size="19" text-anchor="start" font-weight="bold" fill="#1f2937">Supuesto sobre quienes no rindieron</text>
+<text x="30" y="135" font-size="18" text-anchor="start" font-weight="normal" fill="#1f2937">iguales a quienes rindieron</text>
+<rect x="30" y="147" width="670.8" height="30" fill="#2563eb"/>
+<text x="40" y="168" font-size="16" text-anchor="start" font-weight="normal" fill="#ffffff">con tutor: 78</text>
+<rect x="30" y="183" width="610.6" height="30" fill="#64748b"/>
+<text x="40" y="204" font-size="16" text-anchor="start" font-weight="normal" fill="#ffffff">referencia: 71</text>
+<text x="820" y="187" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2937">ventaja +7</text>
+<text x="30" y="260" font-size="18" text-anchor="start" font-weight="normal" fill="#1f2937">habrían promediado 55</text>
+<rect x="30" y="272" width="596.6679999999999" height="30" fill="#2563eb"/>
+<text x="40" y="293" font-size="16" text-anchor="start" font-weight="normal" fill="#ffffff">con tutor: 69,38</text>
+<rect x="30" y="308" width="596.84" height="30" fill="#64748b"/>
+<text x="40" y="329" font-size="16" text-anchor="start" font-weight="normal" fill="#ffffff">referencia: 69,4</text>
+<text x="820" y="312" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2937">empate</text>
+<text x="30" y="385" font-size="18" text-anchor="start" font-weight="normal" fill="#1f2937">habrían promediado 45</text>
+<rect x="30" y="397" width="564.4179999999999" height="30" fill="#2563eb"/>
+<text x="40" y="418" font-size="16" text-anchor="start" font-weight="normal" fill="#ffffff">con tutor: 65,63</text>
+<rect x="30" y="433" width="588.24" height="30" fill="#64748b"/>
+<text x="40" y="454" font-size="16" text-anchor="start" font-weight="normal" fill="#ffffff">referencia: 68,4</text>
+<text x="820" y="437" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2937">ventaja −2,8</text>
+<text x="480" y="42" font-size="25" text-anchor="middle" font-weight="bold" fill="#1f2937">La misma cohorte, tres conclusiones</text>
+<text x="480" y="518" font-size="16" text-anchor="middle" font-weight="normal" fill="#475569">Datos ficticios: rindieron 25 de 40 con tutor y 36 de 40 en la referencia.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Transiciones entre los cuatro estados de una afirmación</title><desc>Diagrama de estados: desconocida pasa a atribuida al hallar una fuente y a verificada al cotejarla; hipotética se mantiene rotulada hasta probarse.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Cómo cambia de estado una afirmación</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Nada sube de estado por repetirse ni por sonar bien</text>
+<rect x="30" y="110" width="260" height="150" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="160.0" y="138" font-size="18" fill="#495057" font-weight="bold" text-anchor="middle">Desconocida</text>
+<text x="160.0" y="166" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Lo dijo un modelo, o lo</text>
+<text x="160.0" y="187" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">recuerdo.</text>
+<rect x="350" y="110" width="260" height="150" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="480.0" y="138" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">Atribuida</text>
+<text x="480.0" y="166" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Tengo la fuente</text>
+<text x="480.0" y="187" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">identificada.</text>
+<rect x="670" y="110" width="260" height="150" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="800.0" y="138" font-size="18" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Verificada</text>
+<text x="800.0" y="166" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Abrí la fuente y coincide,</text>
+<text x="800.0" y="187" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">con localizador.</text>
+<line x1="292" y1="185" x2="348" y2="185" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<line x1="612" y1="185" x2="668" y2="185" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<text x="320" y="292" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">encuentro quién lo dice</text>
+<text x="640" y="292" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">leo y cotejo</text>
+<rect x="30" y="340" width="420" height="175" rx="10" fill="#f0eafa" stroke="#5b3aa0" stroke-width="2"/>
+<text x="240.0" y="368" font-size="18" fill="#5b3aa0" font-weight="bold" text-anchor="middle">Hipotética</text>
+<text x="240.0" y="396" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Conjetura, supuesto o dato de ejemplo. Se</text>
+<text x="240.0" y="417" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">rotula y solo sale de aquí con datos o una</text>
+<text x="240.0" y="438" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">prueba nueva.</text>
+<rect x="510" y="340" width="420" height="175" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="720.0" y="368" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">Refutada o caducada</text>
+<text x="720.0" y="396" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">La fuente dice otra cosa, fue retractada o la</text>
+<text x="720.0" y="417" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">política cambió. Se corrige a la vista, con</text>
+<text x="720.0" y="438" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">fecha.</text>
+</svg>

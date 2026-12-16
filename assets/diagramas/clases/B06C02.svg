@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Evaluar la recuperación antes de generar</title><desc>Tabla de cuatro consultas sintéticas con sus tres pasajes recuperados, los relevantes resaltados y las métricas resultantes</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><text x="245" y="100" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">1.º</text>
+<text x="375" y="100" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">2.º</text>
+<text x="505" y="100" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">3.º</text>
+<text x="770" y="100" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">recall@3</text>
+<text x="140" y="163" font-size="21" fill="#334155" text-anchor="middle" font-weight="bold">q1</text>
+<rect x="190" y="125" width="110" height="58" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="245.0" y="161.0">a</tspan></text>
+<rect x="320" y="125" width="110" height="58" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="375.0" y="161.0">b</tspan></text>
+<rect x="450" y="125" width="110" height="58" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="505.0" y="161.0">c</tspan></text>
+<text x="770" y="163" font-size="19" fill="#334155" text-anchor="middle">1</text>
+<text x="140" y="241" font-size="21" fill="#334155" text-anchor="middle" font-weight="bold">q2</text>
+<rect x="190" y="203" width="110" height="58" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="245.0" y="239.0">d</tspan></text>
+<rect x="320" y="203" width="110" height="58" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="375.0" y="239.0">e</tspan></text>
+<rect x="450" y="203" width="110" height="58" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="505.0" y="239.0">f</tspan></text>
+<text x="770" y="241" font-size="19" fill="#334155" text-anchor="middle">0,5 (falta z)</text>
+<text x="140" y="319" font-size="21" fill="#334155" text-anchor="middle" font-weight="bold">q3</text>
+<rect x="190" y="281" width="110" height="58" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="245.0" y="317.0">g</tspan></text>
+<rect x="320" y="281" width="110" height="58" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="375.0" y="317.0">h</tspan></text>
+<rect x="450" y="281" width="110" height="58" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="505.0" y="317.0">i</tspan></text>
+<text x="770" y="319" font-size="19" fill="#334155" text-anchor="middle">1</text>
+<text x="140" y="397" font-size="21" fill="#334155" text-anchor="middle" font-weight="bold">q4</text>
+<rect x="190" y="359" width="110" height="58" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="245.0" y="395.0">j</tspan></text>
+<rect x="320" y="359" width="110" height="58" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="375.0" y="395.0">k</tspan></text>
+<rect x="450" y="359" width="110" height="58" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="505.0" y="395.0">l</tspan></text>
+<text x="770" y="397" font-size="19" fill="#334155" text-anchor="middle">0 (falta y)</text>
+<text x="480" y="472" font-size="20" fill="#334155" text-anchor="middle" font-weight="bold">recall@3 medio 0,625 · precisión@3 0,250 · MRR 0,458</text>
+<text x="480" y="510" font-size="17" fill="#334155" text-anchor="middle">En verde, los pasajes marcados a mano como relevantes (datos sintéticos)</text>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Evaluar la recuperación antes de generar</text></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Aprobación con y sin ajustar por preparación previa</title><desc>Barras de aprobación por grupo: la diferencia bruta de 35 puntos baja a 5 al estratificar (datos sintéticos)</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><rect x="90" y="148.0" width="64" height="272.0" fill="#1d4ed8"/>
+<text x="122" y="138.0" font-size="17" fill="#334155" text-anchor="middle">80 %</text>
+<rect x="162" y="267.0" width="64" height="153.0" fill="#b45309"/>
+<text x="194" y="257.0" font-size="17" fill="#334155" text-anchor="middle">45 %</text>
+<text x="158" y="450" font-size="17" fill="#334155" text-anchor="middle">Bruto</text>
+<text x="158" y="476" font-size="16" fill="#b91c1c" text-anchor="middle">diferencia: 35 puntos</text>
+<rect x="310" y="114.0" width="64" height="306.0" fill="#1d4ed8"/>
+<text x="342" y="104.0" font-size="17" fill="#334155" text-anchor="middle">90 %</text>
+<rect x="382" y="131.0" width="64" height="289.0" fill="#b45309"/>
+<text x="414" y="121.0" font-size="17" fill="#334155" text-anchor="middle">85 %</text>
+<text x="378" y="450" font-size="17" fill="#334155" text-anchor="middle">Preparación alta</text>
+<text x="378" y="476" font-size="16" fill="#b91c1c" text-anchor="middle">diferencia: 5 puntos</text>
+<rect x="530" y="284.0" width="64" height="136.0" fill="#1d4ed8"/>
+<text x="562" y="274.0" font-size="17" fill="#334155" text-anchor="middle">40 %</text>
+<rect x="602" y="301.0" width="64" height="119.0" fill="#b45309"/>
+<text x="634" y="291.0" font-size="17" fill="#334155" text-anchor="middle">35 %</text>
+<text x="598" y="450" font-size="17" fill="#334155" text-anchor="middle">Preparación baja</text>
+<text x="598" y="476" font-size="16" fill="#b91c1c" text-anchor="middle">diferencia: 5 puntos</text>
+<rect x="750" y="199.0" width="64" height="221.0" fill="#1d4ed8"/>
+<text x="782" y="189.0" font-size="17" fill="#334155" text-anchor="middle">65 %</text>
+<rect x="822" y="216.0" width="64" height="204.0" fill="#b45309"/>
+<text x="854" y="206.0" font-size="17" fill="#334155" text-anchor="middle">60 %</text>
+<text x="818" y="450" font-size="17" fill="#334155" text-anchor="middle">Estandarizado</text>
+<text x="818" y="476" font-size="16" fill="#b91c1c" text-anchor="middle">diferencia: 5 puntos</text>
+<line x1="70" y1="420" x2="930" y2="420" stroke="#334155" stroke-width="2.5"/>
+<rect x="300" y="505" width="20" height="20" fill="#1d4ed8"/>
+<text x="330" y="522" font-size="17" fill="#334155" text-anchor="start">usaron la tutoría</text>
+<rect x="530" y="505" width="20" height="20" fill="#b45309"/>
+<text x="560" y="522" font-size="17" fill="#334155" text-anchor="start">no la usaron</text>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Aprobación con y sin ajustar por preparación previa</text></svg>

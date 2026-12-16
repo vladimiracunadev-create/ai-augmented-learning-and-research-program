@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Vida de un manuscrito y sus versiones</title><desc>Línea de versiones: borrador, preprint, manuscrito enviado, postprint aceptado y versión de registro, con posible corrección o retractación posterior.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Un trabajo, cinco versiones</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">El mismo texto cambia de estatus, de derechos y de cómo se debe citar</text>
+<rect x="25" y="110" width="162" height="250" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="106.0" y="137" font-size="17" fill="#495057" font-weight="bold" text-anchor="middle">Borrador</text>
+<text x="106.0" y="164" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Privado o con</text>
+<text x="106.0" y="185" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">colegas.</text>
+<text x="106.0" y="206" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Revisión:</text>
+<text x="106.0" y="227" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">ninguna formal.</text>
+<line x1="188" y1="235" x2="211" y2="235" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="212" y="110" width="162" height="250" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="293.0" y="137" font-size="17" fill="#8a6100" font-weight="bold" text-anchor="middle">Preprint</text>
+<text x="293.0" y="164" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Público.</text>
+<text x="293.0" y="185" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Moderación, no</text>
+<text x="293.0" y="206" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">arbitraje.</text>
+<text x="293.0" y="227" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Se cita como</text>
+<text x="293.0" y="248" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">preprint.</text>
+<line x1="375" y1="235" x2="398" y2="235" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="399" y="110" width="162" height="250" rx="10" fill="#f0eafa" stroke="#5b3aa0" stroke-width="2"/>
+<text x="480.0" y="137" font-size="17" fill="#5b3aa0" font-weight="bold" text-anchor="middle">Enviado</text>
+<text x="480.0" y="164" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">En evaluación</text>
+<text x="480.0" y="185" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">editorial.</text>
+<text x="480.0" y="206" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Puede volver</text>
+<text x="480.0" y="227" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">varias veces.</text>
+<line x1="562" y1="235" x2="585" y2="235" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="586" y="110" width="162" height="250" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="667.0" y="137" font-size="17" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Postprint</text>
+<text x="667.0" y="164" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Aceptado tras</text>
+<text x="667.0" y="185" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">revisión.</text>
+<text x="667.0" y="206" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Depósito sujeto</text>
+<text x="667.0" y="227" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">a licencia y</text>
+<text x="667.0" y="248" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">embargo.</text>
+<line x1="749" y1="235" x2="772" y2="235" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="773" y="110" width="162" height="250" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="854.0" y="137" font-size="17" fill="#2456a6" font-weight="bold" text-anchor="middle">Versión de</text>
+<text x="854.0" y="158" font-size="17" fill="#2456a6" font-weight="bold" text-anchor="middle">registro</text>
+<text x="854.0" y="185" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Publicada por la</text>
+<text x="854.0" y="206" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">revista o actas.</text>
+<text x="854.0" y="227" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Es la que se</text>
+<text x="854.0" y="248" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">cita por</text>
+<text x="854.0" y="269" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">defecto.</text>
+<line x1="854" y1="362" x2="854" y2="414" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="290" y="418" width="640" height="100" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="610.0" y="445" font-size="17" fill="#a32b1d" font-weight="bold" text-anchor="middle">Después de publicar</text>
+<text x="610.0" y="472" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Fe de erratas, corrección, expresión de preocupación o retractación. El</text>
+<text x="610.0" y="493" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">registro sigue vivo.</text>
+<rect x="25" y="418" width="250" height="100" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="150.0" y="445" font-size="17" fill="#495057" font-weight="bold" text-anchor="middle">Regla</text>
+<text x="150.0" y="472" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Di siempre qué versión</text>
+<text x="150.0" y="493" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">leíste.</text>
+</svg>

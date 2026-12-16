@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>La mayoría no protege de una causa común</title><desc>Barras de la tasa de fallo simultáneo de tres evaluadores: 0,8, 5,3 y 14,9 por ciento según la causa común</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><text x="480" y="92" font-size="19" fill="#334155" text-anchor="middle">Cada evaluador falla el 20 % en los tres escenarios</text>
+<text x="265" y="173" font-size="19" fill="#334155" text-anchor="end">sin causa común</text>
+<rect x="285" y="135" width="28.8" height="60" fill="#15803d"/>
+<text x="328.8" y="174" font-size="20" fill="#334155" text-anchor="start" font-weight="bold">0,8 %</text>
+<text x="265" y="283" font-size="19" fill="#334155" text-anchor="end">causa común 5 %</text>
+<rect x="285" y="245" width="190.79999999999998" height="60" fill="#b45309"/>
+<text x="490.79999999999995" y="284" font-size="20" fill="#334155" text-anchor="start" font-weight="bold">5,3 %</text>
+<text x="265" y="393" font-size="19" fill="#334155" text-anchor="end">causa común 15 %</text>
+<rect x="285" y="355" width="536.4" height="60" fill="#b91c1c"/>
+<text x="836.4" y="394" font-size="20" fill="#334155" text-anchor="start" font-weight="bold">14,9 %</text>
+<text x="480" y="490" font-size="18" fill="#334155" text-anchor="middle">Frecuencia con la que fallan los tres a la vez (simulación, 100.000 casos)</text>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">La mayoría no protege de una causa común</text></svg>

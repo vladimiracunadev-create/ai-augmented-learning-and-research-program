@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>Rendimiento inmediato frente a aprendizaje</title><desc>Dos trayectorias ficticias: con solución entregada el puntaje del mismo día es alto y cae a los treinta días; con intento y pistas empieza más bajo y se sostiene mejor.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">Por qué no se cierra una clase el mismo día</text>
+<line x1="110" y1="430" x2="900" y2="430" stroke="#475569" stroke-width="2"/>
+<line x1="110" y1="430" x2="110" y2="80" stroke="#475569" stroke-width="2"/>
+<text x="220" y="462" font-size="17" fill="#0f172a" text-anchor="middle">mismo día, con ayuda</text>
+<text x="510" y="462" font-size="17" fill="#0f172a" text-anchor="middle">mismo día, sin ayuda</text>
+<text x="800" y="462" font-size="17" fill="#0f172a" text-anchor="middle">30 días, sin ayuda</text>
+<text x="98" y="436.0" font-size="16" fill="#475569" text-anchor="end">0</text>
+<text x="98" y="271.0" font-size="16" fill="#475569" text-anchor="end">50</text>
+<text x="98" y="106.0" font-size="16" fill="#475569" text-anchor="end">100</text>
+<line x1="220" y1="126.40000000000003" x2="510" y2="248.5" stroke="#b45309" stroke-width="3"/>
+<line x1="510" y1="248.5" x2="800" y2="304.6" stroke="#b45309" stroke-width="3"/>
+<circle cx="220" cy="126.40000000000003" r="7" fill="#b45309"/>
+<text x="236" y="116.40000000000003" font-size="17" fill="#b45309" text-anchor="start" font-weight="bold">92</text>
+<circle cx="510" cy="248.5" r="7" fill="#b45309"/>
+<text x="526" y="238.5" font-size="17" fill="#b45309" text-anchor="start" font-weight="bold">55</text>
+<circle cx="800" cy="304.6" r="7" fill="#b45309"/>
+<text x="816" y="294.6" font-size="17" fill="#b45309" text-anchor="start" font-weight="bold">38</text>
+<line x1="220" y1="185.8" x2="510" y2="205.60000000000002" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="510" y1="205.60000000000002" x2="800" y2="228.70000000000002" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="220" cy="185.8" r="7" fill="#2563eb"/>
+<text x="236" y="175.8" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">74</text>
+<circle cx="510" cy="205.60000000000002" r="7" fill="#2563eb"/>
+<text x="526" y="195.60000000000002" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">68</text>
+<circle cx="800" cy="228.70000000000002" r="7" fill="#2563eb"/>
+<text x="816" y="218.70000000000002" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">61</text>
+<text x="540" y="110" font-size="17" fill="#b45309" text-anchor="start">Ana: pide la solución</text>
+<text x="540" y="136" font-size="17" fill="#2563eb" text-anchor="start">Bruno: intenta y pide pistas (línea cortada)</text>
+<text x="480" y="512" font-size="16" fill="#475569" text-anchor="middle">Puntajes ficticios, dibujados para explicar la distinción.</text>
+</svg>

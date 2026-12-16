@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Tres planos que se confunden: grado, cargo y reconocimiento</title><desc>Tres columnas separan los grados académicos, los cargos o etapas de carrera y los reconocimientos o credenciales, con quién los concede.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Tres planos que se suelen confundir</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">La pregunta útil es siempre: ¿quién lo concede y contra qué evidencia?</text>
+<rect x="30" y="100" width="290" height="330" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="175.0" y="128" font-size="18" fill="#2456a6" font-weight="bold" text-anchor="middle">Grado académico</text>
+<text x="175.0" y="156" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Licenciatura / Bachelor</text>
+<text x="175.0" y="177" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Magíster / Master</text>
+<text x="175.0" y="198" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Doctorado (PhD, EdD, DBA...)</text>
+<text x="175.0" y="219" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Lo otorga una institución</text>
+<text x="175.0" y="240" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">facultada, tras cumplir un</text>
+<text x="175.0" y="261" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">reglamento.</text>
+<text x="175.0" y="282" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Se conserva de por vida.</text>
+<rect x="335" y="100" width="290" height="330" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="480.0" y="128" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">Cargo o etapa</text>
+<text x="480.0" y="156" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Ayudante de investigación</text>
+<text x="480.0" y="177" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Posdoctorado</text>
+<text x="480.0" y="198" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Research fellow</text>
+<text x="480.0" y="219" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Profesor titular</text>
+<text x="480.0" y="240" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Lo define un contrato o una</text>
+<text x="480.0" y="261" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">carrera interna.</text>
+<text x="480.0" y="282" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Termina o cambia con el puesto.</text>
+<rect x="640" y="100" width="290" height="330" rx="10" fill="#f0eafa" stroke="#5b3aa0" stroke-width="2"/>
+<text x="785.0" y="128" font-size="18" fill="#5b3aa0" font-weight="bold" text-anchor="middle">Reconocimiento o</text>
+<text x="785.0" y="150" font-size="18" fill="#5b3aa0" font-weight="bold" text-anchor="middle">credencial</text>
+<text x="785.0" y="178" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Honoris causa</text>
+<text x="785.0" y="199" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Premio</text>
+<text x="785.0" y="220" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Diplomado o curso</text>
+<text x="785.0" y="241" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Microcredencial</text>
+<text x="785.0" y="262" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">ORCID (solo identifica)</text>
+<text x="785.0" y="283" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Dice algo acotado. No equivale</text>
+<text x="785.0" y="304" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">por sí mismo a un grado.</text>
+<rect x="30" y="450" width="900" height="72" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="480.0" y="478" font-size="18" fill="#495057" font-weight="bold" text-anchor="middle">Este programa no está en la primera columna: no otorga grados ni acredita.</text>
+</svg>

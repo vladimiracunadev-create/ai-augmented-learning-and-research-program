@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>Del diagnóstico a la ruta adaptada</title>
+<desc>Cinco componentes con su resultado diagnóstico y las horas asignadas a cada uno: 0, 0, 12, 5 y 5.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="42" font-size="24" font-weight="700" text-anchor="middle" fill="#0f172a">Del diagnóstico a la ruta adaptada</text>
+<text x="480" y="88" font-size="20" text-anchor="middle" fill="#0f172a">Resultado por componente y horas de ruta asignadas (caso ficticio)</text>
+<rect x="22" y="130" width="172" height="75" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="108.0" y="173.4" font-size="17" text-anchor="middle" fill="#0f172a">Datos</text>
+<line x1="108" y1="207" x2="108" y2="243" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="22" y="246" width="172" height="75" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="108.0" y="289.4" font-size="17" text-anchor="middle" fill="#0f172a">resuelve</text>
+<line x1="108" y1="323" x2="108" y2="359" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="22" y="362" width="172" height="75" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="108.0" y="407.2" font-size="22" text-anchor="middle" fill="#0f172a">0 h</text>
+<rect x="208" y="130" width="172" height="75" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="294.0" y="173.4" font-size="17" text-anchor="middle" fill="#0f172a">Descripción</text>
+<line x1="294" y1="207" x2="294" y2="243" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="208" y="246" width="172" height="75" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="294.0" y="289.4" font-size="17" text-anchor="middle" fill="#0f172a">resuelve</text>
+<line x1="294" y1="323" x2="294" y2="359" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="208" y="362" width="172" height="75" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="294.0" y="407.2" font-size="22" text-anchor="middle" fill="#0f172a">0 h</text>
+<rect x="394" y="130" width="172" height="75" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="480.0" y="173.4" font-size="17" text-anchor="middle" fill="#0f172a">Inferencia</text>
+<line x1="480" y1="207" x2="480" y2="243" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="394" y="246" width="172" height="75" rx="10" fill="#fee2e2" stroke="#334155"/>
+<text x="480.0" y="289.4" font-size="17" text-anchor="middle" fill="#0f172a">no detecta</text>
+<line x1="480" y1="323" x2="480" y2="359" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="394" y="362" width="172" height="75" rx="10" fill="#fee2e2" stroke="#334155"/>
+<text x="480.0" y="407.2" font-size="22" text-anchor="middle" fill="#0f172a">12 h</text>
+<rect x="580" y="130" width="172" height="75" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="666.0" y="173.4" font-size="17" text-anchor="middle" fill="#0f172a">Fuentes</text>
+<line x1="666" y1="207" x2="666" y2="243" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="580" y="246" width="172" height="75" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="666.0" y="289.4" font-size="17" text-anchor="middle" fill="#0f172a">detecta</text>
+<line x1="666" y1="323" x2="666" y2="359" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="580" y="362" width="172" height="75" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="666.0" y="407.2" font-size="22" text-anchor="middle" fill="#0f172a">5 h</text>
+<rect x="766" y="130" width="172" height="75" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="852.0" y="173.4" font-size="17" text-anchor="middle" fill="#0f172a">Comunicación</text>
+<line x1="852" y1="207" x2="852" y2="243" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="766" y="246" width="172" height="75" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="852.0" y="289.4" font-size="17" text-anchor="middle" fill="#0f172a">detecta</text>
+<line x1="852" y1="323" x2="852" y2="359" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="766" y="362" width="172" height="75" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="852.0" y="407.2" font-size="22" text-anchor="middle" fill="#0f172a">5 h</text>
+<text x="480" y="500" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">22 h + 2 h de diagnóstico = 24 h, frente a 60 h sin diagnóstico</text>
+</svg>

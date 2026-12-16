@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Costo total ficticio de un doctorado según su duración</title><desc>Barras con datos ficticios: el costo total pasa de 29.000 a 53.000 y 77.000 unidades monetarias cuando la duración sube de 4 a 6 y 8 años.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">El costo que no aparece en el folleto</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Datos ficticios, en unidades monetarias (um): 5.000 fijos + 6.000 por año + 6.000 extra por cada año sobre 4</text>
+<text x="40" y="110" font-size="16" fill="#495057" font-weight="normal" text-anchor="start">El extra representa el ingreso que se deja de percibir al terminar más tarde</text>
+<text x="40" y="188" font-size="18" fill="#1f2933" font-weight="bold" text-anchor="start">4 años (plan)</text>
+<rect x="200" y="150" width="225.97402597402598" height="62" fill="#2456a6"/>
+<text x="435.97402597402595" y="188" font-size="18" fill="#1f2933" font-weight="bold" text-anchor="start">29.000 um</text>
+<text x="40" y="293" font-size="18" fill="#1f2933" font-weight="bold" text-anchor="start">6 años</text>
+<rect x="200" y="255" width="412.987012987013" height="62" fill="#8a6100"/>
+<text x="622.987012987013" y="293" font-size="18" fill="#1f2933" font-weight="bold" text-anchor="start">53.000 um</text>
+<text x="40" y="398" font-size="18" fill="#1f2933" font-weight="bold" text-anchor="start">8 años</text>
+<rect x="200" y="360" width="600.0" height="62" fill="#a32b1d"/>
+<text x="810.0" y="398" font-size="18" fill="#1f2933" font-weight="bold" text-anchor="start">77.000 um</text>
+<rect x="40" y="455" width="880" height="68" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="480.0" y="482" font-size="17" fill="#495057" font-weight="bold" text-anchor="middle">Pasar de 4 a 8 años multiplica el costo por 2,66. Pregunta por la duración real, no por</text>
+<text x="480.0" y="503" font-size="17" fill="#495057" font-weight="bold" text-anchor="middle">la nominal.</text>
+</svg>

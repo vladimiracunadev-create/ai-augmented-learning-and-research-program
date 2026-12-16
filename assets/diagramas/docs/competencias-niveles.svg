@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>Escalera de niveles internos</title><desc>Siete niveles internos, cada uno con su producto y el tipo de juicio que lo valida: ejercicios para los cuatro primeros, portafolio y juicio experto para los tres últimos.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">Siete niveles: qué se entrega y quién puede juzgarlo</text>
+<rect x="30" y="440" width="540" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="300.0" y="470.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">1. Fundamental: Glosario razonado</text>
+<rect x="90" y="383" width="540" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="360.0" y="413.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">2. Intermedio: Problemas y mapas</text>
+<rect x="150" y="326" width="540" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="420.0" y="356.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">3. Profesional: Proyecto funcional</text>
+<rect x="210" y="269" width="540" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="480.0" y="299.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">4. Especialista: Comparativa técnica</text>
+<rect x="270" y="212" width="540" height="50" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="540.0" y="242.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">5. Avanzado tipo magíster: Proyecto integrador</text>
+<rect x="330" y="155" width="540" height="50" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="600.0" y="185.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">6. Nivel doctoral: Manuscrito y artefactos</text>
+<rect x="390" y="98" width="540" height="50" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="660.0" y="128.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">7. Investigación avanzada: Programa de investigaciones</text>
+<text x="930" y="400" font-size="17" fill="#2563eb" text-anchor="end">Azul: se acredita</text>
+<text x="930" y="424" font-size="17" fill="#2563eb" text-anchor="end">internamente con ejercicios</text>
+<text x="30" y="100" font-size="17" fill="#b45309" text-anchor="start">Ámbar: exige portafolio</text>
+<text x="30" y="124" font-size="17" fill="#b45309" text-anchor="start">y juicio experto</text>
+<text x="480" y="522" font-size="17" fill="#475569" text-anchor="middle">Ningún escalón equivale a un grado académico.</text>
+</svg>

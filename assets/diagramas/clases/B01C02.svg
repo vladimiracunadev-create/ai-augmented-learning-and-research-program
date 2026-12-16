@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>Confianza frente a resultado</title>
+<desc>Ocho barras con la confianza de cada ítem, verdes si fue acierto y rojas si fue fallo; la confianza distingue poco entre ambos.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="42" font-size="24" font-weight="700" text-anchor="middle" fill="#0f172a">Confianza frente a resultado</text>
+<text x="480" y="88" font-size="20" text-anchor="middle" fill="#0f172a">Ocho ítems ficticios: confianza declarada antes de intentar</text>
+<rect x="70" y="160" width="72" height="270" fill="#16a34a"/>
+<text x="106" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">90</text>
+<text x="106" y="458" font-size="16" text-anchor="middle" fill="#0f172a">ítem 1</text>
+<text x="106" y="480" font-size="16" text-anchor="middle" fill="#0f172a">acierto</text>
+<rect x="175" y="190" width="72" height="240" fill="#16a34a"/>
+<text x="211" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">80</text>
+<text x="211" y="458" font-size="16" text-anchor="middle" fill="#0f172a">ítem 2</text>
+<text x="211" y="480" font-size="16" text-anchor="middle" fill="#0f172a">acierto</text>
+<rect x="280" y="160" width="72" height="270" fill="#dc2626"/>
+<text x="316" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">90</text>
+<text x="316" y="458" font-size="16" text-anchor="middle" fill="#0f172a">ítem 3</text>
+<text x="316" y="480" font-size="16" text-anchor="middle" fill="#0f172a">fallo</text>
+<rect x="385" y="190" width="72" height="240" fill="#dc2626"/>
+<text x="421" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">80</text>
+<text x="421" y="458" font-size="16" text-anchor="middle" fill="#0f172a">ítem 4</text>
+<text x="421" y="480" font-size="16" text-anchor="middle" fill="#0f172a">fallo</text>
+<rect x="490" y="220" width="72" height="210" fill="#16a34a"/>
+<text x="526" y="210" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">70</text>
+<text x="526" y="458" font-size="16" text-anchor="middle" fill="#0f172a">ítem 5</text>
+<text x="526" y="480" font-size="16" text-anchor="middle" fill="#0f172a">acierto</text>
+<rect x="595" y="250" width="72" height="180" fill="#dc2626"/>
+<text x="631" y="240" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">60</text>
+<text x="631" y="458" font-size="16" text-anchor="middle" fill="#0f172a">ítem 6</text>
+<text x="631" y="480" font-size="16" text-anchor="middle" fill="#0f172a">fallo</text>
+<rect x="700" y="250" width="72" height="180" fill="#16a34a"/>
+<text x="736" y="240" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">60</text>
+<text x="736" y="458" font-size="16" text-anchor="middle" fill="#0f172a">ítem 7</text>
+<text x="736" y="480" font-size="16" text-anchor="middle" fill="#0f172a">acierto</text>
+<rect x="805" y="340" width="72" height="90" fill="#dc2626"/>
+<text x="841" y="330" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">30</text>
+<text x="841" y="458" font-size="16" text-anchor="middle" fill="#0f172a">ítem 8</text>
+<text x="841" y="480" font-size="16" text-anchor="middle" fill="#0f172a">fallo</text>
+<text x="480" y="520" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="700">Confianza media 70 · aciertos 50 % · confianza en aciertos 75, en fallos 65</text>
+</svg>

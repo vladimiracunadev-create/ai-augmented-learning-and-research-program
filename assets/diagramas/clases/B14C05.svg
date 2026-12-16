@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>Separar quien lee de quien puede actuar</title><desc>Flujo que separa el componente que lee documentos hostiles del que puede actuar. El diseño acota el daño aunque el modelo obedezca al documento.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<rect x="30" y="110" width="230" height="90" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="145.0" y="150" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">PDFs y web</text>
+<text x="145.0" y="172" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">no confiables</text>
+<rect x="365" y="110" width="230" height="90" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="480.0" y="150" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">Lector sin herramientas</text>
+<text x="480.0" y="171" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">ni datos privados</text>
+<rect x="700" y="110" width="230" height="90" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="815.0" y="150" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">Validador</text>
+<text x="815.0" y="171" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">esquema fijo, sin URL</text>
+<line x1="262" y1="155" x2="363" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<line x1="597" y1="155" x2="698" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="700" y="320" width="230" height="90" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="815.0" y="371" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Tabla de resultados</text>
+<line x1="815" y1="202" x2="815" y2="318" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="365" y="320" width="230" height="90" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="480.0" y="360" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Persona contrasta</text>
+<text x="480.0" y="382" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">y decide</text>
+<line x1="698" y1="365" x2="597" y2="365" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="320" width="230" height="90" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="145.0" y="360" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Envío hecho</text>
+<text x="145.0" y="382" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">por la persona</text>
+<line x1="363" y1="365" x2="262" y2="365" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<text x="480" y="465" font-size="19" text-anchor="middle" font-weight="bold" fill="#1f2937">Ningún componente reúne datos privados + lectura hostil + salida al exterior</text>
+<text x="480" y="42" font-size="25" text-anchor="middle" font-weight="bold" fill="#1f2937">Separar quien lee de quien puede actuar</text>
+<text x="480" y="518" font-size="16" text-anchor="middle" font-weight="normal" fill="#475569">El diseño acota el daño aunque el modelo obedezca al documento.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Cómo detecta cambios un manifiesto de hashes</title><desc>Dos columnas comparan el estado congelado y el estado actual; una línea añadida al manuscrito cambia su hash y paper-verify lo reporta.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Qué ve paper-verify</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Caso real del laboratorio: se agregó un salto de línea a manuscript.md después de congelar</text>
+<rect x="30" y="105" width="380" height="270" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="220.0" y="133" font-size="18" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Al congelar</text>
+<text x="220.0" y="161" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">protocol.md  hash A</text>
+<text x="220.0" y="182" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">claims.csv  hash B</text>
+<text x="220.0" y="203" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">manuscript.md  hash C</text>
+<text x="220.0" y="224" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">checklist.json  hash D</text>
+<text x="220.0" y="245" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">verified: true</text>
+<rect x="550" y="105" width="380" height="270" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="740.0" y="133" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">Después del cambio</text>
+<text x="740.0" y="161" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">protocol.md  hash A  igual</text>
+<text x="740.0" y="182" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">claims.csv  hash B  igual</text>
+<text x="740.0" y="203" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">manuscript.md  hash X  distinto</text>
+<text x="740.0" y="224" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">checklist.json  hash D  igual</text>
+<text x="740.0" y="245" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">verified: false</text>
+<line x1="415" y1="240" x2="545" y2="240" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="405" width="900" height="115" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="480.0" y="433" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">Lo que se puede concluir</text>
+<text x="480.0" y="461" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Que ese archivo ya no es idéntico byte a byte. No quién lo cambió, ni cuándo, ni si el cambio es bueno.</text>
+<text x="480.0" y="482" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Quien puede reescribir manifest.json puede ocultar el cambio.</text>
+</svg>

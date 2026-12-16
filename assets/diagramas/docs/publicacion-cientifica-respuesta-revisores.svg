@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Matriz de respuesta a revisores</title><desc>Cada comentario de un revisor se clasifica en aceptar, aceptar en parte o disentir, y cada respuesta señala el cambio y su ubicación.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Cómo se contesta a un revisor</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Cada comentario termina en una de tres salidas, y ninguna es el silencio</text>
+<rect x="30" y="215" width="240" height="120" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="150.0" y="243" font-size="18" fill="#495057" font-weight="bold" text-anchor="middle">Comentario del</text>
+<text x="150.0" y="265" font-size="18" fill="#495057" font-weight="bold" text-anchor="middle">revisor</text>
+<text x="150.0" y="293" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Citado textualmente y</text>
+<text x="150.0" y="314" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">numerado</text>
+<rect x="400" y="95" width="530" height="128" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="665.0" y="123" font-size="18" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Acepto</text>
+<text x="665.0" y="151" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Qué cambié + página y línea de la versión nueva</text>
+<line x1="272" y1="275" x2="398" y2="159" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="400" y="240" width="530" height="128" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="665.0" y="268" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">Acepto en parte</text>
+<text x="665.0" y="296" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Qué cambié, qué no y la razón de la diferencia</text>
+<line x1="272" y1="275" x2="398" y2="304" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="400" y="385" width="530" height="128" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="665.0" y="413" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">Disiento</text>
+<text x="665.0" y="441" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Argumento, evidencia y, si ayuda, una aclaración en el</text>
+<text x="665.0" y="462" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">texto</text>
+<line x1="272" y1="275" x2="398" y2="449" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+</svg>

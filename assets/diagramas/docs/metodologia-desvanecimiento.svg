@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>Retirada gradual de la ayuda</title><desc>Cinco etapas desde el ejemplo completamente resuelto hasta un caso nuevo sin ayuda; la parte que hace la persona crece en cada etapa.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">La ayuda se retira; la parte propia crece</text>
+<rect x="30" y="90" width="165" height="290" fill="#fef3c7" stroke="#b45309"/>
+<rect x="30" y="351.0" width="165" height="29.0" fill="#2563eb"/>
+<text x="112" y="415" font-size="16" fill="#0f172a" text-anchor="middle">Ejemplo completo</text>
+<rect x="214" y="90" width="165" height="290" fill="#fef3c7" stroke="#b45309"/>
+<rect x="214" y="293.0" width="165" height="87.0" fill="#2563eb"/>
+<text x="296" y="415" font-size="16" fill="#0f172a" text-anchor="middle">Falta un paso</text>
+<rect x="398" y="90" width="165" height="290" fill="#fef3c7" stroke="#b45309"/>
+<rect x="398" y="220.5" width="165" height="159.5" fill="#2563eb"/>
+<text x="480" y="415" font-size="16" fill="#0f172a" text-anchor="middle">Faltan varios</text>
+<rect x="582" y="90" width="165" height="290" fill="#fef3c7" stroke="#b45309"/>
+<rect x="582" y="148.0" width="165" height="232.0" fill="#2563eb"/>
+<text x="664" y="415" font-size="16" fill="#0f172a" text-anchor="middle">Solo enunciado</text>
+<rect x="766" y="90" width="165" height="290" fill="#fef3c7" stroke="#b45309"/>
+<rect x="766" y="90.0" width="165" height="290.0" fill="#2563eb"/>
+<text x="848" y="415" font-size="16" fill="#0f172a" text-anchor="middle">Caso nuevo sin IA</text>
+<rect x="220" y="460" width="26" height="20" fill="#fef3c7" stroke="#b45309"/>
+<text x="256" y="477" font-size="17" fill="#0f172a" text-anchor="start">lo aporta el material</text>
+<rect x="520" y="460" width="26" height="20" fill="#2563eb"/>
+<text x="556" y="477" font-size="17" fill="#0f172a" text-anchor="start">lo produce quien estudia</text>
+<text x="480" y="518" font-size="16" fill="#475569" text-anchor="middle">Proporciones ilustrativas: no son mediciones.</text>
+</svg>

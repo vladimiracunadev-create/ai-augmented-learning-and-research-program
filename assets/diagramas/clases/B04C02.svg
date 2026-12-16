@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Embudo de selección con sus pérdidas contadas</title><desc>Embudo de revisión: de 420 registros a 9 estudios incluidos, con las exclusiones de cada etapa</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><rect x="20.0" y="75" width="700" height="58" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="19" fill="#0f172a" text-anchor="middle"><tspan x="370.0" y="110.7">Identificados: 420</tspan></text>
+<rect x="90.0" y="165" width="560" height="58" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="19" fill="#0f172a" text-anchor="middle"><tspan x="370.0" y="200.7">Sin duplicados: 325</tspan></text>
+<rect x="155.0" y="255" width="430" height="58" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="19" fill="#0f172a" text-anchor="middle"><tspan x="370.0" y="290.6">Pasan el cribado: 44</tspan></text>
+<rect x="190.0" y="345" width="360" height="58" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="19" fill="#0f172a" text-anchor="middle"><tspan x="370.0" y="380.6">Leídos a texto completo: 38</tspan></text>
+<rect x="225.0" y="435" width="290" height="58" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text font-size="19" fill="#0f172a" text-anchor="middle"><tspan x="370.0" y="470.6">Incluidos en la matriz: 9</tspan></text>
+<text x="940" y="160" font-size="17" fill="#b91c1c" text-anchor="end">− 95 duplicados</text>
+<text x="940" y="250" font-size="17" fill="#b91c1c" text-anchor="end">− 281 excluidos</text>
+<text x="940" y="340" font-size="17" fill="#b91c1c" text-anchor="end">− 6 inaccesibles</text>
+<text x="940" y="430" font-size="17" fill="#b91c1c" text-anchor="end">− 29 con motivo</text>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Embudo de selección con sus pérdidas contadas</text></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Qué entrega cada tipo de canal</title><desc>Comparación de servidor de preprints, repositorio de datos, revista arbitrada y congreso según lo que garantizan y lo que no.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Qué entrega cada canal y qué no</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Elegir canal es elegir qué garantía necesita tu aporte</text>
+<rect x="30" y="100" width="216" height="200" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="138.0" y="128" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">Servidor de</text>
+<text x="138.0" y="150" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">preprints</text>
+<text x="138.0" y="178" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Sí: difusión rápida y</text>
+<text x="138.0" y="199" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">fecha pública.</text>
+<rect x="30" y="315" width="216" height="195" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="138.0" y="343" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">Límite</text>
+<text x="138.0" y="371" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">No: revisión por</text>
+<text x="138.0" y="392" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">pares.</text>
+<rect x="258" y="100" width="216" height="200" rx="10" fill="#f0eafa" stroke="#5b3aa0" stroke-width="2"/>
+<text x="366.0" y="128" font-size="18" fill="#5b3aa0" font-weight="bold" text-anchor="middle">Repositorio</text>
+<text x="366.0" y="156" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Sí: archivo, versión y</text>
+<text x="366.0" y="177" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">con frecuencia DOI.</text>
+<rect x="258" y="315" width="216" height="195" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="366.0" y="343" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">Límite</text>
+<text x="366.0" y="371" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">No: que los datos sean</text>
+<text x="366.0" y="392" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">correctos.</text>
+<rect x="486" y="100" width="216" height="200" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="594.0" y="128" font-size="18" fill="#2456a6" font-weight="bold" text-anchor="middle">Revista arbitrada</text>
+<text x="594.0" y="156" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Sí: decisión editorial</text>
+<text x="594.0" y="177" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">con revisión externa.</text>
+<rect x="486" y="315" width="216" height="195" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="594.0" y="343" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">Límite</text>
+<text x="594.0" y="371" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">No: que el resultado</text>
+<text x="594.0" y="392" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">sea verdadero.</text>
+<rect x="714" y="100" width="216" height="200" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="822.0" y="128" font-size="18" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Congreso con</text>
+<text x="822.0" y="150" font-size="18" fill="#1e7a3c" font-weight="bold" text-anchor="middle">comité</text>
+<text x="822.0" y="178" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Sí: discusión</text>
+<text x="822.0" y="199" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">presencial y actas,</text>
+<text x="822.0" y="220" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">según el caso.</text>
+<rect x="714" y="315" width="216" height="195" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="822.0" y="343" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">Límite</text>
+<text x="822.0" y="371" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">No: el mismo valor en</text>
+<text x="822.0" y="392" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">todas las disciplinas.</text>
+</svg>

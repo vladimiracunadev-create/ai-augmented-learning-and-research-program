@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Semáforo de señales de un canal dudoso</title><desc>Tres columnas de señales: verdes para seguir evaluando, ámbar para pedir más información y rojas para detenerse.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Semáforo para evaluar un canal</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Ninguna señal aislada basta; se decide por el conjunto y se deja por escrito</text>
+<rect x="30" y="100" width="290" height="330" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="175.0" y="128" font-size="18" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Seguir evaluando</text>
+<text x="175.0" y="156" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Comité editorial localizable</text>
+<text x="175.0" y="177" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">fuera del sitio</text>
+<text x="175.0" y="198" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Tarifas publicadas antes de</text>
+<text x="175.0" y="219" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">enviar</text>
+<text x="175.0" y="240" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Proceso de revisión descrito</text>
+<text x="175.0" y="261" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Indexación que confirmas en el</text>
+<text x="175.0" y="282" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">propio índice</text>
+<text x="175.0" y="303" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Política de correcciones</text>
+<rect x="335" y="100" width="290" height="330" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="480.0" y="128" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">Preguntar más</text>
+<text x="480.0" y="156" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Revista muy nueva</text>
+<text x="480.0" y="177" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Alcance muy amplio</text>
+<text x="480.0" y="198" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Plazos inusualmente cortos</text>
+<text x="480.0" y="219" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Datos de contacto escasos</text>
+<text x="480.0" y="240" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Métricas que no conoces</text>
+<rect x="640" y="100" width="290" height="330" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="785.0" y="128" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">Detenerse</text>
+<text x="785.0" y="156" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Aceptación garantizada</text>
+<text x="785.0" y="177" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Cobro sorpresa tras aceptar</text>
+<text x="785.0" y="198" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Índice o factor inventado</text>
+<text x="785.0" y="219" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Editores que niegan serlo</text>
+<text x="785.0" y="240" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Suplanta a otra revista</text>
+<text x="785.0" y="261" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Pide ceder antes de informar</text>
+<text x="785.0" y="282" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">costos</text>
+<rect x="30" y="450" width="900" height="72" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="480.0" y="477" font-size="17" fill="#495057" font-weight="bold" text-anchor="middle">Antes de enviar: dominio escrito a mano, índice consultado en su fuente y una segunda</text>
+<text x="480.0" y="498" font-size="17" fill="#495057" font-weight="bold" text-anchor="middle">persona que mire.</text>
+</svg>

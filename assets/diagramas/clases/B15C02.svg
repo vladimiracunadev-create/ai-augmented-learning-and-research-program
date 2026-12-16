@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>¿Qué supone quien lee este dato?</title><desc>Cambios compatibles e incompatibles en un contrato de datos de evidencias. Registro de evidencia {id, lesson_id, score, date}, ejemplo de la clase.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<rect x="30" y="80" width="430" height="50" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="245.0" y="112" font-size="21" text-anchor="middle" font-weight="normal" fill="#1f2937">Compatible</text>
+<rect x="500" y="80" width="430" height="50" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="715.0" y="112" font-size="21" text-anchor="middle" font-weight="normal" fill="#1f2937">Rompe a quien consume</text>
+<rect x="30" y="155" width="430" height="82" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="245.0" y="191" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">agregar campo opcional reviewer</text>
+<text x="245.0" y="213" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">(si se ignoran desconocidos)</text>
+<rect x="30" y="260" width="430" height="82" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="245.0" y="307" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">reordenar las claves del objeto</text>
+<rect x="30" y="365" width="430" height="82" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="245.0" y="401" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">agregar score_ratio</text>
+<text x="245.0" y="423" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">junto a score</text>
+<rect x="500" y="155" width="430" height="82" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="715.0" y="202" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">quitar el campo date</text>
+<rect x="500" y="260" width="430" height="82" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="715.0" y="307" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">score 81 pasa a texto "81"</text>
+<rect x="500" y="365" width="430" height="82" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="715.0" y="401" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">score 81 pasa a 0.81</text>
+<text x="715.0" y="423" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">JSON válido, significado distinto</text>
+<text x="480" y="42" font-size="25" text-anchor="middle" font-weight="bold" fill="#1f2937">¿Qué supone quien lee este dato?</text>
+<text x="480" y="518" font-size="16" text-anchor="middle" font-weight="normal" fill="#475569">Registro de evidencia {id, lesson_id, score, date}, ejemplo de la clase.</text>
+</svg>

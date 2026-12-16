@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>Un contrato propio, varias implementaciones</title><desc>Arquitectura de un adaptador con validación, reintento acotado y modo manual. Rúbrica y registro de evidencia quedan fuera de los adaptadores.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<rect x="30" y="230" width="180" height="80" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="120.0" y="265" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Servicio</text>
+<text x="120.0" y="287" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">de tutoría</text>
+<rect x="285" y="230" width="160" height="80" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="365.0" y="265" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Puerto</text>
+<text x="365.0" y="287" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">pedir_pista</text>
+<line x1="212" y1="270" x2="283" y2="270" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="530" y="85" width="190" height="66" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="625.0" y="124" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Adaptador nube</text>
+<line x1="447" y1="270" x2="528" y2="118" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="530" y="195" width="190" height="66" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="625.0" y="234" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Adaptador local</text>
+<line x1="447" y1="270" x2="528" y2="228" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="530" y="305" width="190" height="66" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="625.0" y="344" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Guía humana</text>
+<line x1="447" y1="270" x2="528" y2="338" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="530" y="415" width="190" height="66" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="625.0" y="454" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937">Doble de prueba</text>
+<line x1="447" y1="270" x2="528" y2="448" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="765" y="120" width="175" height="110" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="852.5" y="170" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">Validar</text>
+<text x="852.5" y="191" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">máx. 2 intentos</text>
+<line x1="722" y1="118" x2="763" y2="160" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<line x1="722" y1="228" x2="763" y2="190" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="765" y="330" width="175" height="110" rx="10" fill="#fee2e2" stroke="#64748b"/>
+<text x="852.5" y="370" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">Si no cumple:</text>
+<text x="852.5" y="391" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">guía fija</text>
+<text x="852.5" y="411" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">y registro</text>
+<line x1="852" y1="232" x2="852" y2="328" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<text x="480" y="42" font-size="25" text-anchor="middle" font-weight="bold" fill="#1f2937">Un contrato propio, varias implementaciones</text>
+<text x="480" y="518" font-size="16" text-anchor="middle" font-weight="normal" fill="#475569">Rúbrica y registro de evidencia quedan fuera de los adaptadores.</text>
+</svg>

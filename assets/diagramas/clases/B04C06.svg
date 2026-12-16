@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Presentación conjunta de resultados mixtos</title><desc>Tabla que alinea resultados de encuesta, hallazgos de entrevistas y la inferencia conjunta del ejemplo ficticio</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><rect x="30" y="75" width="290" height="56" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="18" fill="#0f172a" text-anchor="middle"><tspan x="175.0" y="109.3">Encuesta (80 respuestas)</tspan></text>
+<rect x="335" y="75" width="290" height="56" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="18" fill="#0f172a" text-anchor="middle"><tspan x="480.0" y="109.3">Entrevistas (12)</tspan></text>
+<rect x="640" y="75" width="290" height="56" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text font-size="18" fill="#0f172a" text-anchor="middle"><tspan x="785.0" y="109.3">Inferencia conjunta</tspan></text>
+<rect x="30" y="150" width="290" height="108" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="175.0" y="199.3">45 % marca «miedo a una</tspan><tspan x="175.0" y="220.6">acusación»</tspan></text>
+<rect x="335" y="150" width="290" height="108" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="480.0" y="188.7">Dejar de usarla es la opción</tspan><tspan x="480.0" y="209.9">segura ante la duda sobre</tspan><tspan x="480.0" y="231.2">plagio</tspan></text>
+<rect x="640" y="150" width="290" height="108" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="785.0" y="199.3">Publicar reglas de uso por</tspan><tspan x="785.0" y="220.6">curso</tspan></text>
+<rect x="30" y="275" width="290" height="108" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="175.0" y="334.9">20 % marca «no sé usarla»</tspan></text>
+<rect x="335" y="275" width="290" height="108" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="480.0" y="324.3">3 entrevistas: no sabe cómo</tspan><tspan x="480.0" y="345.6">usarla</tspan></text>
+<rect x="640" y="275" width="290" height="108" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="785.0" y="334.9">Taller pequeño, no central</tspan></text>
+<rect x="30" y="400" width="290" height="108" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="175.0" y="459.9">40 de 120 no respondieron</tspan></text>
+<rect x="335" y="400" width="290" height="108" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="480.0" y="449.3">Caso negativo: siguió porque</tspan><tspan x="480.0" y="470.6">había reglas por escrito</tspan></text>
+<rect x="640" y="400" width="290" height="108" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="785.0" y="449.3">Cautela con la prevalencia;</tspan><tspan x="785.0" y="470.6">el mecanismo gana apoyo</tspan></text>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Presentación conjunta de resultados mixtos</text></svg>

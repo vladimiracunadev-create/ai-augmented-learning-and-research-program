@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Cómo se degrada una afirmación al citarse en cadena</title><desc>Ejemplo ficticio: un hallazgo acotado pasa por una revisión, un informe y una respuesta de IA y pierde sus condiciones en cada paso.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">La afirmación que se infla al pasar de mano</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Ejemplo ficticio. En cada salto se cae una condición</text>
+<rect x="30" y="90" width="900" height="96" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="480.0" y="117" font-size="17" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Estudio original</text>
+<text x="480.0" y="144" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">«En 40 estudiantes de un curso, la puntuación subió 6 puntos en la semana 2.»</text>
+<line x1="480" y1="187" x2="480" y2="201" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="202" width="900" height="96" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="480.0" y="229" font-size="17" fill="#8a6100" font-weight="bold" text-anchor="middle">Revisión que lo cita</text>
+<text x="480.0" y="256" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">«La herramienta mejora la puntuación de estudiantes.»</text>
+<line x1="480" y1="299" x2="480" y2="313" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="314" width="900" height="96" rx="10" fill="#f0eafa" stroke="#5b3aa0" stroke-width="2"/>
+<text x="480.0" y="341" font-size="17" fill="#5b3aa0" font-weight="bold" text-anchor="middle">Informe institucional</text>
+<text x="480.0" y="368" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">«Está demostrado que la herramienta mejora el aprendizaje.»</text>
+<line x1="480" y1="411" x2="480" y2="425" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="426" width="900" height="96" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="480.0" y="453" font-size="17" fill="#a32b1d" font-weight="bold" text-anchor="middle">Respuesta de un chatbot</text>
+<text x="480.0" y="480" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">«La evidencia científica muestra mejoras duraderas en el aprendizaje.»</text>
+</svg>

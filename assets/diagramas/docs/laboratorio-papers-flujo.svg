@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Flujo del laboratorio de papers</title><desc>Secuencia de comandos: paper-init, edición humana, paper-audit, paper-checklist, paper-manifest y paper-verify.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">El expediente de principio a fin</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Qué hace la máquina (azul) y qué solo puedes hacer tú (ámbar)</text>
+<rect x="30" y="105" width="280" height="155" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="170.0" y="133" font-size="18" fill="#2456a6" font-weight="bold" text-anchor="middle">paper-init</text>
+<text x="170.0" y="161" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Crea carpeta y plantillas</text>
+<text x="170.0" y="182" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">vacías</text>
+<line x1="312" y1="183" x2="338" y2="183" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="340" y="105" width="280" height="155" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="480.0" y="133" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">Trabajas</text>
+<text x="480.0" y="161" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Protocolo, datos, lectura de</text>
+<text x="480.0" y="182" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">fuentes</text>
+<line x1="622" y1="183" x2="648" y2="183" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="650" y="105" width="280" height="155" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="790.0" y="133" font-size="18" fill="#2456a6" font-weight="bold" text-anchor="middle">paper-audit</text>
+<text x="790.0" y="161" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Lista afirmaciones pendientes</text>
+<rect x="30" y="310" width="280" height="155" rx="10" fill="#fdf3dc" stroke="#8a6100" stroke-width="2"/>
+<text x="170.0" y="338" font-size="18" fill="#8a6100" font-weight="bold" text-anchor="middle">Revisas</text>
+<text x="170.0" y="366" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Abres cada fuente y cotejas</text>
+<line x1="312" y1="388" x2="338" y2="388" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="340" y="310" width="280" height="155" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="480.0" y="338" font-size="18" fill="#2456a6" font-weight="bold" text-anchor="middle">paper-manifest</text>
+<text x="480.0" y="366" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Calcula SHA-256 de cada</text>
+<text x="480.0" y="387" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">archivo</text>
+<line x1="622" y1="388" x2="648" y2="388" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="650" y="310" width="280" height="155" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="790.0" y="338" font-size="18" fill="#2456a6" font-weight="bold" text-anchor="middle">paper-verify</text>
+<text x="790.0" y="366" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Compara la carpeta con el</text>
+<text x="790.0" y="387" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">manifiesto</text>
+<line x1="790" y1="262" x2="790" y2="285" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<text x="480" y="295" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">continúa en la fila inferior</text>
+<rect x="30" y="480" width="900" height="48" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<text x="480.0" y="506" font-size="16" fill="#495057" font-weight="bold" text-anchor="middle">paper-checklist se corre en cualquier momento; ningún comando envía nada.</text>
+</svg>

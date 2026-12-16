@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Tres estructuras causales, tres decisiones de ajuste</title><desc>Diagramas de confusión, mediación y colisión con la consecuencia de ajustar por la tercera variable</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><text x="165" y="95" font-size="21" fill="#334155" text-anchor="middle" font-weight="bold">Confusión</text>
+<rect x="75" y="125" width="180" height="64" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="165.0" y="162.9">Nivel previo</tspan></text>
+<rect x="20" y="340" width="130" height="64" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="85.0" y="377.9">Usa tutor</tspan></text>
+<rect x="180" y="340" width="130" height="64" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="245.0" y="377.9">Aprueba</tspan></text>
+<line x1="130" y1="189" x2="85" y2="340" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="200" y1="189" x2="245" y2="340" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="165" y="460" font-size="18" fill="#15803d" text-anchor="middle">ajustar ayuda</text>
+<text x="480" y="95" font-size="21" fill="#334155" text-anchor="middle" font-weight="bold">Mediación</text>
+<rect x="400" y="125" width="160" height="64" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="480.0" y="162.9">Usa tutor</tspan></text>
+<rect x="400" y="235" width="160" height="64" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="480.0" y="272.9">Práctica</tspan></text>
+<rect x="400" y="340" width="160" height="64" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="480.0" y="377.9">Aprueba</tspan></text>
+<line x1="480" y1="189" x2="480" y2="235" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="480" y1="299" x2="480" y2="340" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="480" y="460" font-size="18" fill="#b91c1c" text-anchor="middle">ajustar resta efecto</text>
+<text x="795" y="95" font-size="21" fill="#334155" text-anchor="middle" font-weight="bold">Colisión</text>
+<rect x="645" y="125" width="140" height="64" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="715.0" y="162.9">Expediente</tspan></text>
+<rect x="805" y="125" width="140" height="64" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="875.0" y="162.9">Propuesta</tspan></text>
+<rect x="715" y="340" width="160" height="64" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text font-size="17" fill="#0f172a" text-anchor="middle"><tspan x="795.0" y="377.9">Admisión</tspan></text>
+<line x1="715" y1="189" x2="770" y2="340" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<line x1="875" y1="189" x2="820" y2="340" stroke="#334155" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="795" y="460" font-size="18" fill="#b91c1c" text-anchor="middle">seleccionar crea sesgo</text>
+<line x1="322" y1="80" x2="322" y2="480" stroke="#cbd5e1" stroke-width="2.5"/>
+<line x1="630" y1="80" x2="630" y2="480" stroke="#cbd5e1" stroke-width="2.5"/>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Tres estructuras causales, tres decisiones de ajuste</text></svg>

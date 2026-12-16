@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>Cinco peldaños de desvanecimiento</title>
+<desc>Cuadrícula de cinco ejercicios por cuatro pasos; en cada fila se deja un paso final más por resolver, hasta llegar al problema en blanco.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="42" font-size="24" font-weight="700" text-anchor="middle" fill="#0f172a">Cinco peldaños de desvanecimiento</text>
+<text x="480" y="88" font-size="19" text-anchor="middle" fill="#0f172a">Verde: paso dado · Naranja: paso que produce quien aprende</text>
+<rect x="120" y="112" width="196" height="55" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="218.0" y="145.4" font-size="17" text-anchor="middle" fill="#0f172a">Proporción</text>
+<rect x="328" y="112" width="196" height="55" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="426.0" y="145.4" font-size="17" text-anchor="middle" fill="#0f172a">Error estándar</text>
+<rect x="536" y="112" width="196" height="55" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="634.0" y="145.4" font-size="17" text-anchor="middle" fill="#0f172a">Intervalo</text>
+<rect x="744" y="112" width="196" height="55" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="842.0" y="145.4" font-size="17" text-anchor="middle" fill="#0f172a">Interpretación</text>
+<text x="60" y="220" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="700">E0</text>
+<rect x="120" y="185" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="218.0" y="216.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<rect x="328" y="185" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="426.0" y="216.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<rect x="536" y="185" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="634.0" y="216.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<rect x="744" y="185" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="842.0" y="216.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<text x="60" y="284" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="700">E1</text>
+<rect x="120" y="249" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="218.0" y="280.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<rect x="328" y="249" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="426.0" y="280.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<rect x="536" y="249" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="634.0" y="280.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<rect x="744" y="249" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="842.0" y="280.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<text x="60" y="348" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="700">E2</text>
+<rect x="120" y="313" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="218.0" y="344.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<rect x="328" y="313" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="426.0" y="344.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<rect x="536" y="313" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="634.0" y="344.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<rect x="744" y="313" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="842.0" y="344.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<text x="60" y="412" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="700">E3</text>
+<rect x="120" y="377" width="196" height="52" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="218.0" y="408.6" font-size="16" text-anchor="middle" fill="#0f172a">dado</text>
+<rect x="328" y="377" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="426.0" y="408.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<rect x="536" y="377" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="634.0" y="408.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<rect x="744" y="377" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="842.0" y="408.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<text x="60" y="476" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="700">E4</text>
+<rect x="120" y="441" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="218.0" y="472.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<rect x="328" y="441" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="426.0" y="472.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<rect x="536" y="441" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="634.0" y="472.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<rect x="744" y="441" width="196" height="52" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="842.0" y="472.6" font-size="16" text-anchor="middle" fill="#0f172a">por hacer</text>
+<text x="480" y="525" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="700">Desvanecimiento hacia atrás: se retira primero el último paso</text>
+</svg>

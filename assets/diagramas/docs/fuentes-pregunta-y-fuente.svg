@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>La fuente adecuada depende de la pregunta</title><desc>Cuatro preguntas típicas emparejadas con la fuente primaria adecuada para cada una.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">No hay mejor fuente en abstracto</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Primero se escribe la pregunta; después se elige dónde buscar</text>
+<rect x="30" y="92" width="330" height="96" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="195.0" y="119" font-size="17" fill="#2456a6" font-weight="bold" text-anchor="middle">¿Qué exige hoy esta revista?</text>
+<line x1="363" y1="140" x2="438" y2="140" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="442" y="92" width="488" height="96" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="686.0" y="119" font-size="17" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Sus instrucciones para autores</text>
+<text x="686.0" y="146" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Con fecha de consulta</text>
+<rect x="30" y="202" width="330" height="96" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="195.0" y="229" font-size="17" fill="#2456a6" font-weight="bold" text-anchor="middle">¿Qué encontró este estudio?</text>
+<line x1="363" y1="250" x2="438" y2="250" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="442" y="202" width="488" height="96" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="686.0" y="229" font-size="17" fill="#1e7a3c" font-weight="bold" text-anchor="middle">El artículo y sus materiales</text>
+<text x="686.0" y="256" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Con página, tabla o figura</text>
+<rect x="30" y="312" width="330" height="96" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="195.0" y="339" font-size="17" fill="#2456a6" font-weight="bold" text-anchor="middle">¿Qué se sabe en conjunto?</text>
+<line x1="363" y1="360" x2="438" y2="360" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="442" y="312" width="488" height="96" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="686.0" y="339" font-size="17" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Una revisión sistemática</text>
+<text x="686.0" y="366" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Con su estrategia y su fecha de corte</text>
+<rect x="30" y="422" width="330" height="96" rx="10" fill="#e8f0fb" stroke="#2456a6" stroke-width="2"/>
+<text x="195.0" y="449" font-size="17" fill="#2456a6" font-weight="bold" text-anchor="middle">¿Qué hace esta función?</text>
+<line x1="363" y1="470" x2="438" y2="470" stroke="#495057" stroke-width="2" marker-end="url(#f)"/>
+<rect x="442" y="422" width="488" height="96" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="686.0" y="449" font-size="17" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Documentación oficial y el código</text>
+<text x="686.0" y="476" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Con versión, y ejecutándola</text>
+</svg>

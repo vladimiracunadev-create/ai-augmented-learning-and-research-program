@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>De una respuesta a una afirmación sobre el programa</title><desc>Cadena de argumento de validez desde la respuesta de un estudiante hasta la afirmación sobre el programa. Esquema basado en el enfoque de argumento de validez (Kane, 2013).</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<rect x="20" y="140" width="152" height="100" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="96.0" y="185" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">Respuesta</text>
+<text x="96.0" y="206" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">sin IA</text>
+<line x1="172" y1="190" x2="210" y2="190" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="106" y="310" width="172" height="80" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="192.0" y="345" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">¿se puntuó</text>
+<text x="192.0" y="366" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">bien?</text>
+<line x1="192" y1="306" x2="192" y2="198" stroke="#475569" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<rect x="212" y="140" width="152" height="100" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="288.0" y="196" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">Puntuación</text>
+<line x1="364" y1="190" x2="402" y2="190" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="298" y="310" width="172" height="80" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="384.0" y="345" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">¿valdría con</text>
+<text x="384.0" y="366" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">otras tareas?</text>
+<line x1="384" y1="306" x2="384" y2="198" stroke="#475569" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<rect x="404" y="140" width="152" height="100" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="480.0" y="185" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">Desempeño</text>
+<text x="480.0" y="206" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">en el dominio</text>
+<line x1="556" y1="190" x2="594" y2="190" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="490" y="310" width="172" height="80" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="576.0" y="345" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">¿se parece a</text>
+<text x="576.0" y="366" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">investigar?</text>
+<line x1="576" y1="306" x2="576" y2="198" stroke="#475569" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<rect x="596" y="140" width="152" height="100" rx="10" fill="#fef3c7" stroke="#64748b"/>
+<text x="672.0" y="196" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">Competencia</text>
+<line x1="748" y1="190" x2="786" y2="190" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="682" y="310" width="172" height="80" rx="10" fill="#f3f4f6" stroke="#64748b"/>
+<text x="768.0" y="345" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">¿se debe al</text>
+<text x="768.0" y="366" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">programa?</text>
+<line x1="768" y1="306" x2="768" y2="198" stroke="#475569" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<rect x="788" y="140" width="152" height="100" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="864.0" y="185" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">Efecto del</text>
+<text x="864.0" y="206" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937">programa</text>
+<text x="480" y="455" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f2937">Cada flecha necesita su propia evidencia: la cadena vale lo que su eslabón más débil</text>
+<text x="480" y="42" font-size="25" text-anchor="middle" font-weight="bold" fill="#1f2937">De una respuesta a una afirmación sobre el programa</text>
+<text x="480" y="518" font-size="16" text-anchor="middle" font-weight="normal" fill="#475569">Esquema basado en el enfoque de argumento de validez (Kane, 2013).</text>
+</svg>

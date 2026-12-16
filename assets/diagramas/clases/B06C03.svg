@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Signo opuesto no siempre es contradicción</title><desc>Grafo de cinco relaciones ficticias sobre pistas, retención y velocidad, con su población y la clasificación de cada par opuesto</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><rect x="40" y="235" width="190" height="80" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+<text font-size="21" fill="#0f172a" text-anchor="middle"><tspan x="135.0" y="282.4">pistas</tspan></text>
+<rect x="720" y="120" width="200" height="80" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="820.0" y="167.0">retención</tspan></text>
+<rect x="720" y="385" width="200" height="80" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text font-size="20" fill="#0f172a" text-anchor="middle"><tspan x="820.0" y="432.0">velocidad</tspan></text>
+<line x1="230" y1="250" x2="720" y2="135" stroke="#15803d" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="470" y="110" font-size="17" fill="#15803d" text-anchor="middle">F1: mejora, novatos</text>
+<line x1="230" y1="262" x2="720" y2="160" stroke="#b45309" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#f)"/>
+<text x="470" y="184" font-size="17" fill="#b45309" text-anchor="middle">F2: no mejora, expertos</text>
+<line x1="230" y1="274" x2="720" y2="188" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="530" y="262" font-size="17" fill="#b91c1c" text-anchor="middle">F3: no mejora, novatos</text>
+<line x1="230" y1="290" x2="720" y2="410" stroke="#15803d" stroke-width="2.5" marker-end="url(#f)"/>
+<text x="520" y="332" font-size="17" fill="#15803d" text-anchor="middle">F4: mejora, población ?</text>
+<line x1="230" y1="304" x2="720" y2="445" stroke="#334155" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#f)"/>
+<text x="420" y="428" font-size="17" fill="#334155" text-anchor="middle">F5: no mejora, novatos</text>
+<text x="480" y="500" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">F1–F2: condiciones distintas · F1–F3: candidata · F4–F5: indeterminada</text>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Signo opuesto no siempre es contradicción</text></svg>

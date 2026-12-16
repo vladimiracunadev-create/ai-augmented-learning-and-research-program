@@ -6,7 +6,7 @@ Programa de aprendizaje para que investigadores independientes, profesionales y 
 
 ## Qué incluye
 
-- 30 bloques, 90 clases (312 horas orientativas incluyendo práctica inicial; investigación real adicional).
+- 30 bloques de 3 a 7 clases, 127 clases en total (460 horas orientativas incluyendo práctica inicial; investigación real adicional). Cada clase trae diagrama SVG, ejemplo trabajado, ejercicios graduados, rúbrica, fuentes de apoyo y solución orientativa.
 - Rutas de nivel fundamental, intermedio, profesional, especialista, avanzado tipo magíster, investigador de nivel doctoral e investigación avanzada. Los niveles son **referencias formativas internas**, no grados, acreditaciones ni equivalencias certificadas.
 - 9 criterios de evaluación, exigencias no compensables y portafolio trazable.
 - Dieciséis perfiles de agentes en Markdown, un flujo de trabajo asistido manualmente y una skill portable.
@@ -14,6 +14,18 @@ Programa de aprendizaje para que investigadores independientes, profesionales y 
 - Plantillas de investigación, revisión, defensa, declaración IA y protocolo de integración.
 - Búsqueda textual local para estudiar las clases. Exportación JSONL de fragmentos para indexación vectorial posterior; no requiere conexión ni genera embeddings automáticamente.
 - Prompt maestro para profundizar las clases, incorporar adaptadores reales y conectar con otros programas sin romperlos.
+
+## Navegar el programa
+
+| Quiero | Entrada |
+|---|---|
+| Ver todas las clases, bloque por bloque | [Índice general](curriculum/INDEX.md) |
+| Empezar a estudiar | [Guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md) → [B01C01](curriculum/01-fundamentos-y-cognicion/B01C01-epistemologia-y-conocimiento.md) |
+| Elegir un recorrido según mi objetivo | [Rutas de aprendizaje](docs/RUTAS_DE_APRENDIZAJE.md) |
+| Acompañar o enseñar | [Guía del formador](docs/GUIA_DEL_FORMADOR.md) |
+| Buscar un término | [Glosario](docs/GLOSARIO.md) |
+| Leer la documentación completa | [docs/](docs/README.md) |
+| Instalar la CLI | [INSTALL.md](INSTALL.md) |
 
 ## Empezar (Windows, macOS, Linux y Chromebook con Linux)
 
@@ -56,6 +68,6 @@ Consulta [fuentes](docs/FUENTES.md), [arquitectura](docs/ARQUITECTURA.md), [vali
 
 - [Grados y trayectorias científicas](docs/GRADOS-Y-TRAYECTORIAS.md), [ecosistema de publicación](docs/PUBLICACION-CIENTIFICA.md) y [laboratorio de papers](docs/LABORATORIO-PAPERS.md).
 - [22 plantillas por tipo de producción](templates/publication/README.md), Markdown y LaTeX por tipo, catálogo Word y PDF imprimible.
-- 90 clases en total; 42 de ellas cuentan con soluciones orientativas separadas.
+- 127 clases en total; las 127 cuentan con soluciones orientativas separadas.
 - Comandos paper-init, paper-audit, paper-checklist, paper-budget, paper-metrics, paper-manifest y paper-verify. No realizan publicación, verificación remota ni llamadas IA.
 - El programa permite desarrollar y evaluar capacidades y evidencias; el grado oficial exige institución competente.

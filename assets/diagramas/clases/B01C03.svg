@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>Pruebas que discriminan entre hipótesis</title>
+<desc>Matriz de tres pruebas por cuatro hipótesis sobre un proceso lento; los resultados observados dejan viva la hipótesis de la actualización del motor.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="42" font-size="24" font-weight="700" text-anchor="middle" fill="#0f172a">Pruebas que discriminan entre hipótesis</text>
+<text x="480" y="90" font-size="20" text-anchor="middle" fill="#0f172a">¿Qué predice cada hipótesis en cada prueba?</text>
+<rect x="20" y="130" width="150" height="70" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="95.0" y="170.6" font-size="16" text-anchor="middle" fill="#0f172a">Prueba</text>
+<rect x="175" y="130" width="150" height="70" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="250.0" y="170.6" font-size="16" text-anchor="middle" fill="#0f172a">H1 índice</text>
+<rect x="330" y="130" width="150" height="70" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="405.0" y="170.6" font-size="16" text-anchor="middle" fill="#0f172a">H2 motor</text>
+<rect x="485" y="130" width="150" height="70" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="560.0" y="170.6" font-size="16" text-anchor="middle" fill="#0f172a">H3 copia</text>
+<rect x="640" y="130" width="150" height="70" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="715.0" y="170.6" font-size="16" text-anchor="middle" fill="#0f172a">H4 sucursal</text>
+<rect x="795" y="130" width="150" height="70" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="870.0" y="170.6" font-size="16" text-anchor="middle" fill="#0f172a">Observado</text>
+<rect x="20" y="208" width="150" height="70" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="95.0" y="248.6" font-size="16" text-anchor="middle" fill="#0f172a">P3 contar filas</text>
+<rect x="175" y="208" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="250.0" y="248.6" font-size="16" text-anchor="middle" fill="#0f172a">sin salto</text>
+<rect x="330" y="208" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="405.0" y="248.6" font-size="16" text-anchor="middle" fill="#0f172a">sin salto</text>
+<rect x="485" y="208" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="560.0" y="248.6" font-size="16" text-anchor="middle" fill="#0f172a">sin salto</text>
+<rect x="640" y="208" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="715.0" y="248.6" font-size="16" text-anchor="middle" fill="#0f172a">salto</text>
+<rect x="795" y="208" width="150" height="70" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="870.0" y="248.6" font-size="16" text-anchor="middle" fill="#0f172a">+2,9 %</text>
+<rect x="20" y="286" width="150" height="70" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="95.0" y="326.6" font-size="16" text-anchor="middle" fill="#0f172a">P1 sin copia</text>
+<rect x="175" y="286" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="250.0" y="326.6" font-size="16" text-anchor="middle" fill="#0f172a">lento</text>
+<rect x="330" y="286" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="405.0" y="326.6" font-size="16" text-anchor="middle" fill="#0f172a">lento</text>
+<rect x="485" y="286" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="560.0" y="326.6" font-size="16" text-anchor="middle" fill="#0f172a">rápido</text>
+<rect x="640" y="286" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="715.0" y="326.6" font-size="16" text-anchor="middle" fill="#0f172a">lento</text>
+<rect x="795" y="286" width="150" height="70" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="870.0" y="326.6" font-size="16" text-anchor="middle" fill="#0f172a">174 min</text>
+<rect x="20" y="364" width="150" height="70" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="95.0" y="404.6" font-size="16" text-anchor="middle" fill="#0f172a">P2 motor previo</text>
+<rect x="175" y="364" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="250.0" y="404.6" font-size="16" text-anchor="middle" fill="#0f172a">lento</text>
+<rect x="330" y="364" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="405.0" y="404.6" font-size="16" text-anchor="middle" fill="#0f172a">rápido</text>
+<rect x="485" y="364" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="560.0" y="404.6" font-size="16" text-anchor="middle" fill="#0f172a">rápido</text>
+<rect x="640" y="364" width="150" height="70" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="715.0" y="404.6" font-size="16" text-anchor="middle" fill="#0f172a">lento</text>
+<rect x="795" y="364" width="150" height="70" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="870.0" y="404.6" font-size="16" text-anchor="middle" fill="#0f172a">43 min</text>
+<rect x="330" y="460" width="300" height="58" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="480.0" y="495.6" font-size="19" text-anchor="middle" fill="#0f172a">Queda viva H2: el motor</text>
+</svg>

@@ -3,7 +3,7 @@
 Este repositorio es un programa de aprendizaje. Todos los objetivos del prompt maestro son alcance de la primera versión, no releases futuras. Completar prioridades en función de la utilidad formativa y documentar evidencia y limitaciones.
 
 ## Base disponible
-- 30 bloques, 90 clases, 312 horas orientativas y 42 soluciones separadas.
+- 30 bloques, 127 clases, 460 horas orientativas y 127 soluciones separadas.
 - CLI local, perfiles manuales de IA, laboratorio sintético y de papers.
 - Plantillas Markdown/LaTeX, catálogo Word/PDF, corpus JSONL y pruebas.
 

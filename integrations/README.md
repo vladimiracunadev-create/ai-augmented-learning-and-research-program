@@ -1,6 +1,6 @@
 # Integración no destructiva
 
-El programa puede complementar otros itinerarios; no clones sus 90 clases en cada repositorio. Conserva la estructura, contenidos, convenciones, licencias, historial, identificadores y dependencias del repositorio destino.
+El programa puede complementar otros itinerarios; no clones sus 127 clases en cada repositorio. Conserva la estructura, contenidos, convenciones, licencias, historial, identificadores y dependencias del repositorio destino.
 
 1. Trabaja en una rama y registra el estado de tests inicial.
 2. Lee README, AGENTS.md, programa, índice, clases, laboratorios, agentes, skills y fuentes.
@@ -14,3 +14,45 @@ El programa puede complementar otros itinerarios; no clones sus 90 clases en cad
 Ejemplos: academia de IA → metodología y reproducibilidad; blockchain → experimentación y crítica de supuestos; psicometría → validez de instrumentos y ética; educación escolar → adaptar nivel y edad, sin imponer exigencia doctoral.
 
 `mapping.example.json` muestra un contrato mínimo (IDs ficticios).
+
+## Procedimiento de una integración, paso a paso
+1. **Fotografía inicial.** Anota commit del destino, comando de pruebas y su resultado. Si ya hay pruebas fallando, regístralo antes de tocar nada para no atribuírtelo después.
+2. **Inventario.** Lista las lecciones del destino con su identificador y su objetivo real, leído de la lección y no inferido del título.
+3. **Cruce.** Recorre las competencias de este programa usando los IDs de `curriculum/catalog.json` y clasifica cada una: cubierta, parcial, ausente o fuera de alcance.
+4. **Acción por fila.** Cubierta: no se toca o se enlaza. Parcial: se amplía la lección existente. Ausente: se propone una lección nueva. Fuera de alcance: se deja escrito el motivo.
+5. **Piloto.** Integra una sola competencia de principio a fin, con su tarea sin IA y su evidencia. Pide revisión humana antes de repetir el patrón.
+6. **Verificación.** Vuelve a correr las pruebas, comprueba enlaces y compara identificadores antes y después.
+7. **Informe.** Entrega matriz, cambios hechos, cambios descartados y pendientes.
+
+## Cómo leer `mapping.example.json`
+El archivo tiene `program_version`, `destination` y una lista `mappings`. Cada elemento lleva:
+
+| Campo | Significado | Valor en el ejemplo |
+|---|---|---|
+| `competency` | ID de una clase de este programa | `B04C01`, `B07C01` |
+| `existing_lesson` | Identificador en el destino, o `null` si no hay equivalente | `LESSON-001` (ficticio), `null` |
+| `status` | Resultado del cruce | `partial`, `missing` |
+| `action` | Qué se propone hacer | `extend`, `add` |
+| `evidence` | Qué justifica o condiciona la acción | Texto breve |
+
+Puedes comprobar que tu archivo es JSON válido con `python -m json.tool ruta/a/tu-mapping.json`. La CLI de este programa no lee ni aplica estos mapeos: son un documento de trabajo.
+
+## Ejemplo ficticio
+Destino inventado: un curso introductorio de análisis de datos con 12 lecciones.
+
+| Competencia buscada | Lección del destino | Estado | Acción | Evidencia exigida |
+|---|---|---|---|---|
+| Formular hipótesis contrastables | L03 "Preguntas con datos" | parcial | Añadir una sección sobre condición de refutación | Ejercicio sin IA: reescribir tres preguntas irrefutables |
+| Reproducir un análisis | ninguna | ausente | Proponer laboratorio nuevo | Otra persona obtiene la misma tabla desde una copia limpia |
+| Leer gráficos descriptivos | L05 "Visualización" | cubierta | Ninguna | No aplica |
+| Preparar una defensa doctoral | ninguna | fuera de alcance | Ninguna; el curso es introductorio | Motivo registrado |
+
+Resultado: de cuatro filas, solo dos generan trabajo. Ese es el efecto buscado por una integración no destructiva.
+
+## Errores frecuentes
+- **Cruzar por títulos.** Dos lecciones llamadas "Método" pueden no compartir objetivo; hay que leer qué se le pide hacer al estudiante.
+- **Crear una lección por cada competencia**, con lo que el destino se duplica y queda sin mantenedor.
+- **Renumerar para intercalar.** Rompe enlaces, progreso guardado y referencias externas.
+- **Trasladar la exigencia sin adaptarla.** Una rúbrica doctoral en un curso escolar no eleva la calidad: la vuelve inaplicable.
+- **Copiar material sin revisar licencias** en ambos sentidos.
+- **Declarar la integración terminada porque pasan las pruebas.** Las pruebas no evalúan si la lección enseña; para eso está la revisión humana.

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Desempeño asistido y autónomo en el conjunto sintético</title><desc>Barras con los promedios del conjunto ficticio del repositorio: asistido y autónomo por modalidad, con brechas de 0, 23,67 y 5,33 puntos.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Lo que devuelve run.py report</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">Conjunto sintético del repositorio, n = 3 por grupo. Describe números inventados; no es un hallazgo</text>
+<rect x="300" y="88" width="22" height="16" fill="#8a6100"/>
+<text x="330" y="102" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="start">Con ayuda</text>
+<rect x="450" y="88" width="22" height="16" fill="#2456a6"/>
+<text x="480" y="102" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="start">Sin ayuda, después</text>
+<text x="30" y="178" font-size="18" fill="#1f2933" font-weight="bold" text-anchor="start">sin_ia</text>
+<rect x="185" y="130" width="421.2" height="40" fill="#8a6100"/>
+<text x="614.2" y="157" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="start">81,00</text>
+<rect x="185" y="178" width="421.2" height="40" fill="#2456a6"/>
+<text x="614.2" y="205" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="start">81,00</text>
+<text x="770" y="178" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="start">brecha 0,00</text>
+<text x="30" y="308" font-size="18" fill="#1f2933" font-weight="bold" text-anchor="start">ia_directa</text>
+<rect x="185" y="260" width="485.31600000000003" height="40" fill="#8a6100"/>
+<text x="678.316" y="287" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="start">93,33</text>
+<rect x="185" y="308" width="362.28400000000005" height="40" fill="#2456a6"/>
+<text x="555.2840000000001" y="335" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="start">69,67</text>
+<text x="770" y="308" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="start">brecha 23,67</text>
+<text x="30" y="438" font-size="18" fill="#1f2933" font-weight="bold" text-anchor="start">ia_socratica</text>
+<rect x="185" y="390" width="454.116" height="40" fill="#8a6100"/>
+<text x="647.116" y="417" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="start">87,33</text>
+<rect x="185" y="438" width="426.40000000000003" height="40" fill="#2456a6"/>
+<text x="619.4000000000001" y="465" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="start">82,00</text>
+<text x="770" y="438" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="start">brecha 5,33</text>
+</svg>

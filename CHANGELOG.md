@@ -1,7 +1,8 @@
 # Changelog
 
 ## 0.1.0 — Versión inicial (en construcción)
-- Programa académico de 30 bloques, 90 clases y 312 horas orientativas.
+- Programa académico de 30 bloques, 127 clases (de 3 a 7 por bloque) y 460 horas orientativas.
+- Clases desarrolladas con diagrama SVG, ejercicios graduados, rúbrica, fuentes de apoyo, solución orientativa y navegación; README por bloque, índice, guías, rutas y glosario.
 - Aprendizaje autónomo, rutas por competencias, evaluación, portafolio y validación científica.
 - Grados académicos, trayectorias avanzadas, investigación independiente, ciencia abierta y publicación.
 - CLI local, 16 perfiles de agentes, laboratorios, datos sintéticos y corpus JSONL.

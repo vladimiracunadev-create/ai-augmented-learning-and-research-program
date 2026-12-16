@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Misma batería, dos versiones del prompt</title><desc>Comparación caso a caso de dos versiones de un prompt sobre doce casos ficticios, con una mejora total y una regresión</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><text x="340" y="100" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">8 casos con respuesta</text>
+<text x="740" y="100" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">4 casos sin respuesta</text>
+<text x="100" y="195" font-size="26" fill="#334155" text-anchor="middle" font-weight="bold">v1</text>
+<rect x="166" y="150" width="36" height="70" fill="#15803d"/>
+<rect x="210" y="150" width="36" height="70" fill="#15803d"/>
+<rect x="254" y="150" width="36" height="70" fill="#15803d"/>
+<rect x="298" y="150" width="36" height="70" fill="#15803d"/>
+<rect x="342" y="150" width="36" height="70" fill="#15803d"/>
+<rect x="386" y="150" width="36" height="70" fill="#15803d"/>
+<rect x="430" y="150" width="36" height="70" fill="#15803d"/>
+<rect x="474" y="150" width="36" height="70" fill="#b91c1c"/>
+<rect x="655" y="150" width="36" height="70" fill="#15803d"/>
+<rect x="699" y="150" width="36" height="70" fill="#b91c1c"/>
+<rect x="743" y="150" width="36" height="70" fill="#b91c1c"/>
+<rect x="787" y="150" width="36" height="70" fill="#b91c1c"/>
+<text x="900" y="195" font-size="20" fill="#334155" text-anchor="middle">8/12</text>
+<text x="100" y="335" font-size="26" fill="#334155" text-anchor="middle" font-weight="bold">v2</text>
+<rect x="166" y="290" width="36" height="70" fill="#15803d"/>
+<rect x="210" y="290" width="36" height="70" fill="#15803d"/>
+<rect x="254" y="290" width="36" height="70" fill="#15803d"/>
+<rect x="298" y="290" width="36" height="70" fill="#15803d"/>
+<rect x="342" y="290" width="36" height="70" fill="#15803d"/>
+<rect x="386" y="290" width="36" height="70" fill="#15803d"/>
+<rect x="430" y="290" width="36" height="70" fill="#b91c1c"/>
+<rect x="474" y="290" width="36" height="70" fill="#b91c1c"/>
+<rect x="655" y="290" width="36" height="70" fill="#15803d"/>
+<rect x="699" y="290" width="36" height="70" fill="#15803d"/>
+<rect x="743" y="290" width="36" height="70" fill="#15803d"/>
+<rect x="787" y="290" width="36" height="70" fill="#15803d"/>
+<text x="900" y="335" font-size="20" fill="#334155" text-anchor="middle">10/12</text>
+<rect x="180" y="432" width="22" height="22" fill="#15803d"/>
+<text x="214" y="450" font-size="17" fill="#334155" text-anchor="start">conducta correcta</text>
+<rect x="450" y="432" width="22" height="22" fill="#b91c1c"/>
+<text x="484" y="450" font-size="17" fill="#334155" text-anchor="start">fallo</text>
+<text x="480" y="510" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">El total sube, pero un caso que v1 resolvía se rompe: regresión</text>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Misma batería, dos versiones del prompt</text></svg>

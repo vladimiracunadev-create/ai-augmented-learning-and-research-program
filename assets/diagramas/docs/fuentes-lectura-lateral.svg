@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Lectura vertical y lectura lateral</title><desc>Comparación entre evaluar una página leyéndola hacia abajo y evaluarla abriendo otras pestañas para saber quién la publica y qué dicen otros.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1f2933" font-weight="bold" text-anchor="middle">Leer hacia abajo o leer hacia los lados</text>
+<text x="480" y="66" font-size="16" fill="#495057" font-weight="normal" text-anchor="middle">La diferencia descrita por Wineburg y McGrew (2019) al comparar verificadores con otros lectores</text>
+<rect x="30" y="105" width="400" height="410" rx="10" fill="#fbe9e7" stroke="#a32b1d" stroke-width="2"/>
+<text x="230.0" y="133" font-size="18" fill="#a32b1d" font-weight="bold" text-anchor="middle">Lectura vertical</text>
+<text x="230.0" y="161" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Me quedo en la página.</text>
+<text x="230.0" y="182" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Miro diseño, tono y logo.</text>
+<text x="230.0" y="203" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Leo su sección «Quiénes somos».</text>
+<text x="230.0" y="224" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Me fío de lo que la fuente dice de sí misma.</text>
+<text x="230.0" y="245" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Riesgo: todo eso lo controla quien quiere</text>
+<text x="230.0" y="266" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">convencerme.</text>
+<rect x="530" y="105" width="400" height="410" rx="10" fill="#e6f4ea" stroke="#1e7a3c" stroke-width="2"/>
+<text x="730.0" y="133" font-size="18" fill="#1e7a3c" font-weight="bold" text-anchor="middle">Lectura lateral</text>
+<text x="730.0" y="161" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Salgo de la página.</text>
+<text x="730.0" y="182" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Busco quién está detrás.</text>
+<text x="730.0" y="203" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Busco qué dicen de ella fuentes</text>
+<text x="730.0" y="224" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">independientes.</text>
+<text x="730.0" y="245" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Rastreo la afirmación hasta su origen.</text>
+<text x="730.0" y="266" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Vuelvo y recién entonces leo a fondo.</text>
+<text x="730.0" y="287" font-size="16" fill="#1f2933" font-weight="normal" text-anchor="middle">Costo: unos minutos más al principio.</text>
+</svg>

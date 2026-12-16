@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>Pesos de la rúbrica y barreras</title><desc>Barras con los nueve criterios ponderados de la rúbrica y, aparte, las barreras que no se compensan con puntaje.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">El puntaje se pondera; las barreras no se compensan</text>
+<text x="250" y="102" font-size="17" fill="#0f172a" text-anchor="end">Dominio conceptual</text>
+<rect x="262" y="80" width="255" height="32" rx="4" fill="#2563eb"/>
+<text x="527" y="102" font-size="17" fill="#1e3a5f" text-anchor="start">15</text>
+<text x="250" y="148" font-size="17" fill="#0f172a" text-anchor="end">Pensamiento crítico</text>
+<rect x="262" y="126" width="255" height="32" rx="4" fill="#2563eb"/>
+<text x="527" y="148" font-size="17" fill="#1e3a5f" text-anchor="start">15</text>
+<text x="250" y="194" font-size="17" fill="#0f172a" text-anchor="end">Rigor metodológico</text>
+<rect x="262" y="172" width="255" height="32" rx="4" fill="#2563eb"/>
+<text x="527" y="194" font-size="17" fill="#1e3a5f" text-anchor="start">15</text>
+<text x="250" y="240" font-size="17" fill="#0f172a" text-anchor="end">Originalidad</text>
+<rect x="262" y="218" width="255" height="32" rx="4" fill="#2563eb"/>
+<text x="527" y="240" font-size="17" fill="#1e3a5f" text-anchor="start">15</text>
+<text x="250" y="286" font-size="17" fill="#0f172a" text-anchor="end">Aplicación</text>
+<rect x="262" y="264" width="170" height="32" rx="4" fill="#2563eb"/>
+<text x="442" y="286" font-size="17" fill="#1e3a5f" text-anchor="start">10</text>
+<text x="250" y="332" font-size="17" fill="#0f172a" text-anchor="end">Experimentación</text>
+<rect x="262" y="310" width="170" height="32" rx="4" fill="#2563eb"/>
+<text x="442" y="332" font-size="17" fill="#1e3a5f" text-anchor="start">10</text>
+<text x="250" y="378" font-size="17" fill="#0f172a" text-anchor="end">Reproducibilidad</text>
+<rect x="262" y="356" width="170" height="32" rx="4" fill="#2563eb"/>
+<text x="442" y="378" font-size="17" fill="#1e3a5f" text-anchor="start">10</text>
+<text x="250" y="424" font-size="17" fill="#0f172a" text-anchor="end">Comunicación científica</text>
+<rect x="262" y="402" width="85" height="32" rx="4" fill="#2563eb"/>
+<text x="357" y="424" font-size="17" fill="#1e3a5f" text-anchor="start">5</text>
+<text x="250" y="470" font-size="17" fill="#0f172a" text-anchor="end">Autonomía</text>
+<rect x="262" y="448" width="85" height="32" rx="4" fill="#2563eb"/>
+<text x="357" y="470" font-size="17" fill="#1e3a5f" text-anchor="start">5</text>
+<rect x="580" y="80" width="350" height="180" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="755.0" y="131.8" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Barreras, nivel avanzado</text>
+<text x="755.0" y="153.8" font-size="17" fill="#0f172a" text-anchor="middle">Rigor metodológico &gt;= 75</text>
+<text x="755.0" y="175.9" font-size="17" fill="#0f172a" text-anchor="middle">Reproducibilidad &gt;= 75</text>
+<text x="755.0" y="198.1" font-size="17" fill="#0f172a" text-anchor="middle">Autonomía &gt;= 75</text>
+<text x="755.0" y="220.2" font-size="17" fill="#0f172a" text-anchor="middle">Integridad declarada</text>
+<rect x="580" y="285" width="350" height="205" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="755.0" y="349.2" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Se añaden en ruta doctoral</text>
+<text x="755.0" y="371.4" font-size="17" fill="#0f172a" text-anchor="middle">Originalidad &gt;= 85</text>
+<text x="755.0" y="393.4" font-size="17" fill="#0f172a" text-anchor="middle">Revisión externa</text>
+<text x="755.0" y="415.6" font-size="17" fill="#0f172a" text-anchor="middle">Defensa</text>
+<text x="755.0" y="437.6" font-size="17" fill="#0f172a" text-anchor="middle">Aporte original revisado</text>
+<text x="480" y="522" font-size="17" fill="#475569" text-anchor="middle">Umbral interno orientativo del total: 80 sobre 100.</text>
+</svg>

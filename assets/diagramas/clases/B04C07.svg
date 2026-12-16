@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" font-family="sans-serif"><title>Cuántas personas por grupo según el efecto</title><desc>Barras del tamaño de muestra por grupo: 25, 63 y 252 personas para efectos de 0,8, 0,5 y 0,25 desviaciones típicas</desc><defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="960" height="540" fill="#ffffff"/><text x="190" y="156" font-size="20" fill="#334155" text-anchor="end">d = 0,80</text>
+<rect x="215" y="120" width="55.00000000000001" height="58" fill="#15803d"/>
+<text x="285.0" y="157" font-size="19" fill="#334155" text-anchor="start">25 por grupo</text>
+<text x="190" y="266" font-size="20" fill="#334155" text-anchor="end">d = 0,50</text>
+<rect x="215" y="230" width="138.60000000000002" height="58" fill="#1d4ed8"/>
+<text x="368.6" y="267" font-size="19" fill="#334155" text-anchor="start">63 por grupo</text>
+<text x="190" y="376" font-size="20" fill="#334155" text-anchor="end">d = 0,25</text>
+<rect x="215" y="340" width="554.4000000000001" height="58" fill="#b91c1c"/>
+<text x="784.4000000000001" y="377" font-size="19" fill="#334155" text-anchor="start">252 por grupo</text>
+<text x="480" y="480" font-size="18" fill="#334155" text-anchor="middle">alfa 0,05 bilateral, potencia 0,80, aproximación normal</text>
+<text x="480" y="512" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">Detectar la mitad del efecto cuesta unas cuatro veces más personas</text>
+<text x="480" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Cuántas personas por grupo según el efecto</text></svg>

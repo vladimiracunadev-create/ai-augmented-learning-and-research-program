@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>El embudo de una afirmación de originalidad</title>
+<desc>Cinco niveles decrecientes: creencia de novedad, búsqueda documentada, diferencia con el antecedente, línea base justa y reproducción.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="42" font-size="24" font-weight="700" text-anchor="middle" fill="#0f172a">El embudo de una afirmación de originalidad</text>
+<rect x="40" y="85" width="880" height="62" rx="10" fill="#f1f5f9" stroke="#334155"/>
+<text x="480.0" y="122.3" font-size="18" text-anchor="middle" fill="#0f172a">Creo que es nuevo</text>
+<rect x="120" y="167" width="720" height="62" rx="10" fill="#dbeafe" stroke="#334155"/>
+<text x="480.0" y="204.3" font-size="18" text-anchor="middle" fill="#0f172a">Búsqueda documentada</text>
+<rect x="185" y="249" width="590" height="62" rx="10" fill="#ede9fe" stroke="#334155"/>
+<text x="480.0" y="286.3" font-size="18" text-anchor="middle" fill="#0f172a">Difiere del antecedente más cercano</text>
+<rect x="245" y="331" width="470" height="62" rx="10" fill="#ffedd5" stroke="#334155"/>
+<text x="480.0" y="368.3" font-size="18" text-anchor="middle" fill="#0f172a">Resiste una línea base justa</text>
+<rect x="305" y="413" width="350" height="62" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="480.0" y="450.3" font-size="18" text-anchor="middle" fill="#0f172a">Reproducido y criticado</text>
+<text x="480" y="520" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="700">Cada filtro que no se supera rebaja la afirmación que se puede firmar</text>
+</svg>

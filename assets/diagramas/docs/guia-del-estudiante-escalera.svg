@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>Escalera de ayuda</title><desc>Cinco peldaños de ayuda, de menor a mayor intervención: intento propio, pregunta, pista, paso resuelto y solución completa con tarea paralela obligatoria.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">Pide el peldaño más bajo que te desbloquee</text>
+<rect x="20" y="380" width="178" height="92" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="109.0" y="421.2" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">0. Intento escrito</text>
+<text x="109.0" y="442.0" font-size="16" fill="#0f172a" text-anchor="middle">sin ayuda</text>
+<rect x="204" y="312" width="178" height="92" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="293.0" y="342.8" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">1. Pregunta</text>
+<text x="293.0" y="363.6" font-size="16" fill="#0f172a" text-anchor="middle">«¿qué dato</text>
+<text x="293.0" y="384.4" font-size="16" fill="#0f172a" text-anchor="middle">me falta?»</text>
+<rect x="388" y="244" width="178" height="92" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="477.0" y="274.8" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">2. Pista</text>
+<text x="477.0" y="295.6" font-size="16" fill="#0f172a" text-anchor="middle">«mira el</text>
+<text x="477.0" y="316.4" font-size="16" fill="#0f172a" text-anchor="middle">denominador»</text>
+<rect x="572" y="176" width="178" height="92" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="661.0" y="206.8" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">3. Un paso</text>
+<text x="661.0" y="227.6" font-size="16" fill="#0f172a" text-anchor="middle">«hazme solo</text>
+<text x="661.0" y="248.4" font-size="16" fill="#0f172a" text-anchor="middle">el primero»</text>
+<rect x="756" y="108" width="178" height="92" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="845.0" y="138.8" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">4. Solución</text>
+<text x="845.0" y="159.6" font-size="16" fill="#0f172a" text-anchor="middle">y luego</text>
+<text x="845.0" y="180.4" font-size="16" fill="#0f172a" text-anchor="middle">tarea paralela</text>
+<text x="30" y="100" font-size="18" fill="#475569" text-anchor="start">Cuanto más alto subes,</text>
+<text x="30" y="126" font-size="18" fill="#475569" text-anchor="start">menos prueba tu producto</text>
+<text x="30" y="152" font-size="18" fill="#475569" text-anchor="start">que ya sabes hacerlo.</text>
+<text x="480" y="515" font-size="17" fill="#475569" text-anchor="middle">Después de subir, baja: repite un caso parecido desde el peldaño 0.</text>
+</svg>

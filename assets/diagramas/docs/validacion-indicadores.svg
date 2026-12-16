@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>Cuatro mediciones de una persona ficticia</title><desc>Gráfico con pretest 40, postest asistido 90, postest autónomo 65 y retención 55, con la brecha de dependencia, la ganancia y la pérdida señaladas.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">Qué resta cada indicador (datos ficticios)</text>
+<line x1="90" y1="440" x2="900" y2="440" stroke="#475569" stroke-width="2"/>
+<line x1="90" y1="440" x2="90" y2="70" stroke="#475569" stroke-width="2"/>
+<text x="80" y="446.0" font-size="16" fill="#475569" text-anchor="end">0</text>
+<text x="80" y="356.0" font-size="16" fill="#475569" text-anchor="end">25</text>
+<text x="80" y="266.0" font-size="16" fill="#475569" text-anchor="end">50</text>
+<text x="80" y="176.0" font-size="16" fill="#475569" text-anchor="end">75</text>
+<text x="80" y="86.0" font-size="16" fill="#475569" text-anchor="end">100</text>
+<rect x="130" y="296.0" width="90" height="144.0" fill="#475569"/>
+<text x="175" y="286.0" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">40</text>
+<text x="175" y="468" font-size="17" fill="#0f172a" text-anchor="middle">Pretest</text>
+<rect x="280" y="116.0" width="90" height="324.0" fill="#b45309"/>
+<text x="325" y="106.0" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">90</text>
+<text x="325" y="468" font-size="17" fill="#0f172a" text-anchor="middle">Asistido</text>
+<rect x="430" y="206.0" width="90" height="234.0" fill="#2563eb"/>
+<text x="475" y="196.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">65</text>
+<text x="475" y="468" font-size="17" fill="#0f172a" text-anchor="middle">Autónomo</text>
+<rect x="580" y="242.0" width="90" height="198.0" fill="#15803d"/>
+<text x="625" y="232.0" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">55</text>
+<text x="625" y="468" font-size="17" fill="#0f172a" text-anchor="middle">30 días</text>
+<rect x="710" y="90" width="240" height="80" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="830.0" y="125.2" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Brecha de dependencia</text>
+<text x="830.0" y="146.0" font-size="16" fill="#0f172a" text-anchor="middle">90 − 65 = 25</text>
+<rect x="710" y="195" width="240" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="830.0" y="230.2" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Ganancia autónoma</text>
+<text x="830.0" y="251.0" font-size="16" fill="#0f172a" text-anchor="middle">65 − 40 = 25</text>
+<rect x="710" y="300" width="240" height="80" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="830.0" y="335.2" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Pérdida a 30 días</text>
+<text x="830.0" y="356.0" font-size="16" fill="#0f172a" text-anchor="middle">65 − 55 = 10</text>
+<text x="480" y="516" font-size="16" fill="#475569" text-anchor="middle">Con un solo postest asistido (90) se habría informado una mejora de 50 puntos.</text>
+</svg>

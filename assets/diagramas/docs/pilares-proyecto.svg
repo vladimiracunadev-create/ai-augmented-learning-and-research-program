@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img"><title>Un mismo proyecto visto desde seis pilares</title><desc>Proyecto ficticio sobre tarjetas de estudio con IA al centro y seis preguntas distintas que le hacen seis pilares.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="38" font-size="24" fill="#1e3a5f" text-anchor="middle" font-weight="bold">Un proyecto, seis pilares (ejemplo ficticio)</text>
+<rect x="320" y="225" width="320" height="100" rx="8" fill="#1e3a5f" stroke="#1e3a5f" stroke-width="1.5"/>
+<text x="480.0" y="258.9" font-size="17" fill="#ffffff" text-anchor="middle">¿Las tarjetas hechas con IA</text>
+<text x="480.0" y="281.0" font-size="17" fill="#ffffff" text-anchor="middle">ayudan a recordar</text>
+<text x="480.0" y="303.1" font-size="17" fill="#ffffff" text-anchor="middle">vocabulario médico?</text>
+<rect x="30" y="75" width="300" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="180.0" y="109.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Epistemología</text>
+<text x="180.0" y="132.0" font-size="17" fill="#0f172a" text-anchor="middle">¿Qué sé y qué supongo?</text>
+<rect x="630" y="75" width="300" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="780.0" y="109.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Metodología</text>
+<text x="780.0" y="132.0" font-size="17" fill="#0f172a" text-anchor="middle">¿Contra qué comparo?</text>
+<rect x="10" y="235" width="280" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150.0" y="269.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Estadística</text>
+<text x="150.0" y="292.0" font-size="17" fill="#0f172a" text-anchor="middle">¿Cuánta duda?</text>
+<rect x="670" y="235" width="280" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="810.0" y="269.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Ética</text>
+<text x="810.0" y="292.0" font-size="17" fill="#0f172a" text-anchor="middle">¿De quién son los datos?</text>
+<rect x="30" y="405" width="300" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="180.0" y="439.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Reproducibilidad</text>
+<text x="180.0" y="462.0" font-size="17" fill="#0f172a" text-anchor="middle">¿Otro lo puede rehacer?</text>
+<rect x="630" y="405" width="300" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="780.0" y="439.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Independencia</text>
+<text x="780.0" y="462.0" font-size="17" fill="#0f172a" text-anchor="middle">¿Lo sé sin la IA?</text>
+<line x1="330" y1="155" x2="400" y2="225" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<line x1="630" y1="155" x2="560" y2="225" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<line x1="290" y1="275" x2="320" y2="275" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<line x1="670" y1="275" x2="640" y2="275" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<line x1="330" y1="405" x2="400" y2="325" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<line x1="630" y1="405" x2="560" y2="325" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+</svg>

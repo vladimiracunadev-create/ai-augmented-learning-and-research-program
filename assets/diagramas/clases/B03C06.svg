@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="sans-serif" role="img">
+<title>Por qué no extrapolar una curva de calibración</title>
+<desc>Recta de calibración con tres estándares hasta 20 mg/L y una prolongación punteada hacia una zona sin estándares, donde la lectura extrapolada da 27 mg/L y la dilución indica 31.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="42" font-size="24" font-weight="700" text-anchor="middle" fill="#0f172a">Por qué no extrapolar una curva de calibración</text>
+<text x="480" y="90" font-size="20" text-anchor="middle" fill="#0f172a">Curva de calibración (datos ficticios)</text>
+<line x1="120" y1="440" x2="880" y2="440" stroke="#334155" stroke-width="2"/><line x1="120" y1="440" x2="120" y2="120" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="120" width="300" height="320" fill="#fee2e2"/>
+<line x1="120" y1="435" x2="580" y2="227" stroke="#2563eb" stroke-width="3"/><line x1="580" y1="227" x2="741" y2="154" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="120" cy="435" r="7" fill="#2563eb"/>
+<text x="120" y="468" font-size="17" text-anchor="middle" fill="#0f172a">0</text>
+<circle cx="350" cy="331" r="7" fill="#2563eb"/>
+<text x="350" y="468" font-size="17" text-anchor="middle" fill="#0f172a">10</text>
+<circle cx="580" cy="227" r="7" fill="#2563eb"/>
+<text x="580" y="468" font-size="17" text-anchor="middle" fill="#0f172a">20</text>
+<text x="500" y="498" font-size="17" text-anchor="middle" fill="#0f172a">concentración (mg/L)</text>
+<text x="130" y="115" font-size="17" text-anchor="start" fill="#0f172a">señal</text>
+<text x="731" y="142.0" font-size="17" text-anchor="end" fill="#b91c1c">1,10 → «27 mg/L»</text>
+<text x="770" y="385" font-size="17" text-anchor="middle" fill="#0f172a">zona sin</text>
+<text x="770" y="408" font-size="17" text-anchor="middle" fill="#0f172a">estándares</text>
+<text x="480" y="528" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="700">Diluida a la mitad da 15,5 mg/L: 31 en la muestra original</text>
+</svg>
