@@ -46,7 +46,7 @@ En la planilla de facultades, Enfermería figuraba dos veces, con dos nombres di
 
 ### Instalar
 
-[B07C01](../07-laboratorios/B07C01-entorno-reproducible.md) explica qué es un entorno reproducible. Con [uv](https://docs.astral.sh/uv/) instalado, ejecutas un script con `uv run --no-project --with pandas python sueno.py` y abres JupyterLab con `uv run --no-project --with jupyterlab --with pandas jupyter lab`. Para la tesis conviene un proyecto propio (`uv init`, `uv add pandas jupyterlab`), que fija versiones en `uv.lock`. Las salidas de esta clase se obtuvieron con Python 3.11 y pandas 3.1.2.
+[B07C01](../07-laboratorios/B07C01-entorno-reproducible.md) explica qué es un entorno reproducible. Con [uv](https://docs.astral.sh/uv/) instalado, ejecutas un script con `uv run --no-project --with pandas python sueno.py` y abres JupyterLab con `uv run --no-project --with jupyterlab --with pandas jupyter lab`. Para la tesis conviene un proyecto propio (`uv init`, `uv add pandas jupyterlab`), que fija versiones en `uv.lock`. Las salidas de esta clase se obtuvieron con Python 3.11 y pandas 3.1.2. Las salidas que muestra esta clase son de pandas 3: con pandas 2 verás los mismos resultados, pero algunas líneas se imprimen distinto.
 
 ### El vocabulario que cubre casi toda una tesis
 
