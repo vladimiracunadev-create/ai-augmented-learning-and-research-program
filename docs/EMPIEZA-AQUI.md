@@ -3,10 +3,10 @@
 
 # 👋 Empieza aquí
 
-**AI-Augmented Learning and Research Program · 42 bloques · 200 clases · 752 horas**
+**AI-Augmented Learning and Research Program · 43 bloques · 205 clases · 772 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-200-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-205-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -24,7 +24,7 @@
 
 [← README principal](../README.md) · [Todas las rutas](RUTAS_DE_APRENDIZAJE.md) · [Índice de clases](../curriculum/INDEX.md)
 
-Son 42 bloques y **no tienes que hacerlos todos, ni en orden**. Busca la frase que más se parece a ti y haz solo la primera clase de esa lista. Si te sirvió, sigue con la segunda.
+Son 43 bloques y **no tienes que hacerlos todos, ni en orden**. Busca la frase que más se parece a ti y haz solo la primera clase de esa lista. Si te sirvió, sigue con la segunda.
 
 ## ¿Cuál eres tú?
 

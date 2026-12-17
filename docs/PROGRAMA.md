@@ -3,10 +3,10 @@
 
 # 📋 Programa académico — versión inicial 0.1.0
 
-**AI-Augmented Learning and Research Program · 42 bloques · 200 clases · 752 horas**
+**AI-Augmented Learning and Research Program · 43 bloques · 205 clases · 772 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-200-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-205-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -22,7 +22,7 @@
 ---
 <!-- cabecera:fin -->
 
-42 bloques, 200 clases, 752 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
+43 bloques, 205 clases, 772 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
 
 Los bloques 1 a 30 forman las seis etapas A–F, cada una con su proyecto; del 31 en adelante son **talleres** que se toman cuando se necesitan y que el [índice](../curriculum/INDEX.md) agrupa por tema. Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluación, integración y validación. Bloques 17–30: sistemas de grados internacionales, investigación independiente, producción científica, publicaciones, trayectoria, agentes, ética y prospectiva.
 
@@ -351,6 +351,14 @@ Los bloques 1 a 30 forman las seis etapas A–F, cada una con su proyecto; del 3
 - [B42C03 — Mentores, patrocinadores y redes](../curriculum/42-construir-una-carrera/B42C03-mentores-patrocinadores-y-redes.md): Armar y cuidar una red de personas que te aconsejan, te recomiendan y te conectan, pidiendo ayuda con precisión, devolviendo lo que puedas y sin depender de una sola persona.
 - [B42C04 — Elegir dónde ir: país, institución y director](../curriculum/42-construir-una-carrera/B42C04-elegir-donde-ir.md): Comparar opciones de país, institución y director o directora con criterios explícitos y datos que puedas comprobar, reconociendo banderas rojas, la evidencia disponible sobre movilidad y lo que debes leer tú mismo en las bases de una beca antes de aceptarla.
 - [B42C05 — El dinero de una carrera de investigación](../curriculum/42-construir-una-carrera/B42C05-el-dinero-de-una-carrera-de-investigacion.md): Comparar ofertas de beca y de trabajo con todos sus componentes, entender cómo cotizan quienes trabajan a honorarios y armar un plan financiero a cinco años que resista la precariedad, sabiendo hasta dónde llega esta clase.
+
+## 43. Cómo se reparte el reconocimiento
+
+- [B43C01 — Efecto Mateo y ventaja acumulativa](../curriculum/43-como-se-reparte-el-reconocimiento/B43C01-efecto-mateo-y-ventaja-acumulativa.md): Explicar qué es el efecto Mateo y la ventaja acumulativa, distinguir lo que muestran los estudios de lo que no, y decidir qué hacer cuando empiezas sin ventaja, sin prometer que eso cambie el resultado.
+- [B43C02 — Suerte, azar y trayectorias](../curriculum/43-como-se-reparte-el-reconocimiento/B43C02-suerte-azar-y-trayectorias.md): Entender qué papel tiene el azar en una trayectoria científica según los modelos y los datos, qué no se puede concluir de ellos y qué decisiones razonables quedan para quien investiga: más intentos, apuestas distintas y expectativas honestas.
+- [B43C03 — Premios y distinciones: cómo se deciden y quién los gana](../curriculum/43-como-se-reparte-el-reconocimiento/B43C03-premios-y-distinciones.md): Entender cómo se decide un premio académico, qué muestran los estudios sobre quién los gana y qué parte de ese proceso depende de ti, sin tratar un premio como una meta planificable.
+- [B43C04 — Sesgos de género, país e idioma](../curriculum/43-como-se-reparte-el-reconocimiento/B43C04-sesgos-de-genero-pais-e-idioma.md): Distinguir qué muestra la evidencia sobre sesgos de género, país e idioma en la ciencia, cómo se mide un sesgo y qué puedes hacer, como persona afectada y como persona que decide, sin atribuir intenciones ni prometer resultados.
+- [B43C05 — Un plan de reconocimiento honesto](../curriculum/43-como-se-reparte-el-reconocimiento/B43C05-un-plan-de-reconocimiento-honesto.md): Armar un plan a cinco años con apuestas, indicadores propios y fechas de revisión, separando lo que depende de ti de lo que no, sin prometer premios ni cargos.
 
 <!-- pie:inicio -->
 ---

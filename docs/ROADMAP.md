@@ -3,10 +3,10 @@
 
 # 🗺️ Plan de finalización de la versión inicial 0.1.0
 
-**AI-Augmented Learning and Research Program · 42 bloques · 200 clases · 752 horas**
+**AI-Augmented Learning and Research Program · 43 bloques · 205 clases · 772 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-200-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-205-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -25,7 +25,7 @@
 Qué tiene hoy el programa y qué le falta para dar por terminada su primera versión, la 0.1.0. El orden de prioridad es pedagógico: primero lo que mejora el aprendizaje de quien lo cursa.
 
 ## Base disponible
-- 42 bloques, 200 clases, 752 horas orientativas y 200 soluciones separadas.
+- 43 bloques, 205 clases, 772 horas orientativas y 205 soluciones separadas.
 - Laboratorio de datos sintéticos, laboratorio de papers y herramientas opcionales de terminal.
 - Plantillas Markdown/LaTeX, catálogo Word/PDF, corpus JSONL y pruebas.
 
@@ -55,7 +55,7 @@ Una tarea no se marca hecha porque exista un archivo. Se marca hecha cuando se p
 
 | Frente | Estado | Se considera hecho cuando |
 |---|---|---|
-| 🟢 Currículo de 42 bloques | ✅ Disponible | Las 200 clases cargan desde el catálogo y las pruebas pasan |
+| 🟢 Currículo de 43 bloques | ✅ Disponible | Las 205 clases cargan desde el catálogo y las pruebas pasan |
 | 🔵 Revisión de contenido | 🟠 Pendiente | Una persona competente en cada área revisó y firmó sus observaciones |
 | 🟣 Notebooks y R/SQL | ⚪ Sin empezar | Corren desde cero en una máquina limpia, con datos sintéticos |
 | 🟠 Búsqueda híbrida y grafo | ⚪ Sin empezar | Hay un conjunto de consultas con resultado esperado y se mide el acierto |

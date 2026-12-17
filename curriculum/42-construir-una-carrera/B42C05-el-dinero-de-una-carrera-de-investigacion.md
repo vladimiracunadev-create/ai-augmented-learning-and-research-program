@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 5 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B42C04 · Elegir dónde ir: país, institución y director](B42C04-elegir-donde-ir.md) | [Bloque 42](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B42C04 · Elegir dónde ir: país, institución y director](B42C04-elegir-donde-ir.md) | [Bloque 42](README.md) · [Índice](../INDEX.md) | [B43C01 · Efecto Mateo y ventaja acumulativa →](../43-como-se-reparte-el-reconocimiento/B43C01-efecto-mateo-y-ventaja-acumulativa.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -195,5 +195,5 @@ Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, cor
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 5 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B42C04 · Elegir dónde ir: país, institución y director](B42C04-elegir-donde-ir.md) | [Bloque 42](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B42C04 · Elegir dónde ir: país, institución y director](B42C04-elegir-donde-ir.md) | [Bloque 42](README.md) · [Índice](../INDEX.md) | [B43C01 · Efecto Mateo y ventaja acumulativa →](../43-como-se-reparte-el-reconocimiento/B43C01-efecto-mateo-y-ventaja-acumulativa.md) |
 <!-- /nav -->

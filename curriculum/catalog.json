@@ -1798,5 +1798,50 @@
     "hours": 4,
     "objective": "Comparar ofertas de beca y de trabajo con todos sus componentes, entender cómo cotizan quienes trabajan a honorarios y armar un plan financiero a cinco años que resista la precariedad, sabiendo hasta dónde llega esta clase",
     "path": "curriculum/42-construir-una-carrera/B42C05-el-dinero-de-una-carrera-de-investigacion.md"
+  },
+  {
+    "id": "B43C01",
+    "block": 43,
+    "block_title": "Cómo se reparte el reconocimiento",
+    "title": "Efecto Mateo y ventaja acumulativa",
+    "hours": 4,
+    "objective": "Explicar qué es el efecto Mateo y la ventaja acumulativa, distinguir lo que muestran los estudios de lo que no, y decidir qué hacer cuando empiezas sin ventaja, sin prometer que eso cambie el resultado",
+    "path": "curriculum/43-como-se-reparte-el-reconocimiento/B43C01-efecto-mateo-y-ventaja-acumulativa.md"
+  },
+  {
+    "id": "B43C02",
+    "block": 43,
+    "block_title": "Cómo se reparte el reconocimiento",
+    "title": "Suerte, azar y trayectorias",
+    "hours": 4,
+    "objective": "Entender qué papel tiene el azar en una trayectoria científica según los modelos y los datos, qué no se puede concluir de ellos y qué decisiones razonables quedan para quien investiga: más intentos, apuestas distintas y expectativas honestas",
+    "path": "curriculum/43-como-se-reparte-el-reconocimiento/B43C02-suerte-azar-y-trayectorias.md"
+  },
+  {
+    "id": "B43C03",
+    "block": 43,
+    "block_title": "Cómo se reparte el reconocimiento",
+    "title": "Premios y distinciones: cómo se deciden y quién los gana",
+    "hours": 4,
+    "objective": "Entender cómo se decide un premio académico, qué muestran los estudios sobre quién los gana y qué parte de ese proceso depende de ti, sin tratar un premio como una meta planificable",
+    "path": "curriculum/43-como-se-reparte-el-reconocimiento/B43C03-premios-y-distinciones.md"
+  },
+  {
+    "id": "B43C04",
+    "block": 43,
+    "block_title": "Cómo se reparte el reconocimiento",
+    "title": "Sesgos de género, país e idioma",
+    "hours": 4,
+    "objective": "Distinguir qué muestra la evidencia sobre sesgos de género, país e idioma en la ciencia, cómo se mide un sesgo y qué puedes hacer, como persona afectada y como persona que decide, sin atribuir intenciones ni prometer resultados",
+    "path": "curriculum/43-como-se-reparte-el-reconocimiento/B43C04-sesgos-de-genero-pais-e-idioma.md"
+  },
+  {
+    "id": "B43C05",
+    "block": 43,
+    "block_title": "Cómo se reparte el reconocimiento",
+    "title": "Un plan de reconocimiento honesto",
+    "hours": 4,
+    "objective": "Armar un plan a cinco años con apuestas, indicadores propios y fechas de revisión, separando lo que depende de ti de lo que no, sin prometer premios ni cargos",
+    "path": "curriculum/43-como-se-reparte-el-reconocimiento/B43C05-un-plan-de-reconocimiento-honesto.md"
   }
 ]

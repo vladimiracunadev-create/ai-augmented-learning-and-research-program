@@ -45,13 +45,13 @@ class SitioTest(unittest.TestCase):
             else:
                 yield nodo
         clases = [r for r in hojas(curso) if "/B" in r and r.endswith(".md") and "AUTOEVALUACION" not in r]
-        self.assertEqual(len(clases), 200)
+        self.assertEqual(len(clases), 205)
 
     def test_cada_bloque_esta_en_un_solo_grupo(self):
         import json
         grupos = json.loads((ROOT / "curriculum/grupos.json").read_text(encoding="utf-8"))["grupos"]
         puestos = sorted(b for g in grupos for b in g["bloques"])
-        self.assertEqual(puestos, list(range(1, 43)))
+        self.assertEqual(puestos, list(range(1, 44)))
 
     def test_navegacion_incluye_empieza_aqui_una_sola_vez(self):
         nav = navegacion()
