@@ -91,10 +91,11 @@
       "titulo": "🧭 Taller · Carrera y proyección",
       "bloques": [
         38,
-        40,
-        41,
         42,
-        43
+        43,
+        44,
+        40,
+        41
       ]
     }
   ],
@@ -141,6 +142,7 @@
     "40": "Divulgación, prensa, políticas públicas, patentes, industria",
     "41": "Impostor y agotamiento, acoso, dirigir tesistas, liderar un equipo",
     "42": "Los caminos de una carrera, postular a un cargo, mentores y redes, elegir dónde ir, el dinero de una vida de investigación",
-    "43": "Efecto Mateo, suerte y azar, cómo se deciden los premios, sesgos de género, país e idioma, y un plan honesto de reconocimiento"
+    "43": "Efecto Mateo, suerte y azar, cómo se deciden los premios, sesgos de género, país e idioma, y un plan honesto de reconocimiento",
+    "44": "Revisar el trabajo de otros, editar y servir en comités, organizar un congreso o seminario y enseñar a investigar"
   }
 }

@@ -3,10 +3,10 @@
 
 # 📋 Índice general de clases
 
-**AI-Augmented Learning and Research Program · 43 bloques · 205 clases · 772 horas**
+**AI-Augmented Learning and Research Program · 44 bloques · 209 clases · 788 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-205-7c5cff?style=flat-square)](INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-209-7c5cff?style=flat-square)](INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -24,7 +24,7 @@
 
 [← README principal](../README.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Glosario](../docs/GLOSARIO.md)
 
-**43 bloques · 205 clases · 772 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
+**44 bloques · 209 clases · 788 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
 
 **Además de las clases:** una autoevaluación al final de cada bloque · [El caso completo](../caso/README.md) · [Proyectos de cierre por etapa](../proyectos/README.md)
 
@@ -82,10 +82,11 @@
 | [34 · Investigar con personas en Chile](34-investigar-con-personas-en-chile/README.md) | 5 | 20 |
 | **🧭 Taller · Carrera y proyección** | | |
 | [38 · Conseguir fondos y gestionar](38-conseguir-fondos-y-gestionar/README.md) | 6 | 24 |
-| [40 · Sacar la investigación afuera](40-sacar-la-investigacion-afuera/README.md) | 5 | 20 |
-| [41 · La vida de quien investiga](41-la-vida-de-quien-investiga/README.md) | 4 | 16 |
 | [42 · Construir una carrera](42-construir-una-carrera/README.md) | 5 | 20 |
 | [43 · Cómo se reparte el reconocimiento](43-como-se-reparte-el-reconocimiento/README.md) | 5 | 20 |
+| [44 · Ser parte de la comunidad](44-ser-parte-de-la-comunidad/README.md) | 4 | 16 |
+| [40 · Sacar la investigación afuera](40-sacar-la-investigacion-afuera/README.md) | 5 | 20 |
+| [41 · La vida de quien investiga](41-la-vida-de-quien-investiga/README.md) | 4 | 16 |
 <!-- bloques:fin -->
 ## 01 · Fundamentos y cognición
 
@@ -592,6 +593,17 @@
 | [B43C03 · Premios y distinciones: cómo se deciden y quién los gana](43-como-se-reparte-el-reconocimiento/B43C03-premios-y-distinciones.md) | Entender cómo se decide un premio académico, qué muestran los estudios sobre quién los gana y qué parte de ese proceso depende de ti, sin tratar un premio como una meta planificable | 4 | [Solución](../solutions/B43C03.md) · [Diagrama](../assets/diagramas/clases/B43C03.svg) |
 | [B43C04 · Sesgos de género, país e idioma](43-como-se-reparte-el-reconocimiento/B43C04-sesgos-de-genero-pais-e-idioma.md) | Distinguir qué muestra la evidencia sobre sesgos de género, país e idioma en la ciencia, cómo se mide un sesgo y qué puedes hacer, como persona afectada y como persona que decide, sin atribuir intenciones ni prometer resultados | 4 | [Solución](../solutions/B43C04.md) · [Diagrama](../assets/diagramas/clases/B43C04.svg) |
 | [B43C05 · Un plan de reconocimiento honesto](43-como-se-reparte-el-reconocimiento/B43C05-un-plan-de-reconocimiento-honesto.md) | Armar un plan a cinco años con apuestas, indicadores propios y fechas de revisión, separando lo que depende de ti de lo que no, sin prometer premios ni cargos | 4 | [Solución](../solutions/B43C05.md) · [Diagrama](../assets/diagramas/clases/B43C05.svg) |
+
+## 44 · Ser parte de la comunidad
+
+[Presentación del bloque](44-ser-parte-de-la-comunidad/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B44C01 · Revisar el trabajo de otros](44-ser-parte-de-la-comunidad/B44C01-revisar-el-trabajo-de-otros.md) | Escribir un informe de revisión útil, confidencial y respetuoso sobre el trabajo de otras personas, conociendo los límites de la revisión por pares y las reglas vigentes sobre confidencialidad y uso de IA | 4 | [Solución](../solutions/B44C01.md) · [Diagrama](../assets/diagramas/clases/B44C01.svg) |
+| [B44C02 · Editar y servir en comités](44-ser-parte-de-la-comunidad/B44C02-editar-y-servir-en-comites.md) | Entender qué hace una persona que edita o integra un comité, decidir con transparencia cuando los informes no coinciden, declarar conflictos de interés, saber cómo se corrige el registro científico y poner límite al tiempo que le das a este trabajo | 4 | [Solución](../solutions/B44C02.md) · [Diagrama](../assets/diagramas/clases/B44C02.svg) |
+| [B44C03 · Organizar un congreso o un seminario](44-ser-parte-de-la-comunidad/B44C03-organizar-un-congreso-o-seminario.md) | Planificar un evento académico, desde un seminario semanal hasta un congreso, con objetivo, formato, convocatoria, presupuesto, accesibilidad y código de conducta, sabiendo qué se conoce y qué no sobre sus efectos | 4 | [Solución](../solutions/B44C03.md) · [Diagrama](../assets/diagramas/clases/B44C03.svg) |
+| [B44C04 · Enseñar a investigar](44-ser-parte-de-la-comunidad/B44C04-ensenar-a-investigar.md) | Diseñar un taller de investigación para otras personas, alineando objetivos, actividades y evaluación, dando retroalimentación útil y distinguiendo lo que la evidencia sobre enseñanza muestra de lo que sigue en disputa | 4 | [Solución](../solutions/B44C04.md) · [Diagrama](../assets/diagramas/clases/B44C04.svg) |
 
 <!-- pie:inicio -->
 ---

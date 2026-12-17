@@ -3,10 +3,10 @@
 
 # 🔎 Auditoría de licencias
 
-**AI-Augmented Learning and Research Program · 43 bloques · 205 clases · 772 horas**
+**AI-Augmented Learning and Research Program · 44 bloques · 209 clases · 788 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-205-7c5cff?style=flat-square)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-209-7c5cff?style=flat-square)](curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
@@ -68,7 +68,7 @@ flowchart TD
 
 ## 📏 Alcance medido
 
-- 205 clases en 43 bloques, 490.290 palabras, y 205 soluciones orientativas.
+- 209 clases en 44 bloques, 490.290 palabras, y 209 soluciones orientativas.
 - 390 DOI distintos en 535 citas dentro de las secciones «Fuentes de apoyo».
 
 ## ⚠️ Límites

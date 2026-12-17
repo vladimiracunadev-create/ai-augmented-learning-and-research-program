@@ -3,10 +3,10 @@
 
 # 📋 Programa académico — versión inicial 0.1.0
 
-**AI-Augmented Learning and Research Program · 43 bloques · 205 clases · 772 horas**
+**AI-Augmented Learning and Research Program · 44 bloques · 209 clases · 788 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-205-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-209-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -22,7 +22,7 @@
 ---
 <!-- cabecera:fin -->
 
-43 bloques, 205 clases, 772 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
+44 bloques, 209 clases, 788 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
 
 Los bloques 1 a 30 forman las seis etapas A–F, cada una con su proyecto; del 31 en adelante son **talleres** que se toman cuando se necesitan y que el [índice](../curriculum/INDEX.md) agrupa por tema. Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluación, integración y validación. Bloques 17–30: sistemas de grados internacionales, investigación independiente, producción científica, publicaciones, trayectoria, agentes, ética y prospectiva.
 
@@ -359,6 +359,13 @@ Los bloques 1 a 30 forman las seis etapas A–F, cada una con su proyecto; del 3
 - [B43C03 — Premios y distinciones: cómo se deciden y quién los gana](../curriculum/43-como-se-reparte-el-reconocimiento/B43C03-premios-y-distinciones.md): Entender cómo se decide un premio académico, qué muestran los estudios sobre quién los gana y qué parte de ese proceso depende de ti, sin tratar un premio como una meta planificable.
 - [B43C04 — Sesgos de género, país e idioma](../curriculum/43-como-se-reparte-el-reconocimiento/B43C04-sesgos-de-genero-pais-e-idioma.md): Distinguir qué muestra la evidencia sobre sesgos de género, país e idioma en la ciencia, cómo se mide un sesgo y qué puedes hacer, como persona afectada y como persona que decide, sin atribuir intenciones ni prometer resultados.
 - [B43C05 — Un plan de reconocimiento honesto](../curriculum/43-como-se-reparte-el-reconocimiento/B43C05-un-plan-de-reconocimiento-honesto.md): Armar un plan a cinco años con apuestas, indicadores propios y fechas de revisión, separando lo que depende de ti de lo que no, sin prometer premios ni cargos.
+
+## 44. Ser parte de la comunidad
+
+- [B44C01 — Revisar el trabajo de otros](../curriculum/44-ser-parte-de-la-comunidad/B44C01-revisar-el-trabajo-de-otros.md): Escribir un informe de revisión útil, confidencial y respetuoso sobre el trabajo de otras personas, conociendo los límites de la revisión por pares y las reglas vigentes sobre confidencialidad y uso de IA.
+- [B44C02 — Editar y servir en comités](../curriculum/44-ser-parte-de-la-comunidad/B44C02-editar-y-servir-en-comites.md): Entender qué hace una persona que edita o integra un comité, decidir con transparencia cuando los informes no coinciden, declarar conflictos de interés, saber cómo se corrige el registro científico y poner límite al tiempo que le das a este trabajo.
+- [B44C03 — Organizar un congreso o un seminario](../curriculum/44-ser-parte-de-la-comunidad/B44C03-organizar-un-congreso-o-seminario.md): Planificar un evento académico, desde un seminario semanal hasta un congreso, con objetivo, formato, convocatoria, presupuesto, accesibilidad y código de conducta, sabiendo qué se conoce y qué no sobre sus efectos.
+- [B44C04 — Enseñar a investigar](../curriculum/44-ser-parte-de-la-comunidad/B44C04-ensenar-a-investigar.md): Diseñar un taller de investigación para otras personas, alineando objetivos, actividades y evaluación, dando retroalimentación útil y distinguiendo lo que la evidencia sobre enseñanza muestra de lo que sigue en disputa.
 
 <!-- pie:inicio -->
 ---

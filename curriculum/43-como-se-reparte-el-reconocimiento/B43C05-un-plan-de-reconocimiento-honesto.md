@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 5 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B43C04 · Sesgos de género, país e idioma](B43C04-sesgos-de-genero-pais-e-idioma.md) | [Bloque 43](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B43C04 · Sesgos de género, país e idioma](B43C04-sesgos-de-genero-pais-e-idioma.md) | [Bloque 43](README.md) · [Índice](../INDEX.md) | [B44C01 · Revisar el trabajo de otros →](../44-ser-parte-de-la-comunidad/B44C01-revisar-el-trabajo-de-otros.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -188,5 +188,5 @@ Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, cor
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 5 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B43C04 · Sesgos de género, país e idioma](B43C04-sesgos-de-genero-pais-e-idioma.md) | [Bloque 43](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B43C04 · Sesgos de género, país e idioma](B43C04-sesgos-de-genero-pais-e-idioma.md) | [Bloque 43](README.md) · [Índice](../INDEX.md) | [B44C01 · Revisar el trabajo de otros →](../44-ser-parte-de-la-comunidad/B44C01-revisar-el-trabajo-de-otros.md) |
 <!-- /nav -->

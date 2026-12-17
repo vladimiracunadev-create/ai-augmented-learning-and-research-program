@@ -1843,5 +1843,41 @@
     "hours": 4,
     "objective": "Armar un plan a cinco años con apuestas, indicadores propios y fechas de revisión, separando lo que depende de ti de lo que no, sin prometer premios ni cargos",
     "path": "curriculum/43-como-se-reparte-el-reconocimiento/B43C05-un-plan-de-reconocimiento-honesto.md"
+  },
+  {
+    "id": "B44C01",
+    "block": 44,
+    "block_title": "Ser parte de la comunidad",
+    "title": "Revisar el trabajo de otros",
+    "hours": 4,
+    "objective": "Escribir un informe de revisión útil, confidencial y respetuoso sobre el trabajo de otras personas, conociendo los límites de la revisión por pares y las reglas vigentes sobre confidencialidad y uso de IA",
+    "path": "curriculum/44-ser-parte-de-la-comunidad/B44C01-revisar-el-trabajo-de-otros.md"
+  },
+  {
+    "id": "B44C02",
+    "block": 44,
+    "block_title": "Ser parte de la comunidad",
+    "title": "Editar y servir en comités",
+    "hours": 4,
+    "objective": "Entender qué hace una persona que edita o integra un comité, decidir con transparencia cuando los informes no coinciden, declarar conflictos de interés, saber cómo se corrige el registro científico y poner límite al tiempo que le das a este trabajo",
+    "path": "curriculum/44-ser-parte-de-la-comunidad/B44C02-editar-y-servir-en-comites.md"
+  },
+  {
+    "id": "B44C03",
+    "block": 44,
+    "block_title": "Ser parte de la comunidad",
+    "title": "Organizar un congreso o un seminario",
+    "hours": 4,
+    "objective": "Planificar un evento académico, desde un seminario semanal hasta un congreso, con objetivo, formato, convocatoria, presupuesto, accesibilidad y código de conducta, sabiendo qué se conoce y qué no sobre sus efectos",
+    "path": "curriculum/44-ser-parte-de-la-comunidad/B44C03-organizar-un-congreso-o-seminario.md"
+  },
+  {
+    "id": "B44C04",
+    "block": 44,
+    "block_title": "Ser parte de la comunidad",
+    "title": "Enseñar a investigar",
+    "hours": 4,
+    "objective": "Diseñar un taller de investigación para otras personas, alineando objetivos, actividades y evaluación, dando retroalimentación útil y distinguiendo lo que la evidencia sobre enseñanza muestra de lo que sigue en disputa",
+    "path": "curriculum/44-ser-parte-de-la-comunidad/B44C04-ensenar-a-investigar.md"
   }
 ]

@@ -2,9 +2,9 @@
 
 # 🎓 Programa de Aprendizaje Avanzado e Investigación Aumentada por IA
 
-![Portada del programa: 43 bloques, 205 clases, 772 horas y seis etapas](assets/diagramas/portada.svg)
+![Portada del programa: 44 bloques, 209 clases, 788 horas y seis etapas](assets/diagramas/portada.svg)
 
-## **205 clases · 43 bloques · de aprender a estudiar a publicar tu propia investigación**
+## **209 clases · 44 bloques · de aprender a estudiar a publicar tu propia investigación**
 
 **Un curso completo en español para aprender a investigar: cómo se aprende, método científico, búsqueda de
 fuentes, datos y estadística, escritura científica, ética, grados académicos, publicación y métricas.
@@ -12,7 +12,7 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 
 [![Tests](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/actions/workflows/test.yml)
 
-[![Clases](https://img.shields.io/badge/clases-205%20·%2043%20bloques-7c5cff?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-209%20·%2044%20bloques-7c5cff?style=for-the-badge)](curriculum/INDEX.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20avanzado-2e8b57?style=for-the-badge)](curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=for-the-badge)](curriculum/INDEX.md)
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=for-the-badge)](CHANGELOG.md)
@@ -47,11 +47,11 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 
 ## 👋 ¿Primera vez aquí?
 
-No tienes que hacer los 43 bloques. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eliges la frase que más se parece a ti (estoy haciendo mi tesis, quiero publicar, quiero postular a una beca…) y te dice con qué clase partir.
+No tienes que hacer los 44 bloques. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eliges la frase que más se parece a ti (estoy haciendo mi tesis, quiero publicar, quiero postular a una beca…) y te dice con qué clase partir.
 
 ## 🎯 Qué es esto
 
-Un currículo **secuencial** de 205 clases agrupadas en 43 bloques. Parte por cómo se sabe algo y cómo se aprende, sigue
+Un currículo **secuencial** de 209 clases agrupadas en 44 bloques. Parte por cómo se sabe algo y cómo se aprende, sigue
 por cómo se hace una investigación, y termina en cómo se escribe, se publica y se sostiene una trayectoria científica.
 
 Cada clase es un documento completo que incluye:
@@ -105,8 +105,9 @@ Los bloques 31 en adelante no van después del 30: son **talleres que tomas cuan
 | quieres sostener el oficio, o te toca dirigir a otros | [41 · La vida de quien investiga](curriculum/41-la-vida-de-quien-investiga/README.md) | nada |
 | quieres decidir qué hacer con lo que sabes: cargos, personas, lugar y dinero | [42 · Construir una carrera](curriculum/42-construir-una-carrera/README.md) | bloque 38 |
 | quieres entender por qué trabajos parecidos reciben reconocimiento distinto, y qué hacer con eso | [43 · Cómo se reparte el reconocimiento](curriculum/43-como-se-reparte-el-reconocimiento/README.md) | bloque 42 |
+| quieres sostener a la comunidad: revisar, editar, organizar o enseñar | [44 · Ser parte de la comunidad](curriculum/44-ser-parte-de-la-comunidad/README.md) | bloque 43 |
 
-## 🗂️ Los 43 bloques
+## 🗂️ Los 44 bloques
 
 Cada bloque tiene su propio README, con de qué trata, sus clases y el producto de cierre. Tiene entre 3 y 8 clases, según lo que pide el tema.
 
@@ -162,12 +163,13 @@ Cada bloque tiene su propio README, con de qué trata, sus clases y el producto 
 | 34 | [Investigar con personas en Chile](curriculum/34-investigar-con-personas-en-chile/README.md) | 5 | Comités de ética, datos personales, salud, menores y pueblos indígenas |
 | | **🧭 Taller · Carrera y proyección** | | |
 | 38 | [Conseguir fondos y gestionar](curriculum/38-conseguir-fondos-y-gestionar/README.md) | 6 | Fondecyt, becas, cartas, CV académico, presupuesto, cronograma |
-| 40 | [Sacar la investigación afuera](curriculum/40-sacar-la-investigacion-afuera/README.md) | 5 | Divulgación, prensa, políticas públicas, patentes, industria |
-| 41 | [La vida de quien investiga](curriculum/41-la-vida-de-quien-investiga/README.md) | 4 | Impostor y agotamiento, acoso, dirigir tesistas, liderar un equipo |
 | 42 | [Construir una carrera](curriculum/42-construir-una-carrera/README.md) | 5 | Los caminos de una carrera, postular a un cargo, mentores y redes, elegir dónde ir, el dinero de una vida de investigación |
 | 43 | [Cómo se reparte el reconocimiento](curriculum/43-como-se-reparte-el-reconocimiento/README.md) | 5 | Efecto Mateo, suerte y azar, cómo se deciden los premios, sesgos de género, país e idioma, y un plan honesto de reconocimiento |
+| 44 | [Ser parte de la comunidad](curriculum/44-ser-parte-de-la-comunidad/README.md) | 4 | Revisar el trabajo de otros, editar y servir en comités, organizar un congreso o seminario y enseñar a investigar |
+| 40 | [Sacar la investigación afuera](curriculum/40-sacar-la-investigacion-afuera/README.md) | 5 | Divulgación, prensa, políticas públicas, patentes, industria |
+| 41 | [La vida de quien investiga](curriculum/41-la-vida-de-quien-investiga/README.md) | 4 | Impostor y agotamiento, acoso, dirigir tesistas, liderar un equipo |
 <!-- bloques:fin -->
-➡️ **[Ver el índice completo con las 205 clases](curriculum/INDEX.md)**
+➡️ **[Ver el índice completo con las 209 clases](curriculum/INDEX.md)**
 
 ## 🚀 Cómo usar el programa
 
@@ -202,7 +204,7 @@ El tema del programa es **aprender e investigar**. La IA aparece de tres maneras
 
 ## 🧪 Material de práctica
 
-- ✍️ **Ejercicios y soluciones** en cada una de las 205 clases.
+- ✍️ **Ejercicios y soluciones** en cada una de las 209 clases.
 - 🔬 **[Laboratorio de datos](labs/README.md)**, con datos sintéticos.
 - 📄 **[Laboratorio de papers](docs/LABORATORIO-PAPERS.md)**, para preparar y auditar un manuscrito.
 - 🧾 **[22 plantillas](templates/publication/README.md)** de tesis, papers, preprints e informes, en Markdown y LaTeX.
@@ -266,7 +268,7 @@ Instalación y resto de comandos en [INSTALL.md](INSTALL.md). Las pruebas corren
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 205 clases, con rutas parciales;
+- 📚 un currículo **secuencial** de 209 clases, con rutas parciales;
 - 🔬 un curso de **método**: cómo se investiga y cómo se comprueba lo que se afirma;
 - ✍️ un curso con **práctica**: ejercicios, soluciones, laboratorios y plantillas;
 - 🌐 material **abierto, en español** y utilizable sin conexión.

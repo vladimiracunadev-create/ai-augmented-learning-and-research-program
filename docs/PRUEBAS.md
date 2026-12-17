@@ -3,10 +3,10 @@
 
 # 🧪 Verificación técnica de la versión inicial 0.1.0
 
-**AI-Augmented Learning and Research Program · 43 bloques · 205 clases · 772 horas**
+**AI-Augmented Learning and Research Program · 44 bloques · 209 clases · 788 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-205-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-209-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -24,7 +24,7 @@
 
 Qué se ha comprobado en la versión 0.1.0:
 - 50 pruebas automatizadas: código de las clases, enlaces, sitio web, catálogo, búsqueda, evaluación, integridad, costos, bibliometría, calendario, flujo manual y exportación.
-- 43 bloques, 205 clases, 772 horas orientativas, 3471 fragmentos de conocimiento textual.
+- 44 bloques, 209 clases, 788 horas orientativas, 3471 fragmentos de conocimiento textual.
 - 22 modelos documentales con fuente Markdown y LaTeX; catálogo Word y PDF de 22 páginas cada uno, ambos renderizados y revisados.
 - Ejecución local de laboratorio, preparación de expediente, auditoría de afirmaciones, presupuesto, cálculo h, manifiesto y verificación.
 - Todos los identificadores de clases y sus contenidos formativos conservados; los cambios de denominación del bloque 16 y del objetivo del bloque 14 son editoriales.
