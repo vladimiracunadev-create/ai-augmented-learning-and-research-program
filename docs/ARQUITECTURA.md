@@ -69,6 +69,7 @@ El módulo papers.py prepara expedientes, audita registros declarados, calcula c
 | `src/`, `run.py` | CLI local | Terminal | `tests/` |
 | `datasets/`, `labs/` | Datos sintéticos y prácticas | CLI y estudiantes | Tests de reporte |
 | `docs/` | Guías, método y gobernanza | Todos | Revisión de enlaces |
+| `scripts/` | Generadores: índices, figuras SVG de cada página (`generar_figuras.py`), PDF completo (`crear_pdf.py`) y comprobación del código de las clases | Mantenimiento | `tests/test_figuras.py`, CI |
 
 ## Contratos que no se rompen
 
@@ -125,6 +126,14 @@ Todos se ejecutan con `python run.py <comando>` desde la raíz y responden en JS
 | `paper-metrics N N N` | Citas que tú ingresas | Nada | [B25C01](../curriculum/25-metricas-bibliometricas-citas-e-indice-h/B25C01-citas-indice-h-y-metricas-basicas.md) |
 | `paper-manifest D` | Archivos de `D` | `D/manifest.json`, si no existe | [B27C03](../curriculum/27-laboratorio-autonomo-de-produccion-cientifica/B27C03-empaquetado-y-deposito-preparado.md) |
 | `paper-verify D` | Archivos y manifiesto de `D` | Nada | [B11C02](../curriculum/11-publicacion-cientifica/B11C02-replicacion-y-artefactos-abiertos.md) |
+
+## El PDF con todos los contenidos
+
+`scripts/crear_pdf.py` reúne todos los .md en el orden del curso, dibuja los diagramas mermaid, imprime cada parte con Chrome sin cabeza y las une en un solo PDF con marcadores y numeración. Los enlaces entre páginas quedan como enlaces internos. El PDF no incluye fuente de emojis, así que se omiten. Se crea en `dist/pdf/` (fuera de Git) y se adjuntará al release.
+
+```bash
+uv run --no-project --with markdown --with pypdf --with reportlab python scripts/crear_pdf.py
+```
 
 ## Qué garantiza y qué no
 

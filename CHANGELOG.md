@@ -28,6 +28,8 @@
 
 
 ## 0.1.0 — Versión inicial (en construcción)
+- **RELEASE 0.1.0 por crear** (no existe aún): se publicará con todos los contenidos y el PDF completo, en las versiones para las plataformas que resuelva la persona responsable.
+- Figura SVG en cada página .md (generador `scripts/generar_figuras.py` y prueba), PDF completo con `scripts/crear_pdf.py` y glosario ampliado con los términos de los bloques 42 a 44.
 - Bloque 42 (5 clases): construir una carrera, con los caminos posibles, postular a un cargo, mentores y redes, elegir dónde ir y el dinero de una vida de investigación.
 - Bloque 43 (5 clases): cómo se reparte el reconocimiento, con el efecto Mateo, la suerte y el azar, los premios (incluidas las reglas del Nobel, leídas en su fuente oficial), los sesgos y un plan honesto a cinco años.
 - Bloque 44 (4 clases): ser parte de la comunidad, con revisar el trabajo de otros, editar y servir en comités, organizar un congreso o seminario y enseñar a investigar.

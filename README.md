@@ -40,6 +40,8 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 
 ---
 
+> 📦 **RELEASE 0.1.0 — por crear.** Todavía no existe ni etiqueta ni release. Cuando la persona responsable del proyecto lo decida, se creará el RELEASE 0.1.0 con **todos los contenidos** (clases, soluciones, documentación, prácticas, plantillas, el PDF completo y el sitio en HTML), en las versiones para las plataformas que ella resuelva.
+
 > [!IMPORTANT]
 > **Esto es un programa de aprendizaje. No es un agente de IA, ni un chatbot, ni una aplicación.** Se estudia leyendo
 > las clases y haciendo los ejercicios. Para empezar no necesitas instalar nada, ni saber programar, ni tener una
