@@ -24,7 +24,7 @@
 
 41 bloques, 195 clases, 732 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
 
-Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluación, integración y validación. Bloques 17–30: sistemas de grados internacionales, investigación independiente, producción científica, publicaciones, trayectoria, agentes, ética y prospectiva.
+Los bloques 1 a 30 forman las seis etapas A–F, cada una con su proyecto; del 31 en adelante son **talleres** que se toman cuando se necesitan y que el [índice](../curriculum/INDEX.md) agrupa por tema. Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluación, integración y validación. Bloques 17–30: sistemas de grados internacionales, investigación independiente, producción científica, publicaciones, trayectoria, agentes, ética y prospectiva.
 
 ## 01. Fundamentos y cognición
 

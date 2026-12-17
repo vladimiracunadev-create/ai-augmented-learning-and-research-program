@@ -35,9 +35,23 @@ class SitioTest(unittest.TestCase):
 
     def test_navegacion_incluye_todas_las_clases(self):
         curso = navegacion()[1]["Curso"]
-        clases = [p for b in curso[1:] for paginas in b.values() for p in paginas
-                  if isinstance(p, dict) and "/B" in next(iter(p.values()))]
+        def hojas(nodo):
+            if isinstance(nodo, dict):
+                for v in nodo.values():
+                    yield from hojas(v)
+            elif isinstance(nodo, list):
+                for x in nodo:
+                    yield from hojas(x)
+            else:
+                yield nodo
+        clases = [r for r in hojas(curso) if "/B" in r and r.endswith(".md") and "AUTOEVALUACION" not in r]
         self.assertEqual(len(clases), 195)
+
+    def test_cada_bloque_esta_en_un_solo_grupo(self):
+        import json
+        grupos = json.loads((ROOT / "curriculum/grupos.json").read_text(encoding="utf-8"))["grupos"]
+        puestos = sorted(b for g in grupos for b in g["bloques"])
+        self.assertEqual(puestos, list(range(1, 42)))
 
     def test_navegacion_incluye_empieza_aqui_una_sola_vez(self):
         nav = navegacion()

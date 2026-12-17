@@ -30,17 +30,21 @@
 
 ## Bloques
 
+<!-- bloques:inicio -->
 | Bloque | Clases | Horas |
 |---|---:|---:|
+| **🟢 A · Aprender** | | |
 | [01 · Fundamentos y cognición](01-fundamentos-y-cognicion/README.md) | 5 | 17 |
 | [02 · Marco de competencias](02-marco-de-competencias/README.md) | 3 | 9 |
 | [03 · Metodologías de aprendizaje](03-metodologias-de-aprendizaje/README.md) | 6 | 21 |
+| **🔵 B · Investigar** | | |
 | [04 · Metodología científica](04-metodologia-cientifica/README.md) | 8 | 29 |
 | [05 · Agentes e IA](05-agentes-e-ia/README.md) | 5 | 17 |
 | [06 · Motor de conocimiento](06-motor-de-conocimiento/README.md) | 5 | 17 |
 | [07 · Laboratorios](07-laboratorios/README.md) | 7 | 25 |
 | [08 · Evaluación](08-evaluacion/README.md) | 4 | 13 |
 | [09 · Independencia cognitiva](09-independencia-cognitiva/README.md) | 3 | 9 |
+| **🟣 C · Integrar** | | |
 | [10 · Trayectorias avanzadas](10-trayectorias-avanzadas/README.md) | 3 | 9 |
 | [11 · Publicación científica](11-publicacion-cientifica/README.md) | 6 | 21 |
 | [12 · Investigación interdisciplinaria](12-investigacion-interdisciplinaria/README.md) | 4 | 13 |
@@ -48,32 +52,39 @@
 | [14 · Ética, seguridad y gobernanza](14-etica-seguridad-y-gobernanza/README.md) | 5 | 17 |
 | [15 · Integraciones](15-integraciones/README.md) | 3 | 9 |
 | [16 · Validación del programa](16-validacion-del-programa/README.md) | 4 | 13 |
+| **🟠 D · Ubicarse** | | |
 | [17 · Sistemas y grados académicos internacionales](17-sistemas-y-grados-academicos-internacionales/README.md) | 3 | 12 |
 | [18 · Doctorados superiores y formación posdoctoral](18-doctorados-superiores-y-formacion-posdoctoral/README.md) | 3 | 12 |
 | [19 · Investigación científica independiente](19-investigacion-cientifica-independiente/README.md) | 5 | 20 |
+| **🔴 E · Publicar** | | |
 | [20 · Tipología de artículos, tesis y publicaciones](20-tipologia-de-articulos-tesis-y-publicaciones/README.md) | 6 | 24 |
 | [21 · Ecosistema mundial de publicación científica](21-ecosistema-mundial-de-publicacion-cientifica/README.md) | 5 | 20 |
 | [22 · Identidad, reputación y trayectoria científica](22-identidad-reputacion-y-trayectoria-cientifica/README.md) | 3 | 12 |
 | [23 · Ingeniería de papers asistida por IA](23-ingenieria-de-papers-asistida-por-ia/README.md) | 5 | 20 |
 | [24 · Reconocimiento académico basado en contribuciones](24-reconocimiento-academico-basado-en-contribuciones/README.md) | 3 | 12 |
 | [25 · Métricas bibliométricas, citas e índice h](25-metricas-bibliometricas-citas-e-indice-h/README.md) | 4 | 16 |
+| **🟤 F · Proyectarse** | | |
 | [26 · Metaciencia y transformación del sistema académico](26-metaciencia-y-transformacion-del-sistema-academico/README.md) | 4 | 16 |
 | [27 · Laboratorio autónomo de producción científica](27-laboratorio-autonomo-de-produccion-cientifica/README.md) | 5 | 20 |
 | [28 · Agentes de investigación, revisión y publicación](28-agentes-de-investigacion-revision-y-publicacion/README.md) | 4 | 16 |
 | [29 · Ética, propiedad intelectual y autoría científica con IA](29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/README.md) | 4 | 16 |
 | [30 · Nuevos paradigmas de formación e investigación](30-nuevos-paradigmas-de-formacion-e-investigacion/README.md) | 3 | 12 |
+| **🛠️ TALLERES** · se toman cuando los necesitas | | |
+| **🔬 Taller · Método y datos** | | |
 | [31 · Estadística aplicada](31-estadistica-aplicada/README.md) | 8 | 32 |
 | [32 · Investigación cualitativa a fondo](32-investigacion-cualitativa/README.md) | 6 | 24 |
-| [33 · Escribir en la academia](33-escribir-en-la-academia/README.md) | 7 | 28 |
-| [34 · Investigar con personas en Chile](34-investigar-con-personas-en-chile/README.md) | 5 | 20 |
 | [35 · Revisiones sistemáticas y metaanálisis](35-revisiones-sistematicas-y-metaanalisis/README.md) | 5 | 20 |
 | [36 · Construir y validar instrumentos](36-construir-y-validar-instrumentos/README.md) | 4 | 16 |
 | [37 · Herramientas de análisis](37-herramientas-de-analisis/README.md) | 7 | 28 |
-| [38 · Conseguir fondos y gestionar](38-conseguir-fondos-y-gestionar/README.md) | 6 | 24 |
 | [39 · Métodos de otras disciplinas](39-metodos-de-otras-disciplinas/README.md) | 6 | 24 |
+| **✍️ Taller · Escribir y trabajar con personas** | | |
+| [33 · Escribir en la academia](33-escribir-en-la-academia/README.md) | 7 | 28 |
+| [34 · Investigar con personas en Chile](34-investigar-con-personas-en-chile/README.md) | 5 | 20 |
+| **🧭 Taller · Carrera y proyección** | | |
+| [38 · Conseguir fondos y gestionar](38-conseguir-fondos-y-gestionar/README.md) | 6 | 24 |
 | [40 · Sacar la investigación afuera](40-sacar-la-investigacion-afuera/README.md) | 5 | 20 |
 | [41 · La vida de quien investiga](41-la-vida-de-quien-investiga/README.md) | 4 | 16 |
-
+<!-- bloques:fin -->
 ## 01 · Fundamentos y cognición
 
 [Presentación del bloque](01-fundamentos-y-cognicion/README.md)

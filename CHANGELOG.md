@@ -23,6 +23,7 @@
 <!-- cabecera:fin -->
 
 ## 0.1.0 — Versión inicial (en construcción)
+- Los bloques 31 en adelante se presentan como **talleres agrupados por tema** (método y datos, escribir y trabajar con personas, carrera y proyección) en el README, el índice y el sitio; los identificadores no cambian.
 - Cinco [plantillas para llenar](templates/para-llenar/README.md) en Word y Excel: protocolo, consentimiento informado, plan de datos, carta al editor y presupuesto.
 - Tres [prácticas con datos abiertos reales](practicas/README.md): matrícula escolar, camas UCI en pandemia y correlación espuria.
 - Comprobación automática del código de las clases: los ejemplos en Python, SQL y R se ejecutan en CI y las salidas publicadas se cotejan.

@@ -1,0 +1,142 @@
+{
+  "grupos": [
+    {
+      "tipo": "etapa",
+      "titulo": "🟢 A · Aprender",
+      "bloques": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "tipo": "etapa",
+      "titulo": "🔵 B · Investigar",
+      "bloques": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "tipo": "etapa",
+      "titulo": "🟣 C · Integrar",
+      "bloques": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "tipo": "etapa",
+      "titulo": "🟠 D · Ubicarse",
+      "bloques": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "tipo": "etapa",
+      "titulo": "🔴 E · Publicar",
+      "bloques": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "tipo": "etapa",
+      "titulo": "🟤 F · Proyectarse",
+      "bloques": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "tipo": "taller",
+      "titulo": "🔬 Taller · Método y datos",
+      "bloques": [
+        31,
+        32,
+        35,
+        36,
+        37,
+        39
+      ]
+    },
+    {
+      "tipo": "taller",
+      "titulo": "✍️ Taller · Escribir y trabajar con personas",
+      "bloques": [
+        33,
+        34
+      ]
+    },
+    {
+      "tipo": "taller",
+      "titulo": "🧭 Taller · Carrera y proyección",
+      "bloques": [
+        38,
+        40,
+        41
+      ]
+    }
+  ],
+  "que_se_ve": {
+    "1": "Epistemología, metacognición, pensamiento crítico, lógica, atención",
+    "2": "Niveles, prerrequisitos, experiencia previa",
+    "3": "Práctica espaciada, tutoría socrática, transferencia, práctica deliberada",
+    "4": "Hipótesis, diseño, causalidad, muestreo, encuestas y entrevistas",
+    "5": "Cómo trabajar con IA: contexto, verificación, citas inventadas",
+    "6": "Búsqueda bibliográfica, cómo leer un paper, referencias, notas, RAG",
+    "7": "Datos, estadística descriptiva e inferencial, simulación, visualización, Git",
+    "8": "Rúbricas, defensa oral, validez, confiabilidad",
+    "9": "Dependencia de la IA, retención, límites de la ayuda",
+    "10": "Proyectos de nivel magíster, doctoral y posdoctoral",
+    "11": "Escritura, figuras, revisión por pares, pósters y ponencias",
+    "12": "Pensamiento sistémico, equipos mixtos, síntesis de evidencia",
+    "13": "Medición del progreso, comparación de intervenciones, datos faltantes",
+    "14": "Integridad, privacidad, participantes, inclusión",
+    "15": "Auditar un currículo y conectar materiales y herramientas",
+    "16": "Pilotos, preregistro, replicación, cómo saber si un curso enseña",
+    "17": "Títulos en Chile, equivalencias, tipos de magíster y doctorado",
+    "18": "Posdoctorado, habilitación, doctorado por publicaciones",
+    "19": "Investigar sin universidad, redes, financiamiento, ciencia ciudadana",
+    "20": "Tesis, papers, preprints, revisión sistemática, metaanálisis",
+    "21": "Revistas y webs científicas, índices, editoriales depredadoras",
+    "22": "ORCID, DOI, portafolio científico",
+    "23": "Estructura IMRaD, resumen, LaTeX, envío editorial, respuesta a pares",
+    "24": "Credenciales, microcredenciales, evaluación por resultados",
+    "25": "Citas, índice h, sesgos, manipulación de métricas",
+    "26": "Crisis de reproducibilidad, prácticas cuestionables, futuro del doctorado",
+    "27": "Análisis reproducible, notebooks, depósito, replicar un paper ajeno",
+    "28": "Qué se puede delegar a agentes de IA, con qué controles y cómo evaluarlos",
+    "29": "Autoría, licencias, fraude, retractaciones",
+    "30": "Polimatía, investigación continua y proyecto final",
+    "31": "Regresión, multinivel, datos faltantes, cuasiexperimentos, bayesiana, machine learning",
+    "32": "Codificación, análisis temático, grupos focales, etnografía, estudio de caso",
+    "33": "Redacción, APA 7, parafrasear, inglés académico, proyecto y escritura de la tesis",
+    "34": "Comités de ética, datos personales, salud, menores y pueblos indígenas",
+    "35": "Protocolo, PRISMA, riesgo de sesgo, metaanálisis, certeza de la evidencia",
+    "36": "Ítems, alfa y omega, análisis factorial, adaptar una escala",
+    "37": "pandas, R, SQL, APIs, análisis de texto, mapas, Quarto",
+    "38": "Fondecyt, becas, cartas, CV académico, presupuesto, cronograma",
+    "39": "Historia, derecho, investigación-acción, diseño, ingeniería, salud",
+    "40": "Divulgación, prensa, políticas públicas, patentes, industria",
+    "41": "Impostor y agotamiento, acoso, dirigir tesistas, liderar un equipo"
+  }
+}

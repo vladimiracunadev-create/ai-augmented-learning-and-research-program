@@ -83,13 +83,18 @@ def navegacion(raiz: Path = ROOT) -> list:
     bloques: dict = {}
     for clase in catalogo:
         bloques.setdefault((clase["block"], clase["block_title"]), []).append(clase)
+    grupos = json.loads((raiz / "curriculum/grupos.json").read_text(encoding="utf-8"))["grupos"]
     curso = [{"Índice de clases": "curriculum/INDEX.md"}]
-    for (numero, titulo), clases in bloques.items():
-        carpeta = posixpath.dirname(clases[0]["path"])
-        paginas = [f"{carpeta}/README.md"] + [{f"{c['id']} · {c['title']}": c["path"]} for c in clases]
-        if (raiz / carpeta / "AUTOEVALUACION.md").is_file():
-            paginas.append({"✅ Autoevaluación": f"{carpeta}/AUTOEVALUACION.md"})
-        curso.append({f"{numero:02d} · {titulo}": paginas})
+    for grupo in grupos:
+        contenido = []
+        for numero in grupo["bloques"]:
+            (_, titulo), clases = next((k, v) for k, v in bloques.items() if k[0] == numero)
+            carpeta = posixpath.dirname(clases[0]["path"])
+            paginas = [f"{carpeta}/README.md"] + [{f"{c['id']} · {c['title']}": c["path"]} for c in clases]
+            if (raiz / carpeta / "AUTOEVALUACION.md").is_file():
+                paginas.append({"✅ Autoevaluación": f"{carpeta}/AUTOEVALUACION.md"})
+            contenido.append({f"{numero:02d} · {titulo}": paginas})
+        curso.append({grupo["titulo"]: contenido})
     nav = [{"Inicio": "README.md"}, {"Curso": curso}]
     if (raiz / "docs/EMPIEZA-AQUI.md").is_file():
         nav.append({"Empieza aquí": "docs/EMPIEZA-AQUI.md"})

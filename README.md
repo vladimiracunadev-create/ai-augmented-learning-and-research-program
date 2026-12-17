@@ -74,6 +74,7 @@ flowchart LR
     C --> D["🟠 D · Ubicarse<br/>bloques 17–19"]
     D --> E["🔴 E · Publicar<br/>bloques 20–25"]
     E --> F["🟤 F · Proyectarse<br/>bloques 26–30"]
+    F -.-> T["🛠️ Talleres<br/>bloques 31 en adelante,<br/>según lo que necesites"]
 ```
 
 | Etapa | Bloques | Al terminarla puedes |
@@ -87,7 +88,7 @@ flowchart LR
 
 ### 🎓 Y si vas a hacer tu tesis
 
-Los bloques 31 a 41 no van después del 30: son **talleres que tomas cuando los necesitas**.
+Los bloques 31 en adelante no van después del 30: son **talleres que tomas cuando los necesitas**. Están agrupados por tema en la tabla de más abajo, no por número.
 
 | Si… | Toma | Conviene haber hecho antes |
 |---|---|---|
@@ -107,6 +108,7 @@ Los bloques 31 a 41 no van después del 30: son **talleres que tomas cuando los 
 
 Cada bloque tiene su propio README, con de qué trata, sus clases y el producto de cierre. Tiene entre 3 y 8 clases, según lo que pide el tema.
 
+<!-- bloques:inicio -->
 | # | Bloque | Clases | Qué se ve |
 |:---:|---|:---:|---|
 | | **🟢 A · Aprender** | | |
@@ -145,18 +147,22 @@ Cada bloque tiene su propio README, con de qué trata, sus clases y el producto 
 | 28 | [Agentes de investigación, revisión y publicación](curriculum/28-agentes-de-investigacion-revision-y-publicacion/README.md) | 4 | Qué se puede delegar a agentes de IA, con qué controles y cómo evaluarlos |
 | 29 | [Ética, propiedad intelectual y autoría científica con IA](curriculum/29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/README.md) | 4 | Autoría, licencias, fraude, retractaciones |
 | 30 | [Nuevos paradigmas de formación e investigación](curriculum/30-nuevos-paradigmas-de-formacion-e-investigacion/README.md) | 3 | Polimatía, investigación continua y proyecto final |
+| | **🛠️ TALLERES** · se toman cuando los necesitas, no después del 30 | | |
+| | **🔬 Taller · Método y datos** | | |
 | 31 | [Estadística aplicada](curriculum/31-estadistica-aplicada/README.md) | 8 | Regresión, multinivel, datos faltantes, cuasiexperimentos, bayesiana, machine learning |
 | 32 | [Investigación cualitativa a fondo](curriculum/32-investigacion-cualitativa/README.md) | 6 | Codificación, análisis temático, grupos focales, etnografía, estudio de caso |
-| 33 | [Escribir en la academia](curriculum/33-escribir-en-la-academia/README.md) | 7 | Redacción, APA 7, parafrasear, inglés académico, proyecto y escritura de la tesis |
-| 34 | [Investigar con personas en Chile](curriculum/34-investigar-con-personas-en-chile/README.md) | 5 | Comités de ética, datos personales, salud, menores y pueblos indígenas |
 | 35 | [Revisiones sistemáticas y metaanálisis](curriculum/35-revisiones-sistematicas-y-metaanalisis/README.md) | 5 | Protocolo, PRISMA, riesgo de sesgo, metaanálisis, certeza de la evidencia |
 | 36 | [Construir y validar instrumentos](curriculum/36-construir-y-validar-instrumentos/README.md) | 4 | Ítems, alfa y omega, análisis factorial, adaptar una escala |
 | 37 | [Herramientas de análisis](curriculum/37-herramientas-de-analisis/README.md) | 7 | pandas, R, SQL, APIs, análisis de texto, mapas, Quarto |
-| 38 | [Conseguir fondos y gestionar](curriculum/38-conseguir-fondos-y-gestionar/README.md) | 6 | Fondecyt, becas, cartas, CV académico, presupuesto, cronograma |
 | 39 | [Métodos de otras disciplinas](curriculum/39-metodos-de-otras-disciplinas/README.md) | 6 | Historia, derecho, investigación-acción, diseño, ingeniería, salud |
+| | **✍️ Taller · Escribir y trabajar con personas** | | |
+| 33 | [Escribir en la academia](curriculum/33-escribir-en-la-academia/README.md) | 7 | Redacción, APA 7, parafrasear, inglés académico, proyecto y escritura de la tesis |
+| 34 | [Investigar con personas en Chile](curriculum/34-investigar-con-personas-en-chile/README.md) | 5 | Comités de ética, datos personales, salud, menores y pueblos indígenas |
+| | **🧭 Taller · Carrera y proyección** | | |
+| 38 | [Conseguir fondos y gestionar](curriculum/38-conseguir-fondos-y-gestionar/README.md) | 6 | Fondecyt, becas, cartas, CV académico, presupuesto, cronograma |
 | 40 | [Sacar la investigación afuera](curriculum/40-sacar-la-investigacion-afuera/README.md) | 5 | Divulgación, prensa, políticas públicas, patentes, industria |
 | 41 | [La vida de quien investiga](curriculum/41-la-vida-de-quien-investiga/README.md) | 4 | Impostor y agotamiento, acoso, dirigir tesistas, liderar un equipo |
-
+<!-- bloques:fin -->
 ➡️ **[Ver el índice completo con las 195 clases](curriculum/INDEX.md)**
 
 ## 🚀 Cómo usar el programa
