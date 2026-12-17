@@ -23,6 +23,7 @@
 <!-- cabecera:fin -->
 
 ## 0.1.0 — Versión inicial (en construcción)
+- Cinco [plantillas para llenar](templates/para-llenar/README.md) en Word y Excel: protocolo, consentimiento informado, plan de datos, carta al editor y presupuesto.
 - Tres [prácticas con datos abiertos reales](practicas/README.md): matrícula escolar, camas UCI en pandemia y correlación espuria.
 - Comprobación automática del código de las clases: los ejemplos en Python, SQL y R se ejecutan en CI y las salidas publicadas se cotejan.
 - Página [Empieza aquí](docs/EMPIEZA-AQUI.md), con siete recorridos según la situación de quien llega, y revisión mensual automática de enlaces externos.

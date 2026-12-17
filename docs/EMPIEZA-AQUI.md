@@ -135,6 +135,10 @@ Estás en una empresa, un servicio público, una ONG, un medio o por tu cuenta.
 **Al terminar tienes:** un informe de dos páginas que alguien puede usar.  
 **Para seguir:** [la ruta D](RUTAS_DE_APRENDIZAJE.md#d--investigación-independiente).
 
+## ¿Solo necesitas un documento?
+
+Hay [cinco plantillas para llenar](../templates/para-llenar/README.md): protocolo, consentimiento informado, plan de datos, carta al editor y presupuesto. En Word y Excel.
+
 ## Ninguna se parece
 
 Mira [las rutas de aprendizaje](RUTAS_DE_APRENDIZAJE.md), busca tu tema en el [índice de las clases](../curriculum/INDEX.md) o lee [el caso completo](../caso/README.md), que sigue una investigación de principio a fin.

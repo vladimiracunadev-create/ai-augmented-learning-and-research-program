@@ -100,6 +100,10 @@ def navegacion(raiz: Path = ROOT) -> list:
     if (raiz / "practicas/README.md").is_file():
         nav.append({"Prácticas": ["practicas/README.md"] + [
             f"practicas/{p.name}" for p in sorted((raiz / "practicas").glob("[0-9]*.md"))]})
+    plantillas = raiz / "templates/para-llenar"
+    if (plantillas / "README.md").is_file():
+        nav.append({"Plantillas": ["templates/para-llenar/README.md"] + [
+            f"templates/para-llenar/{p.name}" for p in sorted(plantillas.glob("[0-9]*.md"))]})
     nav.append({"Revistas y webs": "docs/REVISTAS-Y-WEBS.md"})
     nav.append({"Glosario": "docs/GLOSARIO.md"})
     nav.append({"Documentación": ["docs/README.md"] + sorted(

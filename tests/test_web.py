@@ -49,6 +49,16 @@ class SitioTest(unittest.TestCase):
         paginas = next(x["Prácticas"] for x in navegacion() if "Prácticas" in x)
         self.assertEqual(len(paginas), 4)
 
+    def test_navegacion_incluye_las_plantillas(self):
+        paginas = next(x["Plantillas"] for x in navegacion() if "Plantillas" in x)
+        self.assertEqual(len(paginas), 6)
+
+    def test_cada_plantilla_tiene_su_descarga(self):
+        carpeta = ROOT / "templates" / "para-llenar"
+        for md in carpeta.glob("[0-9]*.md"):
+            extension = ".xlsx" if "presupuesto" in md.stem else ".docx"
+            self.assertTrue(md.with_suffix(extension).is_file(), md.name)
+
 
 if __name__ == "__main__":
     unittest.main()

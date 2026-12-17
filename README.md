@@ -29,6 +29,7 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 [🧪 El caso completo](caso/README.md) ·
 [🛠️ Proyectos](proyectos/README.md) ·
 [📊 Prácticas con datos reales](practicas/README.md) ·
+[📝 Plantillas para llenar](templates/para-llenar/README.md) ·
 [🔎 Sitio web](https://vladimiracunadev-create.github.io/ai-augmented-learning-and-research-program/) ·
 [📚 Fuentes](docs/FUENTES.md) ·
 [❓ Preguntas frecuentes](docs/PREGUNTAS_FRECUENTES.md) ·
