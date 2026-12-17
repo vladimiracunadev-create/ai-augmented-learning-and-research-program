@@ -3,10 +3,10 @@
 
 # 🎯 Alcance de esta versión
 
-**AI-Augmented Learning and Research Program · 41 bloques · 195 clases · 732 horas**
+**AI-Augmented Learning and Research Program · 42 bloques · 200 clases · 752 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-195-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-200-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -22,7 +22,7 @@
 ---
 <!-- cabecera:fin -->
 
-Este es un programa de aprendizaje: 41 bloques y 195 clases para aprender a estudiar, investigar con método y publicar. Cubre cómo se aprende, método científico, uso responsable de la IA, grados y formación posterior al doctorado, investigación independiente, publicaciones, bibliometría, ética y cambios posibles en el sistema académico. Cada clase tiene explicación, ejemplo trabajado, ejercicios graduados, diagrama, fuentes de apoyo y una solución orientativa. Es material de estudio inicial y no sustituye la formación avanzada en una disciplina. Fue redactado con asistencia de IA: se comprobó que los DOI citados existen, pero ni el contenido ni la correspondencia entre cada fuente y lo que se le atribuye han tenido revisión humana experta.
+Este es un programa de aprendizaje: 42 bloques y 200 clases para aprender a estudiar, investigar con método y publicar. Cubre cómo se aprende, método científico, uso responsable de la IA, grados y formación posterior al doctorado, investigación independiente, publicaciones, bibliometría, ética y cambios posibles en el sistema académico. Cada clase tiene explicación, ejemplo trabajado, ejercicios graduados, diagrama, fuentes de apoyo y una solución orientativa. Es material de estudio inicial y no sustituye la formación avanzada en una disciplina. Fue redactado con asistencia de IA: se comprobó que los DOI citados existen, pero ni el contenido ni la correspondencia entre cada fuente y lo que se le atribuye han tenido revisión humana experta.
 
 No se ha creado una universidad, un grado, un título reconocido, un sistema de acreditación, ni una publicación científica real. Los 22 modelos son plantillas didácticas originales y editables, no formularios oficiales de editoriales o universidades. Comprueba la versión vigente de políticas, convocatorias y precios antes de actuar. Las rutas avanzadas requieren tiempo adicional y revisión por especialistas humanos independientes.
 
@@ -33,7 +33,7 @@ El programa no es un agente de IA ni incluye uno. La carpeta `agents/` contiene 
 ```mermaid
 flowchart TD
     subgraph HAY["✅ Existe hoy"]
-        A["195 clases con solución"]
+        A["200 clases con solución"]
         B["Laboratorios y herramientas opcionales"]
         C["Instrucciones opcionales para asistentes de IA"]
         D["22 plantillas de publicación"]

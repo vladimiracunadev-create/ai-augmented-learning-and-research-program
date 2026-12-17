@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 4 de 4 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B41C03 · Dirigir tesistas](B41C03-dirigir-tesistas.md) | [Bloque 41](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B41C03 · Dirigir tesistas](B41C03-dirigir-tesistas.md) | [Bloque 41](README.md) · [Índice](../INDEX.md) | [B42C01 · Los caminos de una carrera de investigación →](../42-construir-una-carrera/B42C01-los-caminos-de-una-carrera-de-investigacion.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -197,5 +197,5 @@ Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, cor
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 4 de 4 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B41C03 · Dirigir tesistas](B41C03-dirigir-tesistas.md) | [Bloque 41](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B41C03 · Dirigir tesistas](B41C03-dirigir-tesistas.md) | [Bloque 41](README.md) · [Índice](../INDEX.md) | [B42C01 · Los caminos de una carrera de investigación →](../42-construir-una-carrera/B42C01-los-caminos-de-una-carrera-de-investigacion.md) |
 <!-- /nav -->

@@ -1753,5 +1753,50 @@
     "hours": 4,
     "objective": "Organizar un equipo de investigación de modo que tenga un rumbo compartido, decisiones con responsable, seguridad para señalar errores y un reparto de crédito acordado antes de que haya que disputarlo",
     "path": "curriculum/41-la-vida-de-quien-investiga/B41C04-liderar-un-equipo-de-investigacion.md"
+  },
+  {
+    "id": "B42C01",
+    "block": 42,
+    "block_title": "Construir una carrera",
+    "title": "Los caminos de una carrera de investigación",
+    "hours": 4,
+    "objective": "Comparar los destinos posibles de una vida de investigación con criterios explícitos, leer con sentido crítico lo que se sabe sobre dónde terminan quienes se doctoran y tomar una decisión reversible y bien informada sobre los próximos dos años",
+    "path": "curriculum/42-construir-una-carrera/B42C01-los-caminos-de-una-carrera-de-investigacion.md"
+  },
+  {
+    "id": "B42C02",
+    "block": 42,
+    "block_title": "Construir una carrera",
+    "title": "Postular a un cargo",
+    "hours": 4,
+    "objective": "Armar un expediente de postulación legible desde el otro lado de la mesa, prepararte para la entrevista y la charla, y negociar con información, sabiendo qué se conoce y qué no sobre los sesgos de la selección",
+    "path": "curriculum/42-construir-una-carrera/B42C02-postular-a-un-cargo.md"
+  },
+  {
+    "id": "B42C03",
+    "block": 42,
+    "block_title": "Construir una carrera",
+    "title": "Mentores, patrocinadores y redes",
+    "hours": 4,
+    "objective": "Armar y cuidar una red de personas que te aconsejan, te recomiendan y te conectan, pidiendo ayuda con precisión, devolviendo lo que puedas y sin depender de una sola persona",
+    "path": "curriculum/42-construir-una-carrera/B42C03-mentores-patrocinadores-y-redes.md"
+  },
+  {
+    "id": "B42C04",
+    "block": 42,
+    "block_title": "Construir una carrera",
+    "title": "Elegir dónde ir: país, institución y director",
+    "hours": 4,
+    "objective": "Comparar opciones de país, institución y director o directora con criterios explícitos y datos que puedas comprobar, reconociendo banderas rojas, la evidencia disponible sobre movilidad y lo que debes leer tú mismo en las bases de una beca antes de aceptarla",
+    "path": "curriculum/42-construir-una-carrera/B42C04-elegir-donde-ir.md"
+  },
+  {
+    "id": "B42C05",
+    "block": 42,
+    "block_title": "Construir una carrera",
+    "title": "El dinero de una carrera de investigación",
+    "hours": 4,
+    "objective": "Comparar ofertas de beca y de trabajo con todos sus componentes, entender cómo cotizan quienes trabajan a honorarios y armar un plan financiero a cinco años que resista la precariedad, sabiendo hasta dónde llega esta clase",
+    "path": "curriculum/42-construir-una-carrera/B42C05-el-dinero-de-una-carrera-de-investigacion.md"
   }
 ]

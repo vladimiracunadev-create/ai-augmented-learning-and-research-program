@@ -92,7 +92,8 @@
       "bloques": [
         38,
         40,
-        41
+        41,
+        42
       ]
     }
   ],
@@ -137,6 +138,7 @@
     "38": "Fondecyt, becas, cartas, CV académico, presupuesto, cronograma",
     "39": "Historia, derecho, investigación-acción, diseño, ingeniería, salud",
     "40": "Divulgación, prensa, políticas públicas, patentes, industria",
-    "41": "Impostor y agotamiento, acoso, dirigir tesistas, liderar un equipo"
+    "41": "Impostor y agotamiento, acoso, dirigir tesistas, liderar un equipo",
+    "42": "Los caminos de una carrera, postular a un cargo, mentores y redes, elegir dónde ir, el dinero de una vida de investigación"
   }
 }

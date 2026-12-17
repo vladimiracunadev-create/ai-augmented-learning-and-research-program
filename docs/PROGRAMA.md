@@ -3,10 +3,10 @@
 
 # 📋 Programa académico — versión inicial 0.1.0
 
-**AI-Augmented Learning and Research Program · 41 bloques · 195 clases · 732 horas**
+**AI-Augmented Learning and Research Program · 42 bloques · 200 clases · 752 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-195-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-200-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -22,7 +22,7 @@
 ---
 <!-- cabecera:fin -->
 
-41 bloques, 195 clases, 732 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
+42 bloques, 200 clases, 752 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
 
 Los bloques 1 a 30 forman las seis etapas A–F, cada una con su proyecto; del 31 en adelante son **talleres** que se toman cuando se necesitan y que el [índice](../curriculum/INDEX.md) agrupa por tema. Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluación, integración y validación. Bloques 17–30: sistemas de grados internacionales, investigación independiente, producción científica, publicaciones, trayectoria, agentes, ética y prospectiva.
 
@@ -343,6 +343,14 @@ Los bloques 1 a 30 forman las seis etapas A–F, cada una con su proyecto; del 3
 - [B41C02 — Acoso y abuso de poder](../curriculum/41-la-vida-de-quien-investiga/B41C02-acoso-y-abuso-de-poder.md): Saber qué hacer y a quién acudir ante acoso o abuso de poder en un contexto de investigación, tanto si te ocurre a ti como si lo presencias, con los resguardos que puedes pedir.
 - [B41C03 — Dirigir tesistas](../curriculum/41-la-vida-de-quien-investiga/B41C03-dirigir-tesistas.md): Dirigir una tesis con acuerdos explícitos, retroalimentación utilizable y un traspaso gradual de las decisiones, detectando a tiempo cuándo un proyecto o una persona necesita otra cosa.
 - [B41C04 — Liderar un equipo de investigación](../curriculum/41-la-vida-de-quien-investiga/B41C04-liderar-un-equipo-de-investigacion.md): Organizar un equipo de investigación de modo que tenga un rumbo compartido, decisiones con responsable, seguridad para señalar errores y un reparto de crédito acordado antes de que haya que disputarlo.
+
+## 42. Construir una carrera
+
+- [B42C01 — Los caminos de una carrera de investigación](../curriculum/42-construir-una-carrera/B42C01-los-caminos-de-una-carrera-de-investigacion.md): Comparar los destinos posibles de una vida de investigación con criterios explícitos, leer con sentido crítico lo que se sabe sobre dónde terminan quienes se doctoran y tomar una decisión reversible y bien informada sobre los próximos dos años.
+- [B42C02 — Postular a un cargo](../curriculum/42-construir-una-carrera/B42C02-postular-a-un-cargo.md): Armar un expediente de postulación legible desde el otro lado de la mesa, prepararte para la entrevista y la charla, y negociar con información, sabiendo qué se conoce y qué no sobre los sesgos de la selección.
+- [B42C03 — Mentores, patrocinadores y redes](../curriculum/42-construir-una-carrera/B42C03-mentores-patrocinadores-y-redes.md): Armar y cuidar una red de personas que te aconsejan, te recomiendan y te conectan, pidiendo ayuda con precisión, devolviendo lo que puedas y sin depender de una sola persona.
+- [B42C04 — Elegir dónde ir: país, institución y director](../curriculum/42-construir-una-carrera/B42C04-elegir-donde-ir.md): Comparar opciones de país, institución y director o directora con criterios explícitos y datos que puedas comprobar, reconociendo banderas rojas, la evidencia disponible sobre movilidad y lo que debes leer tú mismo en las bases de una beca antes de aceptarla.
+- [B42C05 — El dinero de una carrera de investigación](../curriculum/42-construir-una-carrera/B42C05-el-dinero-de-una-carrera-de-investigacion.md): Comparar ofertas de beca y de trabajo con todos sus componentes, entender cómo cotizan quienes trabajan a honorarios y armar un plan financiero a cinco años que resista la precariedad, sabiendo hasta dónde llega esta clase.
 
 <!-- pie:inicio -->
 ---
