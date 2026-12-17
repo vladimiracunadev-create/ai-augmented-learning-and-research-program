@@ -4,12 +4,14 @@ on:
     paths:
       - "curriculum/**"
       - "solutions/**"
+      - "practicas/**"
       - "scripts/**"
       - ".github/workflows/codigo.yml"
   pull_request:
     paths:
       - "curriculum/**"
       - "solutions/**"
+      - "practicas/**"
       - "scripts/**"
       - ".github/workflows/codigo.yml"
   workflow_dispatch:

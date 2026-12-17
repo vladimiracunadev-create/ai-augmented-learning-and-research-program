@@ -28,7 +28,7 @@
 
 Este bloque se ocupa de ejecutar el análisis de una tesis con herramientas que dejan escrito lo que se hizo: cómo se obtienen los datos, cómo se cargan, se unen y se resumen, cómo se trabaja con textos y con mapas, y cómo se llega a un informe cuyas cifras se vuelven a calcular. El hilo común es el error silencioso: el código corre, la tabla se ve bien y la cifra es otra.
 
-Son siete clases de cuatro horas. Se trabaja con Python, R, SQLite, Quarto y, en la parte de mapas, con una descripción del flujo en QGIS, todos sobre datos ficticios salvo una descarga pequeña de metadatos públicos. No es un curso de programación: cada clase trae un ejemplo completo para ejecutar y romper. El código de R no se ejecutó al escribir su clase, que da cifras de cotejo calculadas por otra vía, y QGIS tampoco se ejecutó; las clases lo advierten donde corresponde.
+Son siete clases de cuatro horas. Se trabaja con Python, R, SQLite, Quarto y, en la parte de mapas, con una descripción del flujo en QGIS, todos sobre datos ficticios salvo una descarga pequeña de metadatos públicos. No es un curso de programación: cada clase trae un ejemplo completo para ejecutar y romper. El código de Python, SQL y R se comprueba automáticamente; los pasos en QGIS no se ejecutaron, y la clase lo advierte.
 
 ## Por qué está en este lugar de la ruta
 

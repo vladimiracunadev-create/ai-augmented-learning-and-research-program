@@ -23,6 +23,7 @@
 <!-- cabecera:fin -->
 
 ## 0.1.0 — Versión inicial (en construcción)
+- Tres [prácticas con datos abiertos reales](practicas/README.md): matrícula escolar, camas UCI en pandemia y correlación espuria.
 - Comprobación automática del código de las clases: los ejemplos en Python, SQL y R se ejecutan en CI y las salidas publicadas se cotejan.
 - Página [Empieza aquí](docs/EMPIEZA-AQUI.md), con siete recorridos según la situación de quien llega, y revisión mensual automática de enlaces externos.
 - Bloques 39 a 41 (15 clases): métodos de otras disciplinas, sacar la investigación afuera y la vida de quien investiga.

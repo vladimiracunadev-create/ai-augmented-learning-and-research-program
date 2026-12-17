@@ -48,7 +48,7 @@ Esta vez tuvo suerte: el error era tan grande que se veía. Si el código de aus
 
 R se descarga de [r-project.org](https://www.r-project.org/), que enlaza a CRAN, con versiones para Windows, macOS y Linux. RStudio se instala después y es opcional. El ejemplo de esta clase usa solo funciones que vienen con R: no necesitas paquetes. Guárdalo como `analisis.R` y ejecútalo con `Rscript analisis.R` o, en RStudio, con el botón *Source*.
 
-> **Nota sobre este material.** En el computador donde se escribió esta clase no había R instalado, así que **el código R de esta página no se ejecutó al escribirla** y no se muestra ninguna salida de R. Las cifras con que debes comparar se calcularon por separado con Python (numpy y scipy) sobre los mismos datos.
+> **Nota sobre este material.** El código R del ejemplo trabajado se ejecuta automáticamente cada vez que cambia esta clase (comprobado por primera vez el 17 de diciembre de 2026, con R 4.6.2) y sus resultados se cotejan con la tabla de cifras del paso 5.
 
 ### Dos maneras de escribir lo mismo
 
@@ -79,7 +79,7 @@ El caso de Camilo, con doce estudiantes ficticios.
 
 1. **Escribir lo que esperas.** Doce filas, once notas válidas entre 1,0 y 7,0, dos modalidades.
 2. **Predecir.** Anota qué grupo crees que tendrá mayor promedio mirando los datos.
-3. **Escribir el script.** Guarda esto como `analisis.R` (recuerda: no se ejecutó al escribir la clase).
+3. **Escribir el script.** Guarda esto como `analisis.R`.
 
    ```r
    # Datos ficticios. -99 significa "no rindió", según la secretaría.
@@ -131,7 +131,7 @@ El caso de Camilo, con doce estudiantes ficticios.
    ```
 
 4. **Ejecutar.** `Rscript analisis.R`. Si `stopifnot` detiene el script, lee qué condición falló antes de tocar nada.
-5. **Cotejar.** Estas son las cifras calculadas con Python sobre los mismos datos; tu salida de R debería coincidir salvo redondeo y formato.
+5. **Cotejar.** Estas son las cifras que debes obtener; tu salida de R debería coincidir salvo redondeo y formato.
 
    | Cantidad | Valor esperado |
    |---|---|

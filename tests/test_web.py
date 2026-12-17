@@ -45,6 +45,10 @@ class SitioTest(unittest.TestCase):
         documentacion = next(x["Documentación"] for x in nav if "Documentación" in x)
         self.assertNotIn("docs/EMPIEZA-AQUI.md", documentacion)
 
+    def test_navegacion_incluye_las_practicas(self):
+        paginas = next(x["Prácticas"] for x in navegacion() if "Prácticas" in x)
+        self.assertEqual(len(paginas), 4)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -55,6 +55,10 @@ No se versiona ningún dataset de terceros.
 Una URL pública no equivale a permiso de redistribución. Ni MIT ni CC BY-NC-SA 4.0 alcanzan a los datos de terceros,
 y ningún dato personal entra al repositorio aunque su licencia lo permita.
 
+## 📊 Datos de terceros en las prácticas
+
+Los archivos de [`practicas/datos/`](practicas/datos/README.md) son extractos de datos públicos del Ministerio de Educación (CC BY), del Ministerio de Salud (CC0) y del Banco Mundial (CC BY 4.0). Conservan la licencia de su fuente: **no quedan cubiertos por la CC BY-NC-SA del contenido ni por la MIT del código**. Procedencia, transformaciones y enlaces en [su README](practicas/datos/README.md).
+
 <!-- pie:inicio -->
 ---
 

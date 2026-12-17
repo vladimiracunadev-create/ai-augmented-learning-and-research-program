@@ -20,7 +20,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-CARPETAS = ["caso", "curriculum", "docs", "proyectos", "solutions", "templates"]
+CARPETAS = ["caso", "curriculum", "docs", "practicas", "proyectos", "solutions", "templates"]
 OMITIR = ("img.shields.io", "localhost", "127.0.0.1", "example.com", "example.org")
 OK, ROTO, DUDOSO = "ok", "roto", "dudoso"
 

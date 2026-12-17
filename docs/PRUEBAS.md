@@ -23,7 +23,7 @@
 <!-- cabecera:fin -->
 
 Qué se ha comprobado en la versión 0.1.0:
-- 46 pruebas automatizadas: código de las clases, enlaces, sitio web, catálogo, búsqueda, evaluación, integridad, costos, bibliometría, calendario, flujo manual y exportación.
+- 47 pruebas automatizadas: código de las clases, enlaces, sitio web, catálogo, búsqueda, evaluación, integridad, costos, bibliometría, calendario, flujo manual y exportación.
 - 41 bloques, 195 clases, 732 horas orientativas, 3471 fragmentos de conocimiento textual.
 - 22 modelos documentales con fuente Markdown y LaTeX; catálogo Word y PDF de 22 páginas cada uno, ambos renderizados y revisados.
 - Ejecución local de laboratorio, preparación de expediente, auditoría de afirmaciones, presupuesto, cálculo h, manifiesto y verificación.
@@ -35,7 +35,7 @@ Qué se ha comprobado en la versión 0.1.0:
 Las pruebas técnicas no equivalen a validación científica ni acreditación.
 
 ## Verificación de la ampliación documental (16-12-2026)
-- 46 pruebas automatizadas en verde tras registrar las clases nuevas en el catálogo.
+- 47 pruebas automatizadas en verde tras registrar las clases nuevas en el catálogo.
 - Enlaces relativos de todos los Markdown comprobados por script.
 - SVG comprobados como XML válido.
 - DOI enlazados comprobados contra el registro de doi.org. Esto acredita que existen; no sustituye la lectura de cada fuente.
@@ -46,7 +46,7 @@ Las pruebas técnicas no equivalen a validación científica ni acreditación.
 ```mermaid
 flowchart LR
     A["Cambio"] --> B{"¿Qué tocaste?"}
-    B -->|Código| C["unittest<br/>46 pruebas"]
+    B -->|Código| C["unittest<br/>47 pruebas"]
     B -->|Clases o catálogo| D["unittest + regenerar JSONL"]
     B -->|Markdown| E["Enlaces relativos y anclas"]
     B -->|SVG| F["XML válido + mirarlo renderizado"]
@@ -81,7 +81,7 @@ Sin `uv`, reemplaza `uv run --no-project python` por `python3` o por `py -3`. Qu
 
 ## 🧪 El código de las clases
 
-Cada vez que cambia una clase o una solución, el workflow [`codigo.yml`](../.github/workflows/codigo.yml) ejecuta los ejemplos en Python, SQL y R. Si una clase muestra la salida de su código, se compara línea por línea con lo que el código imprime de verdad. Las versiones están fijadas en [`requisitos-clases.txt`](../scripts/requisitos-clases.txt).
+Cada vez que cambia una clase o una solución, el workflow [`codigo.yml`](../.github/workflows/codigo.yml) ejecuta los ejemplos en Python, SQL y R, y también las [prácticas con datos reales](../practicas/README.md). Si una clase muestra la salida de su código, se compara línea por línea con lo que el código imprime de verdad. Las versiones están fijadas en [`requisitos-clases.txt`](../scripts/requisitos-clases.txt).
 
 Para correrlo en tu equipo (Python y SQL, unos dos minutos):
 

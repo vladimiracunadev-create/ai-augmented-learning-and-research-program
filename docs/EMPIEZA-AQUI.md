@@ -80,6 +80,8 @@ Hay una planilla, unas encuestas o unas entrevistas esperándote.
 4. [Estadística inferencial](../curriculum/07-laboratorios/B07C07-estadistica-inferencial.md): si son números: qué puedes inferir.
 5. [Codificación de datos cualitativos](../curriculum/32-investigacion-cualitativa/B32C01-codificacion-de-datos-cualitativos.md): si son palabras: codificarlas.
 
+¿Prefieres partir con las manos en los datos? Hay [tres prácticas con datos reales de Chile](../practicas/README.md).
+
 **Al terminar tienes:** una base limpia y un primer análisis que puedes defender.  
 **Para seguir:** [Estadística aplicada](../curriculum/31-estadistica-aplicada/README.md), [Investigación cualitativa](../curriculum/32-investigacion-cualitativa/README.md) o [Herramientas de análisis](../curriculum/37-herramientas-de-analisis/README.md).
 

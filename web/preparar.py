@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist" / "sitio"
 REPO = "https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program"
 SITE = "https://vladimiracunadev-create.github.io/ai-augmented-learning-and-research-program/"
-CARPETAS = ["assets", "caso", "curriculum", "docs", "proyectos", "solutions", "templates"]
+CARPETAS = ["assets", "caso", "curriculum", "docs", "practicas", "proyectos", "solutions", "templates"]
 ALERTAS = {"NOTE": "note", "TIP": "tip", "IMPORTANT": "info", "WARNING": "warning", "CAUTION": "danger"}
 
 
@@ -97,6 +97,9 @@ def navegacion(raiz: Path = ROOT) -> list:
         if (raiz / carpeta / "README.md").is_file():
             etapas = [f"{carpeta}/etapa-{x}.md" for x in "abcdef" if (raiz / carpeta / f"etapa-{x}.md").is_file()]
             nav.append({titulo: [f"{carpeta}/README.md"] + etapas})
+    if (raiz / "practicas/README.md").is_file():
+        nav.append({"Prácticas": ["practicas/README.md"] + [
+            f"practicas/{p.name}" for p in sorted((raiz / "practicas").glob("[0-9]*.md"))]})
     nav.append({"Revistas y webs": "docs/REVISTAS-Y-WEBS.md"})
     nav.append({"Glosario": "docs/GLOSARIO.md"})
     nav.append({"Documentación": ["docs/README.md"] + sorted(

@@ -6,6 +6,7 @@ Uso:
 
 - Python: corre cada bloque ```python en una carpeta vacía. Si la clase muestra la salida justo
   después, en un bloque ```text, la compara línea por línea.
+- Las prácticas de practicas/ se corren igual, con sus datos al lado.
 - SQL: corre las consultas de B37C03 y de su solución en SQLite y comprueba los resultados.
 - R: corre B37C02 y su solución, y coteja las cifras con la tabla que publica la clase.
 """
@@ -81,7 +82,8 @@ ARCHIVOS = {
 
 def revisar_python() -> list:
     fallas, corridos, comparados = [], 0, 0
-    for ruta in sorted((ROOT / "curriculum").glob("*/B*.md")):
+    rutas = sorted((ROOT / "curriculum").glob("*/B*.md")) + sorted((ROOT / "practicas").glob("[0-9]*.md"))
+    for ruta in rutas:
         ident = ruta.name[:6]
         python = [b for b in bloques(ruta.read_text(encoding="utf-8")) if b.lenguaje == "python"]
         for n, b in enumerate(python, 1):
@@ -90,6 +92,8 @@ def revisar_python() -> list:
                 print(f"  omitido   {donde}  ({OMITIR[ident, n]})")
                 continue
             with tempfile.TemporaryDirectory() as tmp:
+                if ruta.parent.name == "practicas":
+                    shutil.copytree(ruta.parent / "datos", Path(tmp, "datos"))
                 for nombre, contenido in ARCHIVOS.get((ident, n), dict)().items():
                     Path(tmp, nombre).write_text(contenido, encoding="utf-8")
                 try:
