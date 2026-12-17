@@ -8,14 +8,14 @@ Programa de aprendizaje en español: **209 clases, 44 bloques, 788 horas** para 
 
 | Quiero… | Descarga | Pesa aprox. |
 |---|---|---|
-| Leerlo todo en un solo archivo | `aprender-a-investigar.pdf` | 24 MB |
-| Usarlo en **Windows** con instalación | `…-windows-instalador.exe` | 70 MB |
-| Usarlo en **Windows** sin instalar (pendrive, equipo ajeno) | `…-windows-portable.zip` | 70 MB |
-| Usarlo en **macOS** | `…-macos.dmg` o `…-macos-portable.zip` | 70 MB |
-| Usarlo en **Debian, Ubuntu y derivados** (también Chromebook con Linux) | `…-debian-amd64.deb` | 70 MB |
-| Usarlo en **otro Linux** | `…-linux-portable.tar.gz` | 70 MB |
-| Usarlo en **Android** | `…-android.apk` | 60 MB |
-| Solo el sitio, para cualquier sistema | `…-sitio-sin-conexion.zip` | 45 MB |
+| Leerlo todo en un solo archivo | `aprender-a-investigar.pdf` | 23 MB |
+| Usarlo en **Windows** con instalación | `…-windows-instalador.exe` | 50 MB |
+| Usarlo en **Windows** sin instalar (pendrive, equipo ajeno) | `…-windows-portable.zip` | 51 MB |
+| Usarlo en **macOS** | `…-macos.dmg` (64 MB) o `…-macos-portable.zip` | 51 MB |
+| Usarlo en **Debian, Ubuntu y derivados** (también Chromebook con Linux) | `…-debian-amd64.deb` | 45 MB |
+| Usarlo en **otro Linux** | `…-linux-portable.tar.gz` | 62 MB |
+| Usarlo en **Android** | `…-android.apk` | 23 MB |
+| Solo el sitio, para cualquier sistema | `…-sitio-sin-conexion.zip` | 19 MB |
 | Las clases en Markdown, tal como están en GitHub | `…-contenido-fuente.zip` | 5 MB |
 | La herramienta de terminal, en cualquier sistema con Python 3.11 o superior | `aprender-herramienta-0.1.0.pyz` | 0,1 MB |
 
