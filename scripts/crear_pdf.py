@@ -20,6 +20,7 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -60,6 +61,11 @@ hr { border: none; border-top: 1px solid #e5e7eb; }
 
 def slug(ruta: str) -> str:
     return "d-" + re.sub(r"[^a-z0-9]+", "-", ruta.lower()).strip("-")
+
+
+def gh(texto: str) -> str:
+    """Identificador de encabezado al estilo de GitHub, sin guiones en los extremos."""
+    return re.sub(r"[^\w\- ]", "", texto.strip().lower()).replace(" ", "-").strip("-")
 
 
 def todos_los_md() -> list:
@@ -128,19 +134,21 @@ def md_a_html(ruta: str, conjunto: set) -> str:
         mermaids.append(m.group(1))
         return f"\n\n@@MERMAID{len(mermaids) - 1}@@\n\n"
     t = re.sub(r"^```mermaid\n(.*?)^```", guardar, t, flags=re.S | re.M)
-    cuerpo = markdown.markdown(t, extensions=["tables", "fenced_code", "md_in_html", "sane_lists", "attr_list"])
+    cuerpo = markdown.markdown(t, extensions=["tables", "fenced_code", "md_in_html", "sane_lists", "attr_list", "toc"],
+                              extension_configs={"toc": {"slugify": lambda v, s: f"{slug(ruta)}--{gh(v)}"}})
     for i, m in enumerate(mermaids):
         cuerpo = cuerpo.replace(f"<p>@@MERMAID{i}@@</p>", f'<pre class="mermaid">{html.escape(m)}</pre>')
     base = Path(ruta).parent
 
     def enlace(m):
         pre, url, post = m.group(1), m.group(2), m.group(3)
-        if re.match(r"[a-z]+:|#|mailto:", url):
+        if re.match(r"[a-z]+:|mailto:", url):
             return m.group(0)
         p, _, frag = url.partition("#")
         destino = os.path.normpath(str(base / p)).replace(os.sep, "/") if p else ruta
         if destino in conjunto:
-            return f'{pre}#{slug(destino)}{post}'
+            f = gh(urllib.parse.unquote(frag)) if frag else ""
+            return f'{pre}#{slug(destino)}{"--" + f if f else ""}{post}'
         if (RAIZ / destino).is_dir() and f"{destino}/README.md" in conjunto:
             return f'{pre}#{slug(destino + "/README.md")}{post}'
         return f'{pre}{REPO}/blob/main/{destino}{post}'
@@ -224,8 +232,16 @@ def main() -> None:
                f'El índice lateral (marcadores) del lector de PDF recorre las partes y las páginas.</p></section>')
     escribir(trabajo / "00.html", pagina("Portada", portada, None))
     tareas = [("00", "Portada", [])]
+    paginas = {r: md_a_html(r, conjunto) for _, rutas in partes for r in rutas}
+    ids = set(re.findall(r'\bid="([^"]+)"', "".join(paginas.values())))
+
+    def sin_destino(m):  # un enlace a una sección que no existe lleva al comienzo de la página
+        h = m.group(1)
+        return m.group(0) if h in ids else f'href="#{h.split("--")[0]}"'
+    for r in paginas:
+        paginas[r] = re.sub(r'href="#([^"]+)"', sin_destino, paginas[r])
     for i, (nombre, rutas) in enumerate(partes, 1):
-        cuerpo = "".join(md_a_html(r, conjunto) for r in rutas)
+        cuerpo = "".join(paginas[r] for r in rutas)
         escribir(trabajo / f"{i:02d}.html", pagina(nombre, cuerpo, mjs))
         tareas.append((f"{i:02d}", nombre, rutas))
 
@@ -251,6 +267,8 @@ def main() -> None:
         for p in r.pages:
             w.add_page(p)
         padre = w.add_outline_item(title=t[1], page_number=ini)
+        for nombre, dest in r.named_destinations.items():  # sin esto los enlaces entre páginas se pierden al unir las partes
+            w.add_named_destination(str(nombre).lstrip("/"), ini + r.get_destination_page_number(dest))
         if t[2]:
             # un marcador por página de texto, buscando su título en el HTML de la parte
             pass
