@@ -150,6 +150,8 @@ jobs:
         with: { gradle-version: "8.9" }
       - uses: actions/download-artifact@v4
         with: { name: base-sitio, path: empaquetado/android/app/src/main/assets/sitio }
+      - name: Quitar archivos que chocan en Android
+        run: rm -f empaquetado/android/app/src/main/assets/sitio/sitemap.xml.gz empaquetado/android/app/src/main/assets/sitio/sitemap.xml
       - name: Compilar APK
         working-directory: empaquetado/android
         run: gradle assembleDebug -PversionName="$VERSION" --no-daemon
