@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 6 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B38C05 · El presupuesto de un proyecto](B38C05-presupuesto-de-un-proyecto.md) | [Bloque 38](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B38C05 · El presupuesto de un proyecto](B38C05-presupuesto-de-un-proyecto.md) | [Bloque 38](README.md) · [Índice](../INDEX.md) | [B39C01 · Investigación histórica y de archivo →](../39-metodos-de-otras-disciplinas/B39C01-investigacion-historica-y-de-archivo.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -266,5 +266,5 @@ Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, cor
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 6 de 6 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B38C05 · El presupuesto de un proyecto](B38C05-presupuesto-de-un-proyecto.md) | [Bloque 38](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B38C05 · El presupuesto de un proyecto](B38C05-presupuesto-de-un-proyecto.md) | [Bloque 38](README.md) · [Índice](../INDEX.md) | [B39C01 · Investigación histórica y de archivo →](../39-metodos-de-otras-disciplinas/B39C01-investigacion-historica-y-de-archivo.md) |
 <!-- /nav -->

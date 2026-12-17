@@ -1618,5 +1618,140 @@
     "hours": 4,
     "objective": "Construir un cronograma con dependencias, calcular su ruta crítica y sus holguras y decidir de antemano qué hacer y qué recortar si algo se atrasa",
     "path": "curriculum/38-conseguir-fondos-y-gestionar/B38C06-cronograma-y-gestion-del-proyecto.md"
+  },
+  {
+    "id": "B39C01",
+    "block": 39,
+    "block_title": "Métodos de otras disciplinas",
+    "title": "Investigación histórica y de archivo",
+    "hours": 4,
+    "objective": "Buscar documentos en un archivo, someterlos a crítica externa e interna y escribir solo lo que esas fuentes permiten afirmar",
+    "path": "curriculum/39-metodos-de-otras-disciplinas/B39C01-investigacion-historica-y-de-archivo.md"
+  },
+  {
+    "id": "B39C02",
+    "block": 39,
+    "block_title": "Métodos de otras disciplinas",
+    "title": "Investigación jurídica",
+    "hours": 4,
+    "objective": "Distinguir preguntas dogmáticas y empíricas sobre el derecho, leer una norma con su historia y su vigencia y verificar toda cita legal, incluidas las que propone una IA",
+    "path": "curriculum/39-metodos-de-otras-disciplinas/B39C02-investigacion-juridica.md"
+  },
+  {
+    "id": "B39C03",
+    "block": 39,
+    "block_title": "Métodos de otras disciplinas",
+    "title": "Investigación-acción",
+    "hours": 4,
+    "objective": "Diseñar un ciclo de investigación-acción sobre una práctica propia, con evidencia que pueda contradecirte y resguardos frente a tu doble papel",
+    "path": "curriculum/39-metodos-de-otras-disciplinas/B39C03-investigacion-accion.md"
+  },
+  {
+    "id": "B39C04",
+    "block": 39,
+    "block_title": "Métodos de otras disciplinas",
+    "title": "Ciencia del diseño",
+    "hours": 4,
+    "objective": "Planificar una investigación que construye un artefacto para resolver un problema y lo evalúa de manera que deje conocimiento útil para otros",
+    "path": "curriculum/39-metodos-de-otras-disciplinas/B39C04-ciencia-del-diseno.md"
+  },
+  {
+    "id": "B39C05",
+    "block": 39,
+    "block_title": "Métodos de otras disciplinas",
+    "title": "Investigación en ingeniería",
+    "hours": 4,
+    "objective": "Planificar un ensayo o un benchmark e informar su resultado con condiciones, incertidumbre y límites suficientes para que otra persona pueda juzgarlo",
+    "path": "curriculum/39-metodos-de-otras-disciplinas/B39C05-investigacion-en-ingenieria.md"
+  },
+  {
+    "id": "B39C06",
+    "block": 39,
+    "block_title": "Métodos de otras disciplinas",
+    "title": "Investigación en salud",
+    "hours": 4,
+    "objective": "Distinguir cohortes, casos y controles y ensayos clínicos, calcular la medida que cada diseño permite y revisar su informe con STROBE o CONSORT",
+    "path": "curriculum/39-metodos-de-otras-disciplinas/B39C06-investigacion-en-salud.md"
+  },
+  {
+    "id": "B40C01",
+    "block": 40,
+    "block_title": "Sacar la investigación afuera",
+    "title": "Divulgación científica",
+    "hours": 4,
+    "objective": "Contar un resultado a personas ajenas al área sin que la versión sencilla afirme más que el estudio",
+    "path": "curriculum/40-sacar-la-investigacion-afuera/B40C01-divulgacion-cientifica.md"
+  },
+  {
+    "id": "B40C02",
+    "block": 40,
+    "block_title": "Sacar la investigación afuera",
+    "title": "Hablar con la prensa",
+    "hours": 4,
+    "objective": "Preparar y dar una entrevista sobre tu investigación manejando condiciones, embargo y correcciones",
+    "path": "curriculum/40-sacar-la-investigacion-afuera/B40C02-hablar-con-la-prensa.md"
+  },
+  {
+    "id": "B40C03",
+    "block": 40,
+    "block_title": "Sacar la investigación afuera",
+    "title": "Informe para políticas públicas",
+    "hours": 4,
+    "objective": "Escribir un informe de dos páginas que ayude a decidir, con opciones, costos y certeza de la evidencia declarados",
+    "path": "curriculum/40-sacar-la-investigacion-afuera/B40C03-informe-para-politicas-publicas.md"
+  },
+  {
+    "id": "B40C04",
+    "block": 40,
+    "block_title": "Sacar la investigación afuera",
+    "title": "Patentes y transferencia",
+    "hours": 4,
+    "objective": "Reconocer a tiempo un resultado que podría patentarse y decidir, con la asesoría adecuada, el orden entre proteger y publicar",
+    "path": "curriculum/40-sacar-la-investigacion-afuera/B40C04-patentes-y-transferencia.md"
+  },
+  {
+    "id": "B40C05",
+    "block": 40,
+    "block_title": "Sacar la investigación afuera",
+    "title": "Investigar en la industria",
+    "hours": 4,
+    "objective": "Negociar y dejar por escrito confidencialidad, propiedad de resultados y derecho a publicar antes de investigar con una empresa",
+    "path": "curriculum/40-sacar-la-investigacion-afuera/B40C05-investigar-en-la-industria.md"
+  },
+  {
+    "id": "B41C01",
+    "block": 41,
+    "block_title": "La vida de quien investiga",
+    "title": "Síndrome del impostor y agotamiento",
+    "hours": 4,
+    "objective": "Distinguir el fenómeno del impostor, el burnout y un problema de salud mental que requiere atención, y preparar un plan proporcional que incluya a quién pedir ayuda",
+    "path": "curriculum/41-la-vida-de-quien-investiga/B41C01-impostor-y-agotamiento.md"
+  },
+  {
+    "id": "B41C02",
+    "block": 41,
+    "block_title": "La vida de quien investiga",
+    "title": "Acoso y abuso de poder",
+    "hours": 4,
+    "objective": "Saber qué hacer y a quién acudir ante acoso o abuso de poder en un contexto de investigación, tanto si te ocurre a ti como si lo presencias, con los resguardos que puedes pedir",
+    "path": "curriculum/41-la-vida-de-quien-investiga/B41C02-acoso-y-abuso-de-poder.md"
+  },
+  {
+    "id": "B41C03",
+    "block": 41,
+    "block_title": "La vida de quien investiga",
+    "title": "Dirigir tesistas",
+    "hours": 4,
+    "objective": "Dirigir una tesis con acuerdos explícitos, retroalimentación utilizable y un traspaso gradual de las decisiones, detectando a tiempo cuándo un proyecto o una persona necesita otra cosa",
+    "path": "curriculum/41-la-vida-de-quien-investiga/B41C03-dirigir-tesistas.md"
+  },
+  {
+    "id": "B41C04",
+    "block": 41,
+    "block_title": "La vida de quien investiga",
+    "title": "Liderar un equipo de investigación",
+    "hours": 4,
+    "objective": "Organizar un equipo de investigación de modo que tenga un rumbo compartido, decisiones con responsable, seguridad para señalar errores y un reparto de crédito acordado antes de que haya que disputarlo",
+    "path": "curriculum/41-la-vida-de-quien-investiga/B41C04-liderar-un-equipo-de-investigacion.md"
   }
 ]

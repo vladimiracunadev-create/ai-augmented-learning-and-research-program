@@ -3,10 +3,10 @@
 
 # 📝 Changelog
 
-**AI-Augmented Learning and Research Program · 38 bloques · 180 clases · 672 horas**
+**AI-Augmented Learning and Research Program · 41 bloques · 195 clases · 732 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-180-7c5cff?style=flat-square)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-195-7c5cff?style=flat-square)](curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
@@ -23,10 +23,11 @@
 <!-- cabecera:fin -->
 
 ## 0.1.0 — Versión inicial (en construcción)
+- Bloques 39 a 41 (15 clases): métodos de otras disciplinas, sacar la investigación afuera y la vida de quien investiga.
 - Bloques 35 a 38 (22 clases): revisiones sistemáticas y metaanálisis, construir y validar instrumentos, herramientas de análisis y conseguir fondos y gestionar.
 - Bloques 31 a 34 (26 clases): estadística aplicada, investigación cualitativa a fondo, escribir en la academia e investigar con personas en Chile.
 - Autoevaluaciones por bloque (300 preguntas con respuesta explicada), caso completo del bloque 01 al 30, seis proyectos de cierre por etapa y sitio web con buscador.
-- Programa académico de 38 bloques, 180 clases (de 3 a 8 por bloque) y 672 horas orientativas.
+- Programa académico de 41 bloques, 195 clases (de 3 a 8 por bloque) y 732 horas orientativas.
 - Clases desarrolladas con diagrama SVG, ejercicios graduados, rúbrica, fuentes de apoyo, solución orientativa y navegación; README por bloque, índice, guías, rutas y glosario.
 - Aprendizaje autónomo, rutas por competencias, evaluación, portafolio y validación científica.
 - Grados académicos, trayectorias avanzadas, investigación independiente, ciencia abierta y publicación.

@@ -3,10 +3,10 @@
 
 # 📋 Índice general de clases
 
-**AI-Augmented Learning and Research Program · 38 bloques · 180 clases · 672 horas**
+**AI-Augmented Learning and Research Program · 41 bloques · 195 clases · 732 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-180-7c5cff?style=flat-square)](INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-195-7c5cff?style=flat-square)](INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -24,7 +24,7 @@
 
 [← README principal](../README.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Glosario](../docs/GLOSARIO.md)
 
-**38 bloques · 180 clases · 672 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
+**41 bloques · 195 clases · 732 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
 
 **Además de las clases:** una autoevaluación al final de cada bloque · [El caso completo](../caso/README.md) · [Proyectos de cierre por etapa](../proyectos/README.md)
 
@@ -70,6 +70,9 @@
 | [36 · Construir y validar instrumentos](36-construir-y-validar-instrumentos/README.md) | 4 | 16 |
 | [37 · Herramientas de análisis](37-herramientas-de-analisis/README.md) | 7 | 28 |
 | [38 · Conseguir fondos y gestionar](38-conseguir-fondos-y-gestionar/README.md) | 6 | 24 |
+| [39 · Métodos de otras disciplinas](39-metodos-de-otras-disciplinas/README.md) | 6 | 24 |
+| [40 · Sacar la investigación afuera](40-sacar-la-investigacion-afuera/README.md) | 5 | 20 |
+| [41 · La vida de quien investiga](41-la-vida-de-quien-investiga/README.md) | 4 | 16 |
 
 ## 01 · Fundamentos y cognición
 
@@ -516,6 +519,42 @@
 | [B38C04 · CV académico](38-conseguir-fondos-y-gestionar/B38C04-cv-academico.md) | Escribir un CV académico veraz, verificable y adaptado a una convocatoria, que diga qué hiciste tú y permita comprobarlo | 4 | [Solución](../solutions/B38C04.md) · [Diagrama](../assets/diagramas/clases/B38C04.svg) |
 | [B38C05 · El presupuesto de un proyecto](38-conseguir-fondos-y-gestionar/B38C05-presupuesto-de-un-proyecto.md) | Construir el presupuesto de un proyecto de investigación con cada línea calculada y justificada, los costos ocultos a la vista y un plan de qué recortar | 4 | [Solución](../solutions/B38C05.md) · [Diagrama](../assets/diagramas/clases/B38C05.svg) |
 | [B38C06 · Cronograma y gestión del proyecto](38-conseguir-fondos-y-gestionar/B38C06-cronograma-y-gestion-del-proyecto.md) | Construir un cronograma con dependencias, calcular su ruta crítica y sus holguras y decidir de antemano qué hacer y qué recortar si algo se atrasa | 4 | [Solución](../solutions/B38C06.md) · [Diagrama](../assets/diagramas/clases/B38C06.svg) |
+
+## 39 · Métodos de otras disciplinas
+
+[Presentación del bloque](39-metodos-de-otras-disciplinas/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B39C01 · Investigación histórica y de archivo](39-metodos-de-otras-disciplinas/B39C01-investigacion-historica-y-de-archivo.md) | Buscar documentos en un archivo, someterlos a crítica externa e interna y escribir solo lo que esas fuentes permiten afirmar | 4 | [Solución](../solutions/B39C01.md) · [Diagrama](../assets/diagramas/clases/B39C01.svg) |
+| [B39C02 · Investigación jurídica](39-metodos-de-otras-disciplinas/B39C02-investigacion-juridica.md) | Distinguir preguntas dogmáticas y empíricas sobre el derecho, leer una norma con su historia y su vigencia y verificar toda cita legal, incluidas las que propone una IA | 4 | [Solución](../solutions/B39C02.md) · [Diagrama](../assets/diagramas/clases/B39C02.svg) |
+| [B39C03 · Investigación-acción](39-metodos-de-otras-disciplinas/B39C03-investigacion-accion.md) | Diseñar un ciclo de investigación-acción sobre una práctica propia, con evidencia que pueda contradecirte y resguardos frente a tu doble papel | 4 | [Solución](../solutions/B39C03.md) · [Diagrama](../assets/diagramas/clases/B39C03.svg) |
+| [B39C04 · Ciencia del diseño](39-metodos-de-otras-disciplinas/B39C04-ciencia-del-diseno.md) | Planificar una investigación que construye un artefacto para resolver un problema y lo evalúa de manera que deje conocimiento útil para otros | 4 | [Solución](../solutions/B39C04.md) · [Diagrama](../assets/diagramas/clases/B39C04.svg) |
+| [B39C05 · Investigación en ingeniería](39-metodos-de-otras-disciplinas/B39C05-investigacion-en-ingenieria.md) | Planificar un ensayo o un benchmark e informar su resultado con condiciones, incertidumbre y límites suficientes para que otra persona pueda juzgarlo | 4 | [Solución](../solutions/B39C05.md) · [Diagrama](../assets/diagramas/clases/B39C05.svg) |
+| [B39C06 · Investigación en salud](39-metodos-de-otras-disciplinas/B39C06-investigacion-en-salud.md) | Distinguir cohortes, casos y controles y ensayos clínicos, calcular la medida que cada diseño permite y revisar su informe con STROBE o CONSORT | 4 | [Solución](../solutions/B39C06.md) · [Diagrama](../assets/diagramas/clases/B39C06.svg) |
+
+## 40 · Sacar la investigación afuera
+
+[Presentación del bloque](40-sacar-la-investigacion-afuera/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B40C01 · Divulgación científica](40-sacar-la-investigacion-afuera/B40C01-divulgacion-cientifica.md) | Contar un resultado a personas ajenas al área sin que la versión sencilla afirme más que el estudio | 4 | [Solución](../solutions/B40C01.md) · [Diagrama](../assets/diagramas/clases/B40C01.svg) |
+| [B40C02 · Hablar con la prensa](40-sacar-la-investigacion-afuera/B40C02-hablar-con-la-prensa.md) | Preparar y dar una entrevista sobre tu investigación manejando condiciones, embargo y correcciones | 4 | [Solución](../solutions/B40C02.md) · [Diagrama](../assets/diagramas/clases/B40C02.svg) |
+| [B40C03 · Informe para políticas públicas](40-sacar-la-investigacion-afuera/B40C03-informe-para-politicas-publicas.md) | Escribir un informe de dos páginas que ayude a decidir, con opciones, costos y certeza de la evidencia declarados | 4 | [Solución](../solutions/B40C03.md) · [Diagrama](../assets/diagramas/clases/B40C03.svg) |
+| [B40C04 · Patentes y transferencia](40-sacar-la-investigacion-afuera/B40C04-patentes-y-transferencia.md) | Reconocer a tiempo un resultado que podría patentarse y decidir, con la asesoría adecuada, el orden entre proteger y publicar | 4 | [Solución](../solutions/B40C04.md) · [Diagrama](../assets/diagramas/clases/B40C04.svg) |
+| [B40C05 · Investigar en la industria](40-sacar-la-investigacion-afuera/B40C05-investigar-en-la-industria.md) | Negociar y dejar por escrito confidencialidad, propiedad de resultados y derecho a publicar antes de investigar con una empresa | 4 | [Solución](../solutions/B40C05.md) · [Diagrama](../assets/diagramas/clases/B40C05.svg) |
+
+## 41 · La vida de quien investiga
+
+[Presentación del bloque](41-la-vida-de-quien-investiga/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B41C01 · Síndrome del impostor y agotamiento](41-la-vida-de-quien-investiga/B41C01-impostor-y-agotamiento.md) | Distinguir el fenómeno del impostor, el burnout y un problema de salud mental que requiere atención, y preparar un plan proporcional que incluya a quién pedir ayuda | 4 | [Solución](../solutions/B41C01.md) · [Diagrama](../assets/diagramas/clases/B41C01.svg) |
+| [B41C02 · Acoso y abuso de poder](41-la-vida-de-quien-investiga/B41C02-acoso-y-abuso-de-poder.md) | Saber qué hacer y a quién acudir ante acoso o abuso de poder en un contexto de investigación, tanto si te ocurre a ti como si lo presencias, con los resguardos que puedes pedir | 4 | [Solución](../solutions/B41C02.md) · [Diagrama](../assets/diagramas/clases/B41C02.svg) |
+| [B41C03 · Dirigir tesistas](41-la-vida-de-quien-investiga/B41C03-dirigir-tesistas.md) | Dirigir una tesis con acuerdos explícitos, retroalimentación utilizable y un traspaso gradual de las decisiones, detectando a tiempo cuándo un proyecto o una persona necesita otra cosa | 4 | [Solución](../solutions/B41C03.md) · [Diagrama](../assets/diagramas/clases/B41C03.svg) |
+| [B41C04 · Liderar un equipo de investigación](41-la-vida-de-quien-investiga/B41C04-liderar-un-equipo-de-investigacion.md) | Organizar un equipo de investigación de modo que tenga un rumbo compartido, decisiones con responsable, seguridad para señalar errores y un reparto de crédito acordado antes de que haya que disputarlo | 4 | [Solución](../solutions/B41C04.md) · [Diagrama](../assets/diagramas/clases/B41C04.svg) |
 
 <!-- pie:inicio -->
 ---
