@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 07, en orden](../../assets/diagramas/bloques/B07.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 06 · Motor de conocimiento](../06-motor-de-conocimiento/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 08 · Evaluación →](../08-evaluacion/README.md)
 
 ## De qué trata

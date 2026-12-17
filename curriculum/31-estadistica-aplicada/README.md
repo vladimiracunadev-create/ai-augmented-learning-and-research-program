@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 31, en orden](../../assets/diagramas/bloques/B31.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 30 · Nuevos paradigmas de formación e investigación](../30-nuevos-paradigmas-de-formacion-e-investigacion/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 32 · Investigación cualitativa →](../32-investigacion-cualitativa/README.md)
 
 ## De qué trata

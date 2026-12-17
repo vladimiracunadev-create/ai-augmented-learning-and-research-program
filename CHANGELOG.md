@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Changelog](assets/diagramas/paginas/changelog.svg)
+<!-- figura:fin -->
+
+
 ## 0.1.0 — Versión inicial (en construcción)
 - Bloque 42 (5 clases): construir una carrera, con los caminos posibles, postular a un cargo, mentores y redes, elegir dónde ir y el dinero de una vida de investigación.
 - Bloque 43 (5 clases): cómo se reparte el reconocimiento, con el efecto Mateo, la suerte y el azar, los premios (incluidas las reglas del Nobel, leídas en su fuente oficial), los sesgos y un plan honesto a cinco años.

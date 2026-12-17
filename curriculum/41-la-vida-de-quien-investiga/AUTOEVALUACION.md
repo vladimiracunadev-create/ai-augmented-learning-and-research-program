@@ -1,5 +1,9 @@
 # Autoevaluación · Bloque 41 · La vida de quien investiga
 
+<!-- figura:inicio -->
+![Qué clase repasar según la pregunta que falles, bloque 41](../../assets/diagramas/autoevaluaciones/B41.svg)
+<!-- figura:fin -->
+
 [← Volver al bloque](README.md) · [Índice de clases](../INDEX.md)
 
 Diez preguntas, unos 15 minutos. Contesta sin mirar las clases y abre cada respuesta solo después de decidir. Si fallas una, el enlace te dice qué repasar.

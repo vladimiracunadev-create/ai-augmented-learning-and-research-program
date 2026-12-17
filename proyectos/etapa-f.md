@@ -1,5 +1,9 @@
 # Proyecto F · Mi investigación, reproducible y defendida
 
+<!-- figura:inicio -->
+![Mapa de la página: Proyecto F · Mi investigación, reproducible y defendida](../assets/diagramas/paginas/proyectos--etapa-f.svg)
+<!-- figura:fin -->
+
 [← Anterior: Proyecto E](etapa-e.md) · [Índice](README.md) · [Siguiente: armar el portafolio →](README.md#cómo-armar-el-portafolio)
 
 **Etapa F · Proyectarse (bloques 26–30) · 40 horas orientativas, unas 7 semanas**

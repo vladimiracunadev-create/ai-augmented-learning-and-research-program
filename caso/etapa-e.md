@@ -1,5 +1,9 @@
 # Etapa E · El resultado y su forma
 
+<!-- figura:inicio -->
+![Mapa de la página: Etapa E · El resultado y su forma](../assets/diagramas/paginas/caso--etapa-e.svg)
+<!-- figura:fin -->
+
 [← Etapa D](etapa-d.md) · [Índice del caso](README.md) · [Etapa F →](etapa-f.md)
 
 Enero a julio de 2026. Ximena abre los datos, encuentra algo más pequeño de lo que quería y aprende a convertirlo en un texto que resista a alguien que no la quiere.

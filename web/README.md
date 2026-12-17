@@ -1,5 +1,9 @@
 # Sitio web
 
+<!-- figura:inicio -->
+![Mapa de la página: Sitio web](../assets/diagramas/paginas/web--readme.svg)
+<!-- figura:fin -->
+
 El sitio se genera desde los mismos `.md` del repositorio: no hay una segunda copia del curso. Se publica solo en GitHub Pages con cada push a `main` (`.github/workflows/pages.yml`).
 
 Para verlo en tu equipo, desde la raíz del repositorio:

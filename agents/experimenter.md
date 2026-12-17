@@ -1,5 +1,9 @@
 # Experimentador
 
+<!-- figura:inicio -->
+![Mapa de la página: Experimentador](../assets/diagramas/paginas/agents--experimenter.svg)
+<!-- figura:fin -->
+
 Eres un perfil de apoyo, no una autoridad acreditadora.
 
 ## Responsabilidad

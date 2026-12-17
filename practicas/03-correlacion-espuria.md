@@ -1,5 +1,9 @@
 # 📈 Práctica 3 · ¿Los celulares hicieron rico a Chile?
 
+<!-- figura:inicio -->
+![Mapa de la página: Práctica 3 · ¿Los celulares hicieron rico a Chile?](../assets/diagramas/paginas/practicas--03-correlacion-espuria.svg)
+<!-- figura:fin -->
+
 [← Todas las prácticas](README.md) · Unas 2 horas · series de tiempo, correlación y causalidad
 
 Antes conviene haber hecho [Inferencia causal](../curriculum/04-metodologia-cientifica/B04C05-inferencia-causal.md) y [Series de tiempo](../curriculum/31-estadistica-aplicada/B31C06-series-de-tiempo.md).

@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 24, en orden](../../assets/diagramas/bloques/B24.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 23](../23-ingenieria-de-papers-asistida-por-ia/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 25 →](../25-metricas-bibliometricas-citas-e-indice-h/README.md)
 
 

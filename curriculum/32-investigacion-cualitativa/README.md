@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 32, en orden](../../assets/diagramas/bloques/B32.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 31 · Estadística aplicada](../31-estadistica-aplicada/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 33 · Escribir en la academia →](../33-escribir-en-la-academia/README.md)
 
 ## De qué trata

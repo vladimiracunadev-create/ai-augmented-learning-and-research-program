@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 26, en orden](../../assets/diagramas/bloques/B26.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 25](../25-metricas-bibliometricas-citas-e-indice-h/) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 27 →](../27-laboratorio-autonomo-de-produccion-cientifica/README.md)
 
 

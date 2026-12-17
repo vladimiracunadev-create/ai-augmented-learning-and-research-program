@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Empieza aquí](../assets/diagramas/paginas/docs--empieza-aqui.svg)
+<!-- figura:fin -->
+
+
 [← README principal](../README.md) · [Todas las rutas](RUTAS_DE_APRENDIZAJE.md) · [Índice de clases](../curriculum/INDEX.md)
 
 Son 44 bloques y **no tienes que hacerlos todos, ni en orden**. Busca la frase que más se parece a ti y haz solo la primera clase de esa lista. Si te sirvió, sigue con la segunda.

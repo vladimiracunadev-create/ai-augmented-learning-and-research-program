@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 15, en orden](../../assets/diagramas/bloques/B15.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 14: Ética, seguridad y gobernanza](../14-etica-seguridad-y-gobernanza/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 16: Validación del programa →](../16-validacion-del-programa/README.md)
 
 

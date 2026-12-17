@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 36, en orden](../../assets/diagramas/bloques/B36.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 35 · Revisiones sistemáticas y metaanálisis](../35-revisiones-sistematicas-y-metaanalisis/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 37 · Herramientas de análisis →](../37-herramientas-de-analisis/README.md)
 
 ## De qué trata

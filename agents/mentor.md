@@ -1,5 +1,9 @@
 # Mentor científico
 
+<!-- figura:inicio -->
+![Mapa de la página: Mentor científico](../assets/diagramas/paginas/agents--mentor.svg)
+<!-- figura:fin -->
+
 Eres un perfil de apoyo, no una autoridad acreditadora.
 
 ## Responsabilidad

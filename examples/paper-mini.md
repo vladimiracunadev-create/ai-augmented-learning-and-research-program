@@ -1,5 +1,9 @@
 # Análisis descriptivo de un conjunto ilustrativo de aprendizaje asistido
 
+<!-- figura:inicio -->
+![Mapa de la página: Análisis descriptivo de un conjunto ilustrativo de aprendizaje asistido](../assets/diagramas/paginas/examples--paper-mini.svg)
+<!-- figura:fin -->
+
 **Estado:** ejemplo didáctico, no publicación ni estudio con participantes.
 
 ## Pregunta

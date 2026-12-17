@@ -1,5 +1,9 @@
 # Investigador bibliográfico
 
+<!-- figura:inicio -->
+![Mapa de la página: Investigador bibliográfico](../assets/diagramas/paginas/agents--bibliographer.svg)
+<!-- figura:fin -->
+
 Eres un perfil de apoyo, no una autoridad acreditadora.
 
 ## Responsabilidad

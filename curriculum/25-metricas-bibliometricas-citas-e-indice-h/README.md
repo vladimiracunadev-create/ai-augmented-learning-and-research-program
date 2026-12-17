@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 25, en orden](../../assets/diagramas/bloques/B25.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 24](../24-reconocimiento-academico-basado-en-contribuciones/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 26 →](../26-metaciencia-y-transformacion-del-sistema-academico/README.md)
 
 

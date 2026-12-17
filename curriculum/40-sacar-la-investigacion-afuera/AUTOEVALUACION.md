@@ -1,5 +1,9 @@
 # Autoevaluación · Bloque 40 · Sacar la investigación afuera
 
+<!-- figura:inicio -->
+![Qué clase repasar según la pregunta que falles, bloque 40](../../assets/diagramas/autoevaluaciones/B40.svg)
+<!-- figura:fin -->
+
 [← Volver al bloque](README.md) · [Índice de clases](../INDEX.md)
 
 Diez preguntas, unos 15 minutos. Contesta sin mirar las clases y abre cada respuesta solo después de decidir. Si fallas una, el enlace te dice qué repasar.

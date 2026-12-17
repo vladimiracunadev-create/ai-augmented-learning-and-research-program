@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Avisos de terceros](assets/diagramas/paginas/third_party_notices.svg)
+<!-- figura:fin -->
+
+
 [← README principal](README.md) · [Contenido](LICENSE-CONTENT.md) · [Datos](DATA_LICENSES.md) · [Auditoría](LICENSING_AUDIT.md)
 
 Inventario a **16 de diciembre de 2026**.

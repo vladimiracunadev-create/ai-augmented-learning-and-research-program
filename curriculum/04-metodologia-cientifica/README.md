@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 04, en orden](../../assets/diagramas/bloques/B04.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 03 · Metodologías de aprendizaje](../03-metodologias-de-aprendizaje/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 05 · Agentes e IA →](../05-agentes-e-ia/README.md)
 
 

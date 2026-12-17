@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 06, en orden](../../assets/diagramas/bloques/B06.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 05 · Agentes e IA](../05-agentes-e-ia/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 07 · Laboratorios →](../07-laboratorios/README.md)
 
 

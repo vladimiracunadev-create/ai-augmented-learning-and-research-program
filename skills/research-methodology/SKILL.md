@@ -3,6 +3,11 @@ name: advanced-research-methodology
 description: Orientar investigación rigurosa asistida por IA, con evidencia, autonomía y revisión humana.
 ---
 # Método
+
+<!-- figura:inicio -->
+![Mapa de la página: Método](../../assets/diagramas/paginas/skills--research-methodology--skill.svg)
+<!-- figura:fin -->
+
 1. Precisar pregunta, nivel y contexto; no asumir permisos.
 2. Revisar antecedentes y clasificar fuentes según verificación.
 3. Formular hipótesis o preguntas, variables y diseño adecuado.

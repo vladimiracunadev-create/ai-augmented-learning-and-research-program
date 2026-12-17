@@ -1,5 +1,9 @@
 # ✍️ Consentimiento informado
 
+<!-- figura:inicio -->
+![Mapa de la página: Consentimiento informado](../../assets/diagramas/paginas/templates--para-llenar--02-consentimiento-informado.svg)
+<!-- figura:fin -->
+
 [⬇️ Descargar en Word](02-consentimiento-informado.docx) · [← Todas las plantillas](README.md) · Antes de usarla, lee [Comités de ética](../../curriculum/34-investigar-con-personas-en-chile/B34C01-comites-de-etica.md) y [Protección de datos personales en Chile](../../curriculum/34-investigar-con-personas-en-chile/B34C02-proteccion-de-datos-personales-en-chile.md)
 
 > [!WARNING]

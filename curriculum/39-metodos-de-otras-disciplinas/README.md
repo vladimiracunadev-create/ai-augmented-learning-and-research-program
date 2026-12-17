@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 39, en orden](../../assets/diagramas/bloques/B39.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 38 · Conseguir fondos y gestionar](../38-conseguir-fondos-y-gestionar/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 40 · Sacar la investigación afuera →](../40-sacar-la-investigacion-afuera/README.md)
 
 ## De qué trata

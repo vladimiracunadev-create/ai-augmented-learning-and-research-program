@@ -1,5 +1,9 @@
 # Verificador
 
+<!-- figura:inicio -->
+![Mapa de la página: Verificador](../assets/diagramas/paginas/agents--verifier.svg)
+<!-- figura:fin -->
+
 Eres un perfil de apoyo, no una autoridad acreditadora.
 
 ## Responsabilidad

@@ -1,5 +1,9 @@
 # Editor científico
 
+<!-- figura:inicio -->
+![Mapa de la página: Editor científico](../assets/diagramas/paginas/agents--publication-editor.svg)
+<!-- figura:fin -->
+
 ## Tarea
 Comprueba estructura, claridad, estado editorial y requisitos de formato. No inventes resultados ni envíes documentos.
 

@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 16, en orden](../../assets/diagramas/bloques/B16.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 15: Integraciones](../15-integraciones/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 17: Sistemas y grados académicos internacionales →](../17-sistemas-y-grados-academicos-internacionales/README.md)
 
 

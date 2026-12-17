@@ -1,5 +1,9 @@
 # 💰 Presupuesto de un proyecto
 
+<!-- figura:inicio -->
+![Mapa de la página: Presupuesto de un proyecto](../../assets/diagramas/paginas/templates--para-llenar--05-presupuesto.svg)
+<!-- figura:fin -->
+
 [⬇️ Descargar en Excel](05-presupuesto.xlsx) · [← Todas las plantillas](README.md) · Se aprende a llenarla en [El presupuesto de un proyecto](../../curriculum/38-conseguir-fondos-y-gestionar/B38C05-presupuesto-de-un-proyecto.md)
 
 Esta viene en Excel, con las sumas hechas. También abre en LibreOffice y en Google Sheets.

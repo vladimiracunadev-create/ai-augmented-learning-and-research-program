@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Historial de licencias](../assets/diagramas/paginas/docs--licensing_history.svg)
+<!-- figura:fin -->
+
+
 [← README principal](../README.md) · [Licencia del contenido](../LICENSE-CONTENT.md) · [Auditoría](../LICENSING_AUDIT.md)
 
 | Fecha | Revisión | Situación |

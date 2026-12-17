@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 23, en orden](../../assets/diagramas/bloques/B23.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 22](../22-identidad-reputacion-y-trayectoria-cientifica/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 24 →](../24-reconocimiento-academico-basado-en-contribuciones/README.md)
 
 

@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 34, en orden](../../assets/diagramas/bloques/B34.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 33 · Escribir en la academia](../33-escribir-en-la-academia/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md)
 
 > [!WARNING]

@@ -1,5 +1,9 @@
 # Etapa C · El estudio antes del estudio
 
+<!-- figura:inicio -->
+![Mapa de la página: Etapa C · El estudio antes del estudio](../assets/diagramas/paginas/caso--etapa-c.svg)
+<!-- figura:fin -->
+
 [← Etapa B](etapa-b.md) · [Índice del caso](README.md) · [Etapa D →](etapa-d.md)
 
 Mayo a julio de 2025. Casi todo lo que decide si una investigación vale algo ocurre antes del primer dato. Esta etapa termina con un plan fechado que Ximena ya no podrá acomodar a lo que le gustaría encontrar.

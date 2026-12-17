@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 27, en orden](../../assets/diagramas/bloques/B27.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 26](../26-metaciencia-y-transformacion-del-sistema-academico/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 28 →](../28-agentes-de-investigacion-revision-y-publicacion/README.md)
 
 

@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 41, en orden](../../assets/diagramas/bloques/B41.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 40 · Sacar la investigación afuera](../40-sacar-la-investigacion-afuera/README.md) · [Bloque 42 · Construir una carrera →](../42-construir-una-carrera/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md)
 
 ## De qué trata

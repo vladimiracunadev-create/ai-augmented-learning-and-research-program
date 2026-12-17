@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Código de conducta](assets/diagramas/paginas/code_of_conduct.svg)
+<!-- figura:fin -->
+
+
 Este es un espacio para aprender, y aprender implica mostrar trabajo incompleto y equivocarse en público.
 
 ## Se espera

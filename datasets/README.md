@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Datos de ejemplo](../assets/diagramas/paginas/datasets--readme.svg)
+<!-- figura:fin -->
+
+
 Los nueve registros son completamente sintéticos. No proceden de participantes ni representan un estudio. `mode` identifica el tipo de práctica; `hours` son horas de práctica ficticias, **no tiempo observado hasta alcanzar un criterio**, por lo que no permiten estimar ahorro real. `pre`, `assisted`, `autonomous` y `retention30` son puntuaciones 0–100; para sin IA, assisted es idéntico a autonomous. Las comparaciones de puntajes requieren dificultades equivalentes. Los campos no contienen datos personales.
 
 ## Corpus curricular

@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 19, en orden](../../assets/diagramas/bloques/B19.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 18](../18-doctorados-superiores-y-formacion-posdoctoral/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 20 →](../20-tipologia-de-articulos-tesis-y-publicaciones/README.md)
 
 

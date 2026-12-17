@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Licencias de datos](assets/diagramas/paginas/data_licenses.svg)
+<!-- figura:fin -->
+
+
 [← README principal](README.md) · [Contenido](LICENSE-CONTENT.md) · [Terceros](THIRD_PARTY_NOTICES.md) · [Auditoría](LICENSING_AUDIT.md)
 
 Inventario a **16 de diciembre de 2026**.

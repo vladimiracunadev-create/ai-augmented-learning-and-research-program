@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 13, en orden](../../assets/diagramas/bloques/B13.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 12: Investigación interdisciplinaria](../12-investigacion-interdisciplinaria/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 14: Ética, seguridad y gobernanza →](../14-etica-seguridad-y-gobernanza/README.md)
 
 

@@ -1,5 +1,9 @@
 # 🧪 Prácticas con datos reales de Chile
 
+<!-- figura:inicio -->
+![Mapa de la página: Prácticas con datos reales de Chile](../assets/diagramas/paginas/practicas--readme.svg)
+<!-- figura:fin -->
+
 [← README principal](../README.md) · [Empieza aquí](../docs/EMPIEZA-AQUI.md) · [Índice de clases](../curriculum/INDEX.md)
 
 En las clases se practica sobre todo con datos inventados, porque así se ve una idea a la vez. Estas tres prácticas usan **datos públicos de verdad**, con sus trampas incluidas. Cada una parte con una pregunta que parece fácil.

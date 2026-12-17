@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 03, en orden](../../assets/diagramas/bloques/B03.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 02 — Marco de competencias](../02-marco-de-competencias/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 04 — Metodología científica →](../04-metodologia-cientifica/README.md)
 
 

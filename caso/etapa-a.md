@@ -1,5 +1,9 @@
 # Etapa A · La duda
 
+<!-- figura:inicio -->
+![Mapa de la página: Etapa A · La duda](../assets/diagramas/paginas/caso--etapa-a.svg)
+<!-- figura:fin -->
+
 ← Anterior · [Índice del caso](README.md) · [Etapa B →](etapa-b.md)
 
 Noviembre de 2024 a febrero de 2025. Ximena Araya tiene 38 años, lleva doce enseñando química en un liceo público de la Región del Maule y no ha investigado nada desde su tesis de pregrado. Todavía no tiene un proyecto: tiene una molestia.

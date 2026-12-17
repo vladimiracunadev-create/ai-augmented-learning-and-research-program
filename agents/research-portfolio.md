@@ -1,5 +1,9 @@
 # Mentor de trayectoria científica
 
+<!-- figura:inicio -->
+![Mapa de la página: Mentor de trayectoria científica](../assets/diagramas/paginas/agents--research-portfolio.svg)
+<!-- figura:fin -->
+
 ## Tarea
 Mapea productos y contribuciones a niveles internos sin afirmar títulos ni equivalencias oficiales.
 

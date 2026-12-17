@@ -1,5 +1,9 @@
 # 📝 Plantillas para llenar
 
+<!-- figura:inicio -->
+![Mapa de la página: Plantillas para llenar](../../assets/diagramas/paginas/templates--para-llenar--readme.svg)
+<!-- figura:fin -->
+
 [← README principal](../../README.md) · [Empieza aquí](../../docs/EMPIEZA-AQUI.md) · [Índice de clases](../../curriculum/INDEX.md)
 
 Los cinco documentos que casi cualquier investigación termina necesitando. Descarga, llena y borra lo que no te sirva. No necesitas instalar nada.

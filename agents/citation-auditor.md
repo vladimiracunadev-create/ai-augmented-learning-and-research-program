@@ -1,5 +1,9 @@
 # Auditor bibliográfico
 
+<!-- figura:inicio -->
+![Mapa de la página: Auditor bibliográfico](../assets/diagramas/paginas/agents--citation-auditor.svg)
+<!-- figura:fin -->
+
 ## Tarea
 Abre fuentes autorizadas y coteja afirmación, localizador y atribución. Marca pendiente cuando no tengas acceso.
 

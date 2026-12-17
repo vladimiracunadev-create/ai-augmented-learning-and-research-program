@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 09, en orden](../../assets/diagramas/bloques/B09.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 08 · Evaluación](../08-evaluacion/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 10 · Trayectorias avanzadas →](../10-trayectorias-avanzadas/README.md)
 
 ## De qué trata

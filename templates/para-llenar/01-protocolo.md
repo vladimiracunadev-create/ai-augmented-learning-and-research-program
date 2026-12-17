@@ -1,5 +1,9 @@
 # 🧭 Protocolo de investigación
 
+<!-- figura:inicio -->
+![Mapa de la página: Protocolo de investigación](../../assets/diagramas/paginas/templates--para-llenar--01-protocolo.svg)
+<!-- figura:fin -->
+
 [⬇️ Descargar en Word](01-protocolo.docx) · [← Todas las plantillas](README.md) · Se aprende a llenarla en [Protocolos y registered reports](../../curriculum/20-tipologia-de-articulos-tesis-y-publicaciones/B20C06-protocolos-y-registered-reports.md)
 
 ---

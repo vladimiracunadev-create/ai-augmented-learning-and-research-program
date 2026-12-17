@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 37, en orden](../../assets/diagramas/bloques/B37.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 36 · Construir y validar instrumentos](../36-construir-y-validar-instrumentos/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 38 · Conseguir fondos y gestionar →](../38-conseguir-fondos-y-gestionar/README.md)
 
 ## De qué trata

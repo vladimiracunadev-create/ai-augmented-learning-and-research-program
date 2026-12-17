@@ -1,5 +1,9 @@
 # Etapa B · La pregunta
 
+<!-- figura:inicio -->
+![Mapa de la página: Etapa B · La pregunta](../assets/diagramas/paginas/caso--etapa-b.svg)
+<!-- figura:fin -->
+
 [← Etapa A](etapa-a.md) · [Índice del caso](README.md) · [Etapa C →](etapa-c.md)
 
 Marzo a mayo de 2025. La molestia se convierte en una pregunta que se puede contestar mal, que es la única clase de pregunta que también se puede contestar bien. En esta etapa todavía no toca a ningún estudiante.

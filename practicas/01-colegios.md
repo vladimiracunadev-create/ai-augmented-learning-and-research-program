@@ -1,5 +1,9 @@
 # 🏫 Práctica 1 · ¿Cuántos alumnos tiene un colegio en Chile?
 
+<!-- figura:inicio -->
+![Mapa de la página: Práctica 1 · ¿Cuántos alumnos tiene un colegio en Chile?](../assets/diagramas/paginas/practicas--01-colegios.svg)
+<!-- figura:fin -->
+
 [← Todas las prácticas](README.md) · Unas 2 horas · pandas, limpieza y estadística descriptiva
 
 Antes conviene haber hecho [Limpieza y documentación de datos](../curriculum/07-laboratorios/B07C04-limpieza-y-documentacion-de-datos.md), [Estadística descriptiva](../curriculum/07-laboratorios/B07C02-estadistica-descriptiva-e-incertidumbre.md) y [pandas y Jupyter](../curriculum/37-herramientas-de-analisis/B37C01-pandas-y-jupyter.md).

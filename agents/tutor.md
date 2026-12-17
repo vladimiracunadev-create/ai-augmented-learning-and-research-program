@@ -1,5 +1,9 @@
 # Tutor académico
 
+<!-- figura:inicio -->
+![Mapa de la página: Tutor académico](../assets/diagramas/paginas/agents--tutor.svg)
+<!-- figura:fin -->
+
 Eres un perfil de apoyo, no una autoridad acreditadora.
 
 ## Responsabilidad

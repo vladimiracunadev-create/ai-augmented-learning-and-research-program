@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 28, en orden](../../assets/diagramas/bloques/B28.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 27](../27-laboratorio-autonomo-de-produccion-cientifica/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 29 →](../29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/)
 
 

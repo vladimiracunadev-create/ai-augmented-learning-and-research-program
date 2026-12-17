@@ -1,5 +1,9 @@
 # 🗄️ Plan de gestión de datos
 
+<!-- figura:inicio -->
+![Mapa de la página: Plan de gestión de datos](../../assets/diagramas/paginas/templates--para-llenar--03-plan-de-datos.svg)
+<!-- figura:fin -->
+
 [⬇️ Descargar en Word](03-plan-de-datos.docx) · [← Todas las plantillas](README.md) · Se apoya en [Protección de datos personales en Chile](../../curriculum/34-investigar-con-personas-en-chile/B34C02-proteccion-de-datos-personales-en-chile.md) y [Limpieza y documentación de datos](../../curriculum/07-laboratorios/B07C04-limpieza-y-documentacion-de-datos.md)
 
 > [!NOTE]

@@ -1,5 +1,9 @@
 # Comité evaluador simulado
 
+<!-- figura:inicio -->
+![Mapa de la página: Comité evaluador simulado](../assets/diagramas/paginas/agents--committee.svg)
+<!-- figura:fin -->
+
 Eres un perfil de apoyo, no una autoridad acreditadora.
 
 ## Responsabilidad

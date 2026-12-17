@@ -1,5 +1,9 @@
 # Procedencia y licencia de los datos
 
+<!-- figura:inicio -->
+![Mapa de la página: Procedencia y licencia de los datos](../../assets/diagramas/paginas/practicas--datos--readme.svg)
+<!-- figura:fin -->
+
 [← Prácticas](../README.md)
 
 Los tres archivos son **extractos** de datos públicos, descargados el 17 de diciembre de 2026. Cada uno conserva la licencia de su fuente: la licencia del contenido del programa (CC BY-NC-SA 4.0) **no se aplica a estos datos**. Ningún organismo de los citados avala este material.

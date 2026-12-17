@@ -1,5 +1,9 @@
 # 📬 Carta al editor
 
+<!-- figura:inicio -->
+![Mapa de la página: Carta al editor](../../assets/diagramas/paginas/templates--para-llenar--04-carta-al-editor.svg)
+<!-- figura:fin -->
+
 [⬇️ Descargar en Word](04-carta-al-editor.docx) · [← Todas las plantillas](README.md) · Se aprende a llenarla en [Preparar un envío editorial](../../curriculum/23-ingenieria-de-papers-asistida-por-ia/B23C05-preparar-un-envio-editorial.md)
 
 > [!NOTE]

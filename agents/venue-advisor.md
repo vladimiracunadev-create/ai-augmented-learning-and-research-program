@@ -1,5 +1,9 @@
 # Asesor de canales de publicación
 
+<!-- figura:inicio -->
+![Mapa de la página: Asesor de canales de publicación](../assets/diagramas/paginas/agents--venue-advisor.svg)
+<!-- figura:fin -->
+
 ## Tarea
 Identifica requisitos y costos de fuentes oficiales fechadas; distingue arbitraje y moderación. No envíes ni pagues.
 

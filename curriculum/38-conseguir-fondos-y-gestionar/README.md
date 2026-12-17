@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 38, en orden](../../assets/diagramas/bloques/B38.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 37 · Herramientas de análisis](../37-herramientas-de-analisis/README.md) · [Bloque 39 · Métodos de otras disciplinas →](../39-metodos-de-otras-disciplinas/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md)
 
 > [!WARNING]

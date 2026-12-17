@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 05, en orden](../../assets/diagramas/bloques/B05.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 04 · Metodología científica](../04-metodologia-cientifica/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 06 · Motor de conocimiento →](../06-motor-de-conocimiento/README.md)
 
 

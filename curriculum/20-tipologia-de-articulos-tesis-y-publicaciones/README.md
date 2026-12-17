@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 20, en orden](../../assets/diagramas/bloques/B20.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 19](../19-investigacion-cientifica-independiente/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 21 →](../21-ecosistema-mundial-de-publicacion-cientifica/README.md)
 
 

@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 01, en orden](../../assets/diagramas/bloques/B01.svg)
+<!-- figura:fin -->
+
+
 [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 02 — Marco de competencias →](../02-marco-de-competencias/README.md)
 
 

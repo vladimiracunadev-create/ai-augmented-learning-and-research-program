@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 08, en orden](../../assets/diagramas/bloques/B08.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 07 · Laboratorios](../07-laboratorios/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 09 · Independencia cognitiva →](../09-independencia-cognitiva/README.md)
 
 ## De qué trata

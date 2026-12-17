@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 44, en orden](../../assets/diagramas/bloques/B44.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 43 · Cómo se reparte el reconocimiento](../43-como-se-reparte-el-reconocimiento/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md)
 
 ## De qué trata

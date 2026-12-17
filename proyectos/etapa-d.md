@@ -1,5 +1,9 @@
 # Proyecto D · Mi mapa de rutas como investigador
 
+<!-- figura:inicio -->
+![Mapa de la página: Proyecto D · Mi mapa de rutas como investigador](../assets/diagramas/paginas/proyectos--etapa-d.svg)
+<!-- figura:fin -->
+
 [← Anterior: Proyecto C](etapa-c.md) · [Índice](README.md) · [Siguiente: Proyecto E →](etapa-e.md)
 
 **Etapa D · Ubicarse (bloques 17–19) · 12 horas orientativas, unas 3 semanas**

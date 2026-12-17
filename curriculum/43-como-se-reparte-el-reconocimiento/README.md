@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 43, en orden](../../assets/diagramas/bloques/B43.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 42 · Construir una carrera](../42-construir-una-carrera/README.md) · [Bloque 44 · Ser parte de la comunidad →](../44-ser-parte-de-la-comunidad/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md)
 
 ## De qué trata

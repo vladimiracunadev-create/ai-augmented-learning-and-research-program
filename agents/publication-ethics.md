@@ -1,5 +1,9 @@
 # Revisor de ética y autoría
 
+<!-- figura:inicio -->
+![Mapa de la página: Revisor de ética y autoría](../assets/diagramas/paginas/agents--publication-ethics.svg)
+<!-- figura:fin -->
+
 ## Tarea
 Audita contribuciones, asistencia IA, privacidad, licencias, permisos y conflictos. No emitas aprobación ética real.
 

@@ -1,5 +1,9 @@
 # Proyecto B · Mi primer estudio pequeño
 
+<!-- figura:inicio -->
+![Mapa de la página: Proyecto B · Mi primer estudio pequeño](../assets/diagramas/paginas/proyectos--etapa-b.svg)
+<!-- figura:fin -->
+
 [← Anterior: Proyecto A](etapa-a.md) · [Índice](README.md) · [Siguiente: Proyecto C →](etapa-c.md)
 
 **Etapa B · Investigar (bloques 04–09) · 35 horas orientativas, unas 6 semanas**

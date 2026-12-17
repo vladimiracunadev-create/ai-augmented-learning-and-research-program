@@ -1,5 +1,9 @@
 # Etapa F · El envío y lo que sigue
 
+<!-- figura:inicio -->
+![Mapa de la página: Etapa F · El envío y lo que sigue](../assets/diagramas/paginas/caso--etapa-f.svg)
+<!-- figura:fin -->
+
 [← Etapa E](etapa-e.md) · [Índice del caso](README.md) · Siguiente →
 
 Agosto a diciembre de 2026. Falta convertir una ponencia defendida en un artículo enviado, sin hacerle trampa al resultado en el último tramo. Y falta decidir qué viene después.

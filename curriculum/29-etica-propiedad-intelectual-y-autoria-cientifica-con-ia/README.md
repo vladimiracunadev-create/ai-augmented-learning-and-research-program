@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 29, en orden](../../assets/diagramas/bloques/B29.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 28](../28-agentes-de-investigacion-revision-y-publicacion/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 30 →](../30-nuevos-paradigmas-de-formacion-e-investigacion/README.md)
 
 

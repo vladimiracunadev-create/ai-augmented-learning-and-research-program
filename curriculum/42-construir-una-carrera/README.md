@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 42, en orden](../../assets/diagramas/bloques/B42.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 41 · La vida de quien investiga](../41-la-vida-de-quien-investiga/README.md) · [Bloque 43 · Cómo se reparte el reconocimiento →](../43-como-se-reparte-el-reconocimiento/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md)
 
 ## De qué trata

@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 22, en orden](../../assets/diagramas/bloques/B22.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 21](../21-ecosistema-mundial-de-publicacion-cientifica/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 23 →](../23-ingenieria-de-papers-asistida-por-ia/README.md)
 
 

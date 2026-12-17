@@ -1,5 +1,9 @@
 # Etapa D · El semestre
 
+<!-- figura:inicio -->
+![Mapa de la página: Etapa D · El semestre](../assets/diagramas/paginas/caso--etapa-d.svg)
+<!-- figura:fin -->
+
 [← Etapa C](etapa-c.md) · [Índice del caso](README.md) · [Etapa E →](etapa-e.md)
 
 Agosto de 2025 a enero de 2026. El estudio ocurre de verdad, con todo lo que eso trae: datos que se pierden, gente que falta y la pregunta de qué quiere hacer Ximena con su vida mientras tanto.

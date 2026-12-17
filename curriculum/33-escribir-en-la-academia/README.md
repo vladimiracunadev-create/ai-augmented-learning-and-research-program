@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 33, en orden](../../assets/diagramas/bloques/B33.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 32 · Investigación cualitativa](../32-investigacion-cualitativa/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 34 · Investigar con personas en Chile →](../34-investigar-con-personas-en-chile/README.md)
 
 ## De qué trata

@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 40, en orden](../../assets/diagramas/bloques/B40.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 39 · Métodos de otras disciplinas](../39-metodos-de-otras-disciplinas/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 41 · La vida de quien investiga →](../41-la-vida-de-quien-investiga/README.md)
 
 ## De qué trata

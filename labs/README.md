@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Laboratorio computacional](../assets/diagramas/paginas/labs--readme.svg)
+<!-- figura:fin -->
+
+
 1. Ejecuta `python labs/learning_experiment.py`.
 2. Comprueba una fila del CSV a mano, y luego el promedio de su grupo.
 3. Duplica el CSV en `work/`, altera valores de retención y documenta qué cambia.

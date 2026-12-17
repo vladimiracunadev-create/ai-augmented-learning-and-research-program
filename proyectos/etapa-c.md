@@ -1,5 +1,9 @@
 # Proyecto C · Un manuscrito que resiste una auditoría
 
+<!-- figura:inicio -->
+![Mapa de la página: Proyecto C · Un manuscrito que resiste una auditoría](../assets/diagramas/paginas/proyectos--etapa-c.svg)
+<!-- figura:fin -->
+
 [← Anterior: Proyecto B](etapa-b.md) · [Índice](README.md) · [Siguiente: Proyecto D →](etapa-d.md)
 
 **Etapa C · Integrar (bloques 10–16) · 30 horas orientativas, unas 5 semanas**

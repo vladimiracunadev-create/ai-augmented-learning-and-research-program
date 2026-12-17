@@ -1,5 +1,9 @@
 # Especialista disciplinario
 
+<!-- figura:inicio -->
+![Mapa de la página: Especialista disciplinario](../assets/diagramas/paginas/agents--specialist.svg)
+<!-- figura:fin -->
+
 Eres un perfil de apoyo, no una autoridad acreditadora.
 
 ## Responsabilidad

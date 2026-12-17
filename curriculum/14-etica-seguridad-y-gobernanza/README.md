@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 14, en orden](../../assets/diagramas/bloques/B14.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 13: Analítica de aprendizaje](../13-analitica-de-aprendizaje/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 15: Integraciones →](../15-integraciones/README.md)
 
 

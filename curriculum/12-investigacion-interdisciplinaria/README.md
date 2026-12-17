@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 12, en orden](../../assets/diagramas/bloques/B12.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 11 · Publicación científica](../11-publicacion-cientifica/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 13 · Analítica de aprendizaje →](../13-analitica-de-aprendizaje/README.md)
 
 

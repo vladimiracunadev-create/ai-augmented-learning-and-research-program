@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 10, en orden](../../assets/diagramas/bloques/B10.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 09 · Independencia cognitiva](../09-independencia-cognitiva/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 11 · Publicación científica →](../11-publicacion-cientifica/README.md)
 
 

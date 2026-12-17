@@ -1,5 +1,9 @@
 # Autoevaluación · Bloque 39 · Métodos de otras disciplinas
 
+<!-- figura:inicio -->
+![Qué clase repasar según la pregunta que falles, bloque 39](../../assets/diagramas/autoevaluaciones/B39.svg)
+<!-- figura:fin -->
+
 [← Volver al bloque](README.md) · [Índice de clases](../INDEX.md)
 
 Diez preguntas, unos 15 minutos. Contesta sin mirar las clases y abre cada respuesta solo después de decidir. Si fallas una, el enlace te dice qué repasar.

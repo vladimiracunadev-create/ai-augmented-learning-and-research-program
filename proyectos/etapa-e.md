@@ -1,5 +1,9 @@
 # Proyecto E · Un paquete de envío, listo y sin enviar
 
+<!-- figura:inicio -->
+![Mapa de la página: Proyecto E · Un paquete de envío, listo y sin enviar](../assets/diagramas/paginas/proyectos--etapa-e.svg)
+<!-- figura:fin -->
+
 [← Anterior: Proyecto D](etapa-d.md) · [Índice](README.md) · [Siguiente: Proyecto F →](etapa-f.md)
 
 **Etapa E · Publicar (bloques 20–25) · 30 horas orientativas, unas 5 semanas**

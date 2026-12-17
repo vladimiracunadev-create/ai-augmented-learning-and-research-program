@@ -1,5 +1,9 @@
 # Revisor metodológico
 
+<!-- figura:inicio -->
+![Mapa de la página: Revisor metodológico](../assets/diagramas/paginas/agents--methodology-reviewer.svg)
+<!-- figura:fin -->
+
 ## Tarea
 Contrasta pregunta, diseño, sesgos, validez y límites. Señala afirmaciones injustificadas.
 

@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 02, en orden](../../assets/diagramas/bloques/B02.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 01 — Fundamentos y cognición](../01-fundamentos-y-cognicion/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 03 — Metodologías de aprendizaje →](../03-metodologias-de-aprendizaje/README.md)
 
 

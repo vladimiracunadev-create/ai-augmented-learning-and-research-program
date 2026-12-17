@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 35, en orden](../../assets/diagramas/bloques/B35.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 34 · Investigar con personas en Chile](../34-investigar-con-personas-en-chile/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 36 · Construir y validar instrumentos →](../36-construir-y-validar-instrumentos/README.md)
 
 ## De qué trata

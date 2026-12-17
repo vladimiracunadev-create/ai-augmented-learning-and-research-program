@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Integración no destructiva](../assets/diagramas/paginas/integrations--readme.svg)
+<!-- figura:fin -->
+
+
 El programa puede complementar otros itinerarios; no clones sus 209 clases en cada repositorio. Conserva la estructura, contenidos, convenciones, licencias, historial, identificadores y dependencias del repositorio destino.
 
 1. Trabaja en una rama y registra el estado de tests inicial.

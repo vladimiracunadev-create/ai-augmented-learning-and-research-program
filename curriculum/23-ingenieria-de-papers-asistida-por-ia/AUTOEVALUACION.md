@@ -1,5 +1,9 @@
 # Autoevaluación · Bloque 23 · Ingeniería de papers asistida por IA
 
+<!-- figura:inicio -->
+![Qué clase repasar según la pregunta que falles, bloque 23](../../assets/diagramas/autoevaluaciones/B23.svg)
+<!-- figura:fin -->
+
 [← Volver al bloque](README.md) · [Índice de clases](../INDEX.md)
 
 Diez preguntas, unos 15 minutos. Contesta sin mirar las clases y abre cada respuesta solo después de decidir. Si fallas una, el enlace te dice qué repasar.

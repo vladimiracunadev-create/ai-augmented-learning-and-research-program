@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 11, en orden](../../assets/diagramas/bloques/B11.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 10 · Trayectorias avanzadas](../10-trayectorias-avanzadas/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 12 · Investigación interdisciplinaria →](../12-investigacion-interdisciplinaria/README.md)
 
 

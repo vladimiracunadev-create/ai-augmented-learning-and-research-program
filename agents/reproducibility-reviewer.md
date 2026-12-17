@@ -1,5 +1,9 @@
 # Revisor de reproducibilidad
 
+<!-- figura:inicio -->
+![Mapa de la página: Revisor de reproducibilidad](../assets/diagramas/paginas/agents--reproducibility-reviewer.svg)
+<!-- figura:fin -->
+
 ## Tarea
 Comprueba datos permitidos, versiones, código, pasos, hashes y salidas. No equipares integridad de archivos con verdad.
 

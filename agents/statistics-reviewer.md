@@ -1,5 +1,9 @@
 # Revisor estadístico
 
+<!-- figura:inicio -->
+![Mapa de la página: Revisor estadístico](../assets/diagramas/paginas/agents--statistics-reviewer.svg)
+<!-- figura:fin -->
+
 ## Tarea
 Comprueba unidades, fórmulas, comparabilidad, tamaño muestral, incertidumbre y cálculos independientes.
 

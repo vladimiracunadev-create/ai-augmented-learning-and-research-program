@@ -1,5 +1,9 @@
 # Proyecto A · Mi sistema de estudio, puesto a prueba
 
+<!-- figura:inicio -->
+![Mapa de la página: Proyecto A · Mi sistema de estudio, puesto a prueba](../assets/diagramas/paginas/proyectos--etapa-a.svg)
+<!-- figura:fin -->
+
 [← Anterior: índice de proyectos](README.md) · [Índice](README.md) · [Siguiente: Proyecto B →](etapa-b.md)
 
 **Etapa A · Aprender (bloques 01–03) · 12 horas orientativas, repartidas en unas 5 semanas**

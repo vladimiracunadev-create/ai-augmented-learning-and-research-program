@@ -1,5 +1,9 @@
 # 🏥 Práctica 2 · ¿Qué le pasó a las UCI en la pandemia?
 
+<!-- figura:inicio -->
+![Mapa de la página: Práctica 2 · ¿Qué le pasó a las UCI en la pandemia?](../assets/diagramas/paginas/practicas--02-camas-uci.svg)
+<!-- figura:fin -->
+
 [← Todas las prácticas](README.md) · Unas 2 horas y media · tasas, gráficos mentales y regresión lineal
 
 Antes conviene haber hecho [Visualización honesta](../curriculum/07-laboratorios/B07C05-visualizacion-honesta.md) y [Regresión lineal](../curriculum/31-estadistica-aplicada/B31C01-regresion-lineal.md).

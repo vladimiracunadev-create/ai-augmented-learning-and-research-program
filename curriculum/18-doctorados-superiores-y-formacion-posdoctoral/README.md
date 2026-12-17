@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 18, en orden](../../assets/diagramas/bloques/B18.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 17](../17-sistemas-y-grados-academicos-internacionales/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 19 →](../19-investigacion-cientifica-independiente/README.md)
 
 

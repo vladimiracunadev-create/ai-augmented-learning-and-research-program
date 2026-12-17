@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 17, en orden](../../assets/diagramas/bloques/B17.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 16](../16-validacion-del-programa/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 18 →](../18-doctorados-superiores-y-formacion-posdoctoral/README.md)
 
 

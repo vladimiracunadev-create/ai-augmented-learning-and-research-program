@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 21, en orden](../../assets/diagramas/bloques/B21.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 20](../20-tipologia-de-articulos-tesis-y-publicaciones/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · [Bloque 22 →](../22-identidad-reputacion-y-trayectoria-cientifica/README.md)
 
 

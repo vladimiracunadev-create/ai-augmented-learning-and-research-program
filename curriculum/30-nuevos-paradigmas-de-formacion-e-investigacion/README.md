@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Las clases del bloque 30, en orden](../../assets/diagramas/bloques/B30.svg)
+<!-- figura:fin -->
+
+
 [← Bloque 29](../29-etica-propiedad-intelectual-y-autoria-cientifica-con-ia/README.md) · [Índice general](../INDEX.md) · [README principal](../../README.md) · Fin de la ruta
 
 

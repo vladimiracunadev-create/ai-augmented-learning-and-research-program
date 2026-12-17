@@ -22,6 +22,11 @@
 ---
 <!-- cabecera:fin -->
 
+<!-- figura:inicio -->
+![Mapa de la página: Licencia del contenido pedagógico](assets/diagramas/paginas/license-content.svg)
+<!-- figura:fin -->
+
+
 [← README principal](README.md) · [MIT para el código](LICENSE) · [Datos](DATA_LICENSES.md) · [Terceros](THIRD_PARTY_NOTICES.md) · [Auditoría](LICENSING_AUDIT.md)
 
 Copyright © 2026 Vladimir Acuña
