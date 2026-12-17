@@ -19,6 +19,7 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-7c5cff?style=for-the-badge)](LICENSE-CONTENT.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
 
+[👋 Empieza aquí](docs/EMPIEZA-AQUI.md) ·
 [📋 Índice de clases](curriculum/INDEX.md) ·
 [🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) ·
 [🎓 Guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md) ·
@@ -41,6 +42,10 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 > **Esto es un programa de aprendizaje. No es un agente de IA, ni un chatbot, ni una aplicación.** Se estudia leyendo
 > las clases y haciendo los ejercicios. Para empezar no necesitas instalar nada, ni saber programar, ni tener una
 > cuenta en ningún servicio de IA: abre la [primera clase](curriculum/01-fundamentos-y-cognicion/B01C01-epistemologia-y-conocimiento.md).
+
+## 👋 ¿Primera vez aquí?
+
+No tienes que hacer los 41 bloques. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eliges la frase que más se parece a ti (estoy haciendo mi tesis, quiero publicar, quiero postular a una beca…) y te dice con qué clase partir.
 
 ## 🎯 Qué es esto
 
@@ -296,7 +301,7 @@ Copyright © 2026 **Vladimir Acuña**. Las primeras revisiones se publicaron baj
 
 **Hecho para quien quiere aprender a investigar en serio, empezando desde donde esté.**
 
-[⬆️ Empezar por la primera clase](curriculum/01-fundamentos-y-cognicion/B01C01-epistemologia-y-conocimiento.md) · [🧭 ¿No sabes por dónde entrar?](docs/RUTAS_DE_APRENDIZAJE.md)
+[⬆️ Empezar por la primera clase](curriculum/01-fundamentos-y-cognicion/B01C01-epistemologia-y-conocimiento.md) · [👋 ¿No sabes por dónde entrar?](docs/EMPIEZA-AQUI.md)
 
 <br>
 

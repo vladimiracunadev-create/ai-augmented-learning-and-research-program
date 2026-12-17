@@ -91,6 +91,8 @@ def navegacion(raiz: Path = ROOT) -> list:
             paginas.append({"✅ Autoevaluación": f"{carpeta}/AUTOEVALUACION.md"})
         curso.append({f"{numero:02d} · {titulo}": paginas})
     nav = [{"Inicio": "README.md"}, {"Curso": curso}]
+    if (raiz / "docs/EMPIEZA-AQUI.md").is_file():
+        nav.append({"Empieza aquí": "docs/EMPIEZA-AQUI.md"})
     for titulo, carpeta in [("El caso completo", "caso"), ("Proyectos", "proyectos")]:
         if (raiz / carpeta / "README.md").is_file():
             etapas = [f"{carpeta}/etapa-{x}.md" for x in "abcdef" if (raiz / carpeta / f"etapa-{x}.md").is_file()]
@@ -99,7 +101,7 @@ def navegacion(raiz: Path = ROOT) -> list:
     nav.append({"Glosario": "docs/GLOSARIO.md"})
     nav.append({"Documentación": ["docs/README.md"] + sorted(
         f"docs/{p.name}" for p in (raiz / "docs").glob("*.md")
-        if p.name not in {"README.md", "GLOSARIO.md", "REVISTAS-Y-WEBS.md"})})
+        if p.name not in {"README.md", "EMPIEZA-AQUI.md", "GLOSARIO.md", "REVISTAS-Y-WEBS.md"})})
     return nav
 
 

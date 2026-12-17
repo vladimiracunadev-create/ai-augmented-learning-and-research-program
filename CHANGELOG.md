@@ -23,6 +23,7 @@
 <!-- cabecera:fin -->
 
 ## 0.1.0 — Versión inicial (en construcción)
+- Página [Empieza aquí](docs/EMPIEZA-AQUI.md), con siete recorridos según la situación de quien llega, y revisión mensual automática de enlaces externos.
 - Bloques 39 a 41 (15 clases): métodos de otras disciplinas, sacar la investigación afuera y la vida de quien investiga.
 - Bloques 35 a 38 (22 clases): revisiones sistemáticas y metaanálisis, construir y validar instrumentos, herramientas de análisis y conseguir fondos y gestionar.
 - Bloques 31 a 34 (26 clases): estadística aplicada, investigación cualitativa a fondo, escribir en la academia e investigar con personas en Chile.

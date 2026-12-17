@@ -39,6 +39,12 @@ class SitioTest(unittest.TestCase):
                   if isinstance(p, dict) and "/B" in next(iter(p.values()))]
         self.assertEqual(len(clases), 195)
 
+    def test_navegacion_incluye_empieza_aqui_una_sola_vez(self):
+        nav = navegacion()
+        self.assertIn({"Empieza aquí": "docs/EMPIEZA-AQUI.md"}, nav)
+        documentacion = next(x["Documentación"] for x in nav if "Documentación" in x)
+        self.assertNotIn("docs/EMPIEZA-AQUI.md", documentacion)
+
 
 if __name__ == "__main__":
     unittest.main()

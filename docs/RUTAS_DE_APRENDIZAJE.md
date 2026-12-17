@@ -24,6 +24,8 @@
 
 [← README principal](../README.md) · [Índice de clases](../curriculum/INDEX.md) · [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md)
 
+¿Primera vez? [Empieza aquí](EMPIEZA-AQUI.md) es más corto: te dice con qué clase partir según tu situación.
+
 El orden numérico es la ruta completa. Estas rutas son recorridos parciales para objetivos concretos. Recorren bloques enteros; las horas de cada clase están en el [índice](../curriculum/INDEX.md).
 
 ## Elegir en un minuto
@@ -94,6 +96,9 @@ Según tu tesis, súmale: [35 · Revisiones sistemáticas](../curriculum/35-revi
 | apunta a un proyecto largo | [10 · Trayectorias avanzadas](../curriculum/10-trayectorias-avanzadas/README.md) |
 | será juzgado con indicadores | [25 · Métricas bibliométricas](../curriculum/25-metricas-bibliometricas-citas-e-indice-h/README.md) |
 | discute cómo funciona la ciencia | [26 · Metaciencia](../curriculum/26-metaciencia-y-transformacion-del-sistema-academico/README.md) |
+| se investiga de otra manera: archivo, derecho, diseño, ingeniería, salud | [39 · Métodos de otras disciplinas](../curriculum/39-metodos-de-otras-disciplinas/README.md) |
+| tiene que llegar a la prensa, a quien decide o al mercado | [40 · Sacar la investigación afuera](../curriculum/40-sacar-la-investigacion-afuera/README.md) |
+| te tiene con agotamiento, o ahora diriges a otras personas | [41 · La vida de quien investiga](../curriculum/41-la-vida-de-quien-investiga/README.md) |
 
 Ninguna ruta equivale a un grado ni a una acreditación.
 

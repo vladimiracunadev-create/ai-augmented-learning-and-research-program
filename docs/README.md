@@ -26,6 +26,7 @@
 
 ## Para estudiar
 - [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md)
+- [Empieza aquí](EMPIEZA-AQUI.md)
 - [Rutas de aprendizaje](RUTAS_DE_APRENDIZAJE.md)
 - [Glosario](GLOSARIO.md)
 - [Revistas y webs científicas](REVISTAS-Y-WEBS.md)
