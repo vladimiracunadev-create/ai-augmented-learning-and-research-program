@@ -3,10 +3,10 @@
 
 # 📋 Índice general de clases
 
-**AI-Augmented Learning and Research Program · 34 bloques · 158 clases · 584 horas**
+**AI-Augmented Learning and Research Program · 38 bloques · 180 clases · 672 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-158-7c5cff?style=flat-square)](INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-180-7c5cff?style=flat-square)](INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -24,7 +24,7 @@
 
 [← README principal](../README.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Glosario](../docs/GLOSARIO.md)
 
-**34 bloques · 158 clases · 584 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
+**38 bloques · 180 clases · 672 horas orientativas.** Cada bloque tiene entre 3 y 8 clases, según lo que pide el tema. Cada clase incluye diagrama, ejercicios graduados, fuentes de apoyo y solución orientativa.
 
 **Además de las clases:** una autoevaluación al final de cada bloque · [El caso completo](../caso/README.md) · [Proyectos de cierre por etapa](../proyectos/README.md)
 
@@ -66,6 +66,10 @@
 | [32 · Investigación cualitativa a fondo](32-investigacion-cualitativa/README.md) | 6 | 24 |
 | [33 · Escribir en la academia](33-escribir-en-la-academia/README.md) | 7 | 28 |
 | [34 · Investigar con personas en Chile](34-investigar-con-personas-en-chile/README.md) | 5 | 20 |
+| [35 · Revisiones sistemáticas y metaanálisis](35-revisiones-sistematicas-y-metaanalisis/README.md) | 5 | 20 |
+| [36 · Construir y validar instrumentos](36-construir-y-validar-instrumentos/README.md) | 4 | 16 |
+| [37 · Herramientas de análisis](37-herramientas-de-analisis/README.md) | 7 | 28 |
+| [38 · Conseguir fondos y gestionar](38-conseguir-fondos-y-gestionar/README.md) | 6 | 24 |
 
 ## 01 · Fundamentos y cognición
 
@@ -462,6 +466,56 @@
 | [B34C03 · Ley 20.120 e investigación en salud](34-investigar-con-personas-en-chile/B34C03-ley-20120-e-investigacion-en-salud.md) | Reconocer qué exigen la Ley 20.120, su reglamento y la Ley 20.584 a una investigación en salud y ubicar cada requisito en el diseño de una tesis | 4 | [Solución](../solutions/B34C03.md) · [Diagrama](../assets/diagramas/clases/B34C03.svg) |
 | [B34C04 · Investigar con menores y en colegios](34-investigar-con-personas-en-chile/B34C04-investigar-con-menores-y-en-colegios.md) | Diseñar un estudio con niños, niñas o adolescentes en un colegio chileno separando permisos, consentimientos, voluntad del propio menor y manejo de revelaciones | 4 | [Solución](../solutions/B34C04.md) · [Diagrama](../assets/diagramas/clases/B34C04.svg) |
 | [B34C05 · Investigar con pueblos indígenas](34-investigar-con-personas-en-chile/B34C05-investigar-con-pueblos-indigenas.md) | Diseñar una investigación con personas o comunidades indígenas distinguiendo qué es obligación legal, qué es consentimiento individual, qué es acuerdo colectivo y qué es buena práctica | 4 | [Solución](../solutions/B34C05.md) · [Diagrama](../assets/diagramas/clases/B34C05.svg) |
+
+## 35 · Revisiones sistemáticas y metaanálisis
+
+[Presentación del bloque](35-revisiones-sistematicas-y-metaanalisis/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B35C01 · Protocolo de una revisión sistemática](35-revisiones-sistematicas-y-metaanalisis/B35C01-protocolo-de-revision-sistematica.md) | Escribir, fechar y registrar o depositar el protocolo de una revisión sistemática antes de ver sus resultados | 4 | [Solución](../solutions/B35C01.md) · [Diagrama](../assets/diagramas/clases/B35C01.svg) |
+| [B35C02 · Buscar y cribar con PRISMA](35-revisiones-sistematicas-y-metaanalisis/B35C02-buscar-y-cribar-con-prisma.md) | Ejecutar una búsqueda exhaustiva y una selección por dos personas cuyos números cuadren y puedan reportarse según PRISMA 2020 | 4 | [Solución](../solutions/B35C02.md) · [Diagrama](../assets/diagramas/clases/B35C02.svg) |
+| [B35C03 · Extracción de datos y riesgo de sesgo](35-revisiones-sistematicas-y-metaanalisis/B35C03-extraccion-y-riesgo-de-sesgo.md) | Extraer los datos de los estudios incluidos con trazabilidad y juzgar el riesgo de sesgo de cada resultado con la herramienta que corresponde a su diseño | 4 | [Solución](../solutions/B35C03.md) · [Diagrama](../assets/diagramas/clases/B35C03.svg) |
+| [B35C04 · Combinar resultados: metaanálisis](35-revisiones-sistematicas-y-metaanalisis/B35C04-metaanalisis.md) | Calcular, comprobar e informar un metaanálisis de efectos fijos y aleatorios a partir de los datos extraídos de cada estudio | 4 | [Solución](../solutions/B35C04.md) · [Diagrama](../assets/diagramas/clases/B35C04.svg) |
+| [B35C05 · Certeza de la evidencia e informe de la revisión](35-revisiones-sistematicas-y-metaanalisis/B35C05-certeza-e-informe-de-la-revision.md) | Valorar con GRADE cuánto confiar en cada resultado de una revisión y redactar un informe completo según PRISMA 2020 | 4 | [Solución](../solutions/B35C05.md) · [Diagrama](../assets/diagramas/clases/B35C05.svg) |
+
+## 36 · Construir y validar instrumentos
+
+[Presentación del bloque](36-construir-y-validar-instrumentos/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B36C01 · Del constructo a los ítems](36-construir-y-validar-instrumentos/B36C01-del-constructo-a-los-items.md) | Pasar de un concepto abstracto a un conjunto de ítems trazable, revisado por jueces y listo para pilotar | 4 | [Solución](../solutions/B36C01.md) · [Diagrama](../assets/diagramas/clases/B36C01.svg) |
+| [B36C02 · Fiabilidad: alfa de Cronbach y omega](36-construir-y-validar-instrumentos/B36C02-fiabilidad-alfa-y-omega.md) | Calcular, elegir e informar alfa y omega sabiendo qué suponen y qué no pueden demostrar | 4 | [Solución](../solutions/B36C02.md) · [Diagrama](../assets/diagramas/clases/B36C02.svg) |
+| [B36C03 · Análisis factorial](36-construir-y-validar-instrumentos/B36C03-analisis-factorial.md) | Decidir cuántas dimensiones tiene una escala y leer e informar un análisis factorial exploratorio sin sobreinterpretarlo | 4 | [Solución](../solutions/B36C03.md) · [Diagrama](../assets/diagramas/clases/B36C03.svg) |
+| [B36C04 · Adaptar una escala a otro idioma o población](36-construir-y-validar-instrumentos/B36C04-adaptar-una-escala.md) | Planificar la adaptación de una escala con permisos, traducción documentada y evidencia de equivalencia antes de comparar puntajes | 4 | [Solución](../solutions/B36C04.md) · [Diagrama](../assets/diagramas/clases/B36C04.svg) |
+
+## 37 · Herramientas de análisis
+
+[Presentación del bloque](37-herramientas-de-analisis/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B37C01 · Python para analizar: pandas y Jupyter](37-herramientas-de-analisis/B37C01-pandas-y-jupyter.md) | Cargar, revisar, unir y resumir los datos de una tesis con pandas y entregar un cuaderno de Jupyter que otra persona pueda ejecutar de principio a fin | 4 | [Solución](../solutions/B37C01.md) · [Diagrama](../assets/diagramas/clases/B37C01.svg) |
+| [B37C02 · R para investigar](37-herramientas-de-analisis/B37C02-r-para-investigar.md) | Escribir en R un análisis corto, desde la carga hasta la comparación de dos grupos, y entregarlo de modo que otra persona pueda ejecutarlo y auditarlo | 4 | [Solución](../solutions/B37C02.md) · [Diagrama](../assets/diagramas/clases/B37C02.svg) |
+| [B37C03 · SQL para investigar](37-herramientas-de-analisis/B37C03-sql-para-investigar.md) | Construir con SQL la tabla de análisis de una tesis a partir de datos repartidos en varias tablas, sin duplicar personas ni perder a quienes no aparecen en alguna | 4 | [Solución](../solutions/B37C03.md) · [Diagrama](../assets/diagramas/clases/B37C03.svg) |
+| [B37C04 · Obtener datos: APIs y web scraping](37-herramientas-de-analisis/B37C04-apis-y-web-scraping.md) | Obtener datos públicos con una API o, si corresponde, con scraping, respetando reglas y límites del sitio y dejando una descarga completa, comprobada y documentada | 4 | [Solución](../solutions/B37C04.md) · [Diagrama](../assets/diagramas/clases/B37C04.svg) |
+| [B37C05 · Análisis de texto](37-herramientas-de-analisis/B37C05-analisis-de-texto.md) | Contar palabras y calcular tf-idf, y validar contra lectura humana lo que el conteo dice medir | 4 | [Solución](../solutions/B37C05.md) · [Diagrama](../assets/diagramas/clases/B37C05.svg) |
+| [B37C06 · Mapas y datos espaciales](37-herramientas-de-analisis/B37C06-mapas-y-datos-espaciales.md) | Producir y auditar un mapa temático con el sistema de coordenadas, la variable y la clasificación declarados | 4 | [Solución](../solutions/B37C06.md) · [Diagrama](../assets/diagramas/clases/B37C06.svg) |
+| [B37C07 · Informes reproducibles con Quarto](37-herramientas-de-analisis/B37C07-informes-reproducibles-con-quarto.md) | Escribir un informe cuyas cifras y tablas se calculan desde los datos cada vez que se genera, y comprobar que otra persona puede regenerarlo | 4 | [Solución](../solutions/B37C07.md) · [Diagrama](../assets/diagramas/clases/B37C07.svg) |
+
+## 38 · Conseguir fondos y gestionar
+
+[Presentación del bloque](38-conseguir-fondos-y-gestionar/README.md)
+
+| Clase | Al terminar podrás | Horas | Apoyo |
+|---|---|---:|---|
+| [B38C01 · Fondecyt y otros fondos de ANID](38-conseguir-fondos-y-gestionar/B38C01-fondecyt-y-fondos-anid.md) | Leer las bases de un concurso de ANID, decidir si puedes postular y en qué calidad, y convertir sus reglas en una lista de tareas verificable | 4 | [Solución](../solutions/B38C01.md) · [Diagrama](../assets/diagramas/clases/B38C01.svg) |
+| [B38C02 · Becas de posgrado](38-conseguir-fondos-y-gestionar/B38C02-becas-de-posgrado.md) | Comparar becas de posgrado leyendo sus bases, calculando qué piden antes, qué evalúan y a qué obligan después | 4 | [Solución](../solutions/B38C02.md) · [Diagrama](../assets/diagramas/clases/B38C02.svg) |
+| [B38C03 · Carta de motivación y cartas de recomendación](38-conseguir-fondos-y-gestionar/B38C03-carta-de-motivacion-y-recomendaciones.md) | Escribir una carta de motivación sostenida por hechos comprobables y pedir cartas de recomendación de modo que quien las firme pueda decir algo concreto de ti | 4 | [Solución](../solutions/B38C03.md) · [Diagrama](../assets/diagramas/clases/B38C03.svg) |
+| [B38C04 · CV académico](38-conseguir-fondos-y-gestionar/B38C04-cv-academico.md) | Escribir un CV académico veraz, verificable y adaptado a una convocatoria, que diga qué hiciste tú y permita comprobarlo | 4 | [Solución](../solutions/B38C04.md) · [Diagrama](../assets/diagramas/clases/B38C04.svg) |
+| [B38C05 · El presupuesto de un proyecto](38-conseguir-fondos-y-gestionar/B38C05-presupuesto-de-un-proyecto.md) | Construir el presupuesto de un proyecto de investigación con cada línea calculada y justificada, los costos ocultos a la vista y un plan de qué recortar | 4 | [Solución](../solutions/B38C05.md) · [Diagrama](../assets/diagramas/clases/B38C05.svg) |
+| [B38C06 · Cronograma y gestión del proyecto](38-conseguir-fondos-y-gestionar/B38C06-cronograma-y-gestion-del-proyecto.md) | Construir un cronograma con dependencias, calcular su ruta crítica y sus holguras y decidir de antemano qué hacer y qué recortar si algo se atrasa | 4 | [Solución](../solutions/B38C06.md) · [Diagrama](../assets/diagramas/clases/B38C06.svg) |
 
 <!-- pie:inicio -->
 ---

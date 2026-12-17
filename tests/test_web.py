@@ -37,7 +37,7 @@ class SitioTest(unittest.TestCase):
         curso = navegacion()[1]["Curso"]
         clases = [p for b in curso[1:] for paginas in b.values() for p in paginas
                   if isinstance(p, dict) and "/B" in next(iter(p.values()))]
-        self.assertEqual(len(clases), 158)
+        self.assertEqual(len(clases), 180)
 
 
 if __name__ == "__main__":

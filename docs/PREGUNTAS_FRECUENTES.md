@@ -3,10 +3,10 @@
 
 # ❓ Preguntas frecuentes
 
-**AI-Augmented Learning and Research Program · 34 bloques · 158 clases · 584 horas**
+**AI-Augmented Learning and Research Program · 38 bloques · 180 clases · 672 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-158-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-180-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -25,7 +25,7 @@
 [← README principal](../README.md) · [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md)
 
 ### ¿Esto es un agente de IA?
-No. Es un programa de aprendizaje: 158 clases que se leen y se practican. La IA es uno de los temas que se estudian y, si quieres, una ayuda para estudiar. El repositorio no trae ningún modelo ni ejecuta agentes.
+No. Es un programa de aprendizaje: 180 clases que se leen y se practican. La IA es uno de los temas que se estudian y, si quieres, una ayuda para estudiar. El repositorio no trae ningún modelo ni ejecuta agentes.
 
 ### ¿Necesito saber programar o usar IA?
 Para empezar, no. Algunas clases de datos y de reproducibilidad traen código en Python; las puedes leer igual y volver a ejecutarlas cuando sepas.

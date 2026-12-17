@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 5 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B34C04 · Investigar con menores y en colegios](B34C04-investigar-con-menores-y-en-colegios.md) | [Bloque 34](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B34C04 · Investigar con menores y en colegios](B34C04-investigar-con-menores-y-en-colegios.md) | [Bloque 34](README.md) · [Índice](../INDEX.md) | [B35C01 · Protocolo de una revisión sistemática →](../35-revisiones-sistematicas-y-metaanalisis/B35C01-protocolo-de-revision-sistematica.md) |
 <!-- /nav -->
 
 [← Bloque](README.md) · [Índice general](../INDEX.md) · [Guía del estudiante](../../docs/GUIA_DEL_ESTUDIANTE.md)
@@ -188,5 +188,5 @@ Fecha, tiempo efectivo, asistencia empleada, evidencia, resultado autónomo, cor
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Clase 5 de 5 del bloque | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← B34C04 · Investigar con menores y en colegios](B34C04-investigar-con-menores-y-en-colegios.md) | [Bloque 34](README.md) · [Índice](../INDEX.md) | Fin del programa |
+| [← B34C04 · Investigar con menores y en colegios](B34C04-investigar-con-menores-y-en-colegios.md) | [Bloque 34](README.md) · [Índice](../INDEX.md) | [B35C01 · Protocolo de una revisión sistemática →](../35-revisiones-sistematicas-y-metaanalisis/B35C01-protocolo-de-revision-sistematica.md) |
 <!-- /nav -->

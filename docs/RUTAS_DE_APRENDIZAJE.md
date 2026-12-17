@@ -3,10 +3,10 @@
 
 # 🧭 Rutas de aprendizaje
 
-**AI-Augmented Learning and Research Program · 34 bloques · 158 clases · 584 horas**
+**AI-Augmented Learning and Research Program · 38 bloques · 180 clases · 672 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-158-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-180-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -83,6 +83,8 @@ Para quien tiene una tesis de pregrado, magíster o doctorado por delante. Recor
 3. **Antes de recolectar datos con personas:** [34 · Investigar con personas en Chile](../curriculum/34-investigar-con-personas-en-chile/README.md).
 4. **Para analizar:** [07 · Laboratorios](../curriculum/07-laboratorios/README.md) y después [31 · Estadística aplicada](../curriculum/31-estadistica-aplicada/README.md) o [32 · Investigación cualitativa a fondo](../curriculum/32-investigacion-cualitativa/README.md).
 5. **Para escribir y defender:** el resto del [33 · Escribir en la academia](../curriculum/33-escribir-en-la-academia/README.md) y [B08C02](../curriculum/08-evaluacion/B08C02-defensa-oral-y-revision.md).
+
+Según tu tesis, súmale: [35 · Revisiones sistemáticas](../curriculum/35-revisiones-sistematicas-y-metaanalisis/README.md) si tu trabajo es reunir evidencia, [36 · Construir y validar instrumentos](../curriculum/36-construir-y-validar-instrumentos/README.md) si vas a usar una escala, [37 · Herramientas de análisis](../curriculum/37-herramientas-de-analisis/README.md) para el software y [38 · Conseguir fondos y gestionar](../curriculum/38-conseguir-fondos-y-gestionar/README.md) si vas a postular o necesitas planificar.
 
 ## Bloques que conviene añadir según el caso
 

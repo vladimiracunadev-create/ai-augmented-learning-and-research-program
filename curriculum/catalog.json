@@ -1420,5 +1420,203 @@
     "hours": 4,
     "objective": "Diseñar una investigación con personas o comunidades indígenas distinguiendo qué es obligación legal, qué es consentimiento individual, qué es acuerdo colectivo y qué es buena práctica",
     "path": "curriculum/34-investigar-con-personas-en-chile/B34C05-investigar-con-pueblos-indigenas.md"
+  },
+  {
+    "id": "B35C01",
+    "block": 35,
+    "block_title": "Revisiones sistemáticas y metaanálisis",
+    "title": "Protocolo de una revisión sistemática",
+    "hours": 4,
+    "objective": "Escribir, fechar y registrar o depositar el protocolo de una revisión sistemática antes de ver sus resultados",
+    "path": "curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C01-protocolo-de-revision-sistematica.md"
+  },
+  {
+    "id": "B35C02",
+    "block": 35,
+    "block_title": "Revisiones sistemáticas y metaanálisis",
+    "title": "Buscar y cribar con PRISMA",
+    "hours": 4,
+    "objective": "Ejecutar una búsqueda exhaustiva y una selección por dos personas cuyos números cuadren y puedan reportarse según PRISMA 2020",
+    "path": "curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C02-buscar-y-cribar-con-prisma.md"
+  },
+  {
+    "id": "B35C03",
+    "block": 35,
+    "block_title": "Revisiones sistemáticas y metaanálisis",
+    "title": "Extracción de datos y riesgo de sesgo",
+    "hours": 4,
+    "objective": "Extraer los datos de los estudios incluidos con trazabilidad y juzgar el riesgo de sesgo de cada resultado con la herramienta que corresponde a su diseño",
+    "path": "curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C03-extraccion-y-riesgo-de-sesgo.md"
+  },
+  {
+    "id": "B35C04",
+    "block": 35,
+    "block_title": "Revisiones sistemáticas y metaanálisis",
+    "title": "Combinar resultados: metaanálisis",
+    "hours": 4,
+    "objective": "Calcular, comprobar e informar un metaanálisis de efectos fijos y aleatorios a partir de los datos extraídos de cada estudio",
+    "path": "curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C04-metaanalisis.md"
+  },
+  {
+    "id": "B35C05",
+    "block": 35,
+    "block_title": "Revisiones sistemáticas y metaanálisis",
+    "title": "Certeza de la evidencia e informe de la revisión",
+    "hours": 4,
+    "objective": "Valorar con GRADE cuánto confiar en cada resultado de una revisión y redactar un informe completo según PRISMA 2020",
+    "path": "curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C05-certeza-e-informe-de-la-revision.md"
+  },
+  {
+    "id": "B36C01",
+    "block": 36,
+    "block_title": "Construir y validar instrumentos",
+    "title": "Del constructo a los ítems",
+    "hours": 4,
+    "objective": "Pasar de un concepto abstracto a un conjunto de ítems trazable, revisado por jueces y listo para pilotar",
+    "path": "curriculum/36-construir-y-validar-instrumentos/B36C01-del-constructo-a-los-items.md"
+  },
+  {
+    "id": "B36C02",
+    "block": 36,
+    "block_title": "Construir y validar instrumentos",
+    "title": "Fiabilidad: alfa de Cronbach y omega",
+    "hours": 4,
+    "objective": "Calcular, elegir e informar alfa y omega sabiendo qué suponen y qué no pueden demostrar",
+    "path": "curriculum/36-construir-y-validar-instrumentos/B36C02-fiabilidad-alfa-y-omega.md"
+  },
+  {
+    "id": "B36C03",
+    "block": 36,
+    "block_title": "Construir y validar instrumentos",
+    "title": "Análisis factorial",
+    "hours": 4,
+    "objective": "Decidir cuántas dimensiones tiene una escala y leer e informar un análisis factorial exploratorio sin sobreinterpretarlo",
+    "path": "curriculum/36-construir-y-validar-instrumentos/B36C03-analisis-factorial.md"
+  },
+  {
+    "id": "B36C04",
+    "block": 36,
+    "block_title": "Construir y validar instrumentos",
+    "title": "Adaptar una escala a otro idioma o población",
+    "hours": 4,
+    "objective": "Planificar la adaptación de una escala con permisos, traducción documentada y evidencia de equivalencia antes de comparar puntajes",
+    "path": "curriculum/36-construir-y-validar-instrumentos/B36C04-adaptar-una-escala.md"
+  },
+  {
+    "id": "B37C01",
+    "block": 37,
+    "block_title": "Herramientas de análisis",
+    "title": "Python para analizar: pandas y Jupyter",
+    "hours": 4,
+    "objective": "Cargar, revisar, unir y resumir los datos de una tesis con pandas y entregar un cuaderno de Jupyter que otra persona pueda ejecutar de principio a fin",
+    "path": "curriculum/37-herramientas-de-analisis/B37C01-pandas-y-jupyter.md"
+  },
+  {
+    "id": "B37C02",
+    "block": 37,
+    "block_title": "Herramientas de análisis",
+    "title": "R para investigar",
+    "hours": 4,
+    "objective": "Escribir en R un análisis corto, desde la carga hasta la comparación de dos grupos, y entregarlo de modo que otra persona pueda ejecutarlo y auditarlo",
+    "path": "curriculum/37-herramientas-de-analisis/B37C02-r-para-investigar.md"
+  },
+  {
+    "id": "B37C03",
+    "block": 37,
+    "block_title": "Herramientas de análisis",
+    "title": "SQL para investigar",
+    "hours": 4,
+    "objective": "Construir con SQL la tabla de análisis de una tesis a partir de datos repartidos en varias tablas, sin duplicar personas ni perder a quienes no aparecen en alguna",
+    "path": "curriculum/37-herramientas-de-analisis/B37C03-sql-para-investigar.md"
+  },
+  {
+    "id": "B37C04",
+    "block": 37,
+    "block_title": "Herramientas de análisis",
+    "title": "Obtener datos: APIs y web scraping",
+    "hours": 4,
+    "objective": "Obtener datos públicos con una API o, si corresponde, con scraping, respetando reglas y límites del sitio y dejando una descarga completa, comprobada y documentada",
+    "path": "curriculum/37-herramientas-de-analisis/B37C04-apis-y-web-scraping.md"
+  },
+  {
+    "id": "B37C05",
+    "block": 37,
+    "block_title": "Herramientas de análisis",
+    "title": "Análisis de texto",
+    "hours": 4,
+    "objective": "Contar palabras y calcular tf-idf, y validar contra lectura humana lo que el conteo dice medir",
+    "path": "curriculum/37-herramientas-de-analisis/B37C05-analisis-de-texto.md"
+  },
+  {
+    "id": "B37C06",
+    "block": 37,
+    "block_title": "Herramientas de análisis",
+    "title": "Mapas y datos espaciales",
+    "hours": 4,
+    "objective": "Producir y auditar un mapa temático con el sistema de coordenadas, la variable y la clasificación declarados",
+    "path": "curriculum/37-herramientas-de-analisis/B37C06-mapas-y-datos-espaciales.md"
+  },
+  {
+    "id": "B37C07",
+    "block": 37,
+    "block_title": "Herramientas de análisis",
+    "title": "Informes reproducibles con Quarto",
+    "hours": 4,
+    "objective": "Escribir un informe cuyas cifras y tablas se calculan desde los datos cada vez que se genera, y comprobar que otra persona puede regenerarlo",
+    "path": "curriculum/37-herramientas-de-analisis/B37C07-informes-reproducibles-con-quarto.md"
+  },
+  {
+    "id": "B38C01",
+    "block": 38,
+    "block_title": "Conseguir fondos y gestionar",
+    "title": "Fondecyt y otros fondos de ANID",
+    "hours": 4,
+    "objective": "Leer las bases de un concurso de ANID, decidir si puedes postular y en qué calidad, y convertir sus reglas en una lista de tareas verificable",
+    "path": "curriculum/38-conseguir-fondos-y-gestionar/B38C01-fondecyt-y-fondos-anid.md"
+  },
+  {
+    "id": "B38C02",
+    "block": 38,
+    "block_title": "Conseguir fondos y gestionar",
+    "title": "Becas de posgrado",
+    "hours": 4,
+    "objective": "Comparar becas de posgrado leyendo sus bases, calculando qué piden antes, qué evalúan y a qué obligan después",
+    "path": "curriculum/38-conseguir-fondos-y-gestionar/B38C02-becas-de-posgrado.md"
+  },
+  {
+    "id": "B38C03",
+    "block": 38,
+    "block_title": "Conseguir fondos y gestionar",
+    "title": "Carta de motivación y cartas de recomendación",
+    "hours": 4,
+    "objective": "Escribir una carta de motivación sostenida por hechos comprobables y pedir cartas de recomendación de modo que quien las firme pueda decir algo concreto de ti",
+    "path": "curriculum/38-conseguir-fondos-y-gestionar/B38C03-carta-de-motivacion-y-recomendaciones.md"
+  },
+  {
+    "id": "B38C04",
+    "block": 38,
+    "block_title": "Conseguir fondos y gestionar",
+    "title": "CV académico",
+    "hours": 4,
+    "objective": "Escribir un CV académico veraz, verificable y adaptado a una convocatoria, que diga qué hiciste tú y permita comprobarlo",
+    "path": "curriculum/38-conseguir-fondos-y-gestionar/B38C04-cv-academico.md"
+  },
+  {
+    "id": "B38C05",
+    "block": 38,
+    "block_title": "Conseguir fondos y gestionar",
+    "title": "El presupuesto de un proyecto",
+    "hours": 4,
+    "objective": "Construir el presupuesto de un proyecto de investigación con cada línea calculada y justificada, los costos ocultos a la vista y un plan de qué recortar",
+    "path": "curriculum/38-conseguir-fondos-y-gestionar/B38C05-presupuesto-de-un-proyecto.md"
+  },
+  {
+    "id": "B38C06",
+    "block": 38,
+    "block_title": "Conseguir fondos y gestionar",
+    "title": "Cronograma y gestión del proyecto",
+    "hours": 4,
+    "objective": "Construir un cronograma con dependencias, calcular su ruta crítica y sus holguras y decidir de antemano qué hacer y qué recortar si algo se atrasa",
+    "path": "curriculum/38-conseguir-fondos-y-gestionar/B38C06-cronograma-y-gestion-del-proyecto.md"
   }
 ]

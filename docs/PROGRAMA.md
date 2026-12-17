@@ -3,10 +3,10 @@
 
 # 📋 Programa académico — versión inicial 0.1.0
 
-**AI-Augmented Learning and Research Program · 34 bloques · 158 clases · 584 horas**
+**AI-Augmented Learning and Research Program · 38 bloques · 180 clases · 672 horas**
 
 [![Versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../CHANGELOG.md)
-[![Clases](https://img.shields.io/badge/clases-158-7c5cff?style=flat-square)](../curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-180-7c5cff?style=flat-square)](../curriculum/INDEX.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
@@ -22,7 +22,7 @@
 ---
 <!-- cabecera:fin -->
 
-34 bloques, 158 clases, 584 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
+38 bloques, 180 clases, 672 horas orientativas de estudio y prácticas iniciales. El proyecto integrador y la investigación real pueden requerir tiempo adicional. Esta es una ruta transversal, no un título, una acreditación ni la totalidad de una formación doctoral.
 
 Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluación, integración y validación. Bloques 17–30: sistemas de grados internacionales, investigación independiente, producción científica, publicaciones, trayectoria, agentes, ética y prospectiva.
 
@@ -285,6 +285,40 @@ Bloques 1–16: fundamentos, competencias, investigación, laboratorios, evaluac
 - [B34C03 — Ley 20.120 e investigación en salud](../curriculum/34-investigar-con-personas-en-chile/B34C03-ley-20120-e-investigacion-en-salud.md): Reconocer qué exigen la Ley 20.120, su reglamento y la Ley 20.584 a una investigación en salud y ubicar cada requisito en el diseño de una tesis.
 - [B34C04 — Investigar con menores y en colegios](../curriculum/34-investigar-con-personas-en-chile/B34C04-investigar-con-menores-y-en-colegios.md): Diseñar un estudio con niños, niñas o adolescentes en un colegio chileno separando permisos, consentimientos, voluntad del propio menor y manejo de revelaciones.
 - [B34C05 — Investigar con pueblos indígenas](../curriculum/34-investigar-con-personas-en-chile/B34C05-investigar-con-pueblos-indigenas.md): Diseñar una investigación con personas o comunidades indígenas distinguiendo qué es obligación legal, qué es consentimiento individual, qué es acuerdo colectivo y qué es buena práctica.
+
+## 35. Revisiones sistemáticas y metaanálisis
+
+- [B35C01 — Protocolo de una revisión sistemática](../curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C01-protocolo-de-revision-sistematica.md): Escribir, fechar y registrar o depositar el protocolo de una revisión sistemática antes de ver sus resultados.
+- [B35C02 — Buscar y cribar con PRISMA](../curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C02-buscar-y-cribar-con-prisma.md): Ejecutar una búsqueda exhaustiva y una selección por dos personas cuyos números cuadren y puedan reportarse según PRISMA 2020.
+- [B35C03 — Extracción de datos y riesgo de sesgo](../curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C03-extraccion-y-riesgo-de-sesgo.md): Extraer los datos de los estudios incluidos con trazabilidad y juzgar el riesgo de sesgo de cada resultado con la herramienta que corresponde a su diseño.
+- [B35C04 — Combinar resultados: metaanálisis](../curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C04-metaanalisis.md): Calcular, comprobar e informar un metaanálisis de efectos fijos y aleatorios a partir de los datos extraídos de cada estudio.
+- [B35C05 — Certeza de la evidencia e informe de la revisión](../curriculum/35-revisiones-sistematicas-y-metaanalisis/B35C05-certeza-e-informe-de-la-revision.md): Valorar con GRADE cuánto confiar en cada resultado de una revisión y redactar un informe completo según PRISMA 2020.
+
+## 36. Construir y validar instrumentos
+
+- [B36C01 — Del constructo a los ítems](../curriculum/36-construir-y-validar-instrumentos/B36C01-del-constructo-a-los-items.md): Pasar de un concepto abstracto a un conjunto de ítems trazable, revisado por jueces y listo para pilotar.
+- [B36C02 — Fiabilidad: alfa de Cronbach y omega](../curriculum/36-construir-y-validar-instrumentos/B36C02-fiabilidad-alfa-y-omega.md): Calcular, elegir e informar alfa y omega sabiendo qué suponen y qué no pueden demostrar.
+- [B36C03 — Análisis factorial](../curriculum/36-construir-y-validar-instrumentos/B36C03-analisis-factorial.md): Decidir cuántas dimensiones tiene una escala y leer e informar un análisis factorial exploratorio sin sobreinterpretarlo.
+- [B36C04 — Adaptar una escala a otro idioma o población](../curriculum/36-construir-y-validar-instrumentos/B36C04-adaptar-una-escala.md): Planificar la adaptación de una escala con permisos, traducción documentada y evidencia de equivalencia antes de comparar puntajes.
+
+## 37. Herramientas de análisis
+
+- [B37C01 — Python para analizar: pandas y Jupyter](../curriculum/37-herramientas-de-analisis/B37C01-pandas-y-jupyter.md): Cargar, revisar, unir y resumir los datos de una tesis con pandas y entregar un cuaderno de Jupyter que otra persona pueda ejecutar de principio a fin.
+- [B37C02 — R para investigar](../curriculum/37-herramientas-de-analisis/B37C02-r-para-investigar.md): Escribir en R un análisis corto, desde la carga hasta la comparación de dos grupos, y entregarlo de modo que otra persona pueda ejecutarlo y auditarlo.
+- [B37C03 — SQL para investigar](../curriculum/37-herramientas-de-analisis/B37C03-sql-para-investigar.md): Construir con SQL la tabla de análisis de una tesis a partir de datos repartidos en varias tablas, sin duplicar personas ni perder a quienes no aparecen en alguna.
+- [B37C04 — Obtener datos: APIs y web scraping](../curriculum/37-herramientas-de-analisis/B37C04-apis-y-web-scraping.md): Obtener datos públicos con una API o, si corresponde, con scraping, respetando reglas y límites del sitio y dejando una descarga completa, comprobada y documentada.
+- [B37C05 — Análisis de texto](../curriculum/37-herramientas-de-analisis/B37C05-analisis-de-texto.md): Contar palabras y calcular tf-idf, y validar contra lectura humana lo que el conteo dice medir.
+- [B37C06 — Mapas y datos espaciales](../curriculum/37-herramientas-de-analisis/B37C06-mapas-y-datos-espaciales.md): Producir y auditar un mapa temático con el sistema de coordenadas, la variable y la clasificación declarados.
+- [B37C07 — Informes reproducibles con Quarto](../curriculum/37-herramientas-de-analisis/B37C07-informes-reproducibles-con-quarto.md): Escribir un informe cuyas cifras y tablas se calculan desde los datos cada vez que se genera, y comprobar que otra persona puede regenerarlo.
+
+## 38. Conseguir fondos y gestionar
+
+- [B38C01 — Fondecyt y otros fondos de ANID](../curriculum/38-conseguir-fondos-y-gestionar/B38C01-fondecyt-y-fondos-anid.md): Leer las bases de un concurso de ANID, decidir si puedes postular y en qué calidad, y convertir sus reglas en una lista de tareas verificable.
+- [B38C02 — Becas de posgrado](../curriculum/38-conseguir-fondos-y-gestionar/B38C02-becas-de-posgrado.md): Comparar becas de posgrado leyendo sus bases, calculando qué piden antes, qué evalúan y a qué obligan después.
+- [B38C03 — Carta de motivación y cartas de recomendación](../curriculum/38-conseguir-fondos-y-gestionar/B38C03-carta-de-motivacion-y-recomendaciones.md): Escribir una carta de motivación sostenida por hechos comprobables y pedir cartas de recomendación de modo que quien las firme pueda decir algo concreto de ti.
+- [B38C04 — CV académico](../curriculum/38-conseguir-fondos-y-gestionar/B38C04-cv-academico.md): Escribir un CV académico veraz, verificable y adaptado a una convocatoria, que diga qué hiciste tú y permita comprobarlo.
+- [B38C05 — El presupuesto de un proyecto](../curriculum/38-conseguir-fondos-y-gestionar/B38C05-presupuesto-de-un-proyecto.md): Construir el presupuesto de un proyecto de investigación con cada línea calculada y justificada, los costos ocultos a la vista y un plan de qué recortar.
+- [B38C06 — Cronograma y gestión del proyecto](../curriculum/38-conseguir-fondos-y-gestionar/B38C06-cronograma-y-gestion-del-proyecto.md): Construir un cronograma con dependencias, calcular su ruta crítica y sus holguras y decidir de antemano qué hacer y qué recortar si algo se atrasa.
 
 <!-- pie:inicio -->
 ---
