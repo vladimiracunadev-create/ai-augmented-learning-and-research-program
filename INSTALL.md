@@ -26,6 +26,10 @@
 
 Para leer el programa no necesitas instalar nada: empieza en el [índice de clases](curriculum/INDEX.md). Para la CLI, los laboratorios y las pruebas necesitas Python 3.11 o superior. [uv](https://docs.astral.sh/uv/) es opcional y recomendado. No hay dependencias externas en tiempo de ejecución.
 
+## Si prefieres no usar Git
+
+Para estudiar no necesitas clonar el repositorio: en la [página de descargas](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/releases/latest) hay un PDF y versiones para Windows, macOS, Linux, Debian y Android, con la instalación explicada paso a paso. Esta página es para quien quiere el código y la herramienta de terminal.
+
 ## Obtener el repositorio
 
 ```bash

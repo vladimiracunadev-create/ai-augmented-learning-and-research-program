@@ -27,7 +27,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program"
 MERMAID = "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"
-EXCLUIR = ("dist/", "node_modules/", ".claude/")
+EXCLUIR = ("dist/", "node_modules/", ".claude/", "empaquetado/")
 
 CSS = """
 @page { size: A4; margin: 16mm 15mm 18mm 15mm; }

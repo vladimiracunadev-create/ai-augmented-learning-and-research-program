@@ -31,6 +31,7 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 [📊 Prácticas con datos reales](practicas/README.md) ·
 [📝 Plantillas para llenar](templates/para-llenar/README.md) ·
 [🔎 Sitio web](https://vladimiracunadev-create.github.io/ai-augmented-learning-and-research-program/) ·
+[📥 Descargar](#-descargar-y-usar-sin-conexión) ·
 [📚 Fuentes](docs/FUENTES.md) ·
 [❓ Preguntas frecuentes](docs/PREGUNTAS_FRECUENTES.md) ·
 [🗺️ Roadmap](docs/ROADMAP.md) ·
@@ -40,7 +41,6 @@ La inteligencia artificial se usa como herramienta de apoyo, y también se estud
 
 ---
 
-> 📦 **RELEASE 0.1.0 — por crear.** Todavía no existe ni etiqueta ni release. Cuando la persona responsable del proyecto lo decida, se creará el RELEASE 0.1.0 con **todos los contenidos** (clases, soluciones, documentación, prácticas, plantillas, el PDF completo y el sitio en HTML), en las versiones para las plataformas que ella resuelva.
 
 > [!IMPORTANT]
 > **Esto es un programa de aprendizaje. No es un agente de IA, ni un chatbot, ni una aplicación.** Se estudia leyendo
@@ -251,6 +251,18 @@ páginas oficiales. La redacción del programa es original. Algunas de las obras
 - 📐 **[Metodología](docs/METODOLOGIA.md)**: por qué las clases están construidas así.
 - 📋 **[Programa académico](docs/PROGRAMA.md)**: objetivo de cada clase, para armar un sílabo.
 
+## 📥 Descargar y usar sin conexión
+
+Todo el programa está disponible en un solo **[PDF](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/releases/latest/download/aprender-a-investigar.pdf)** y en versiones para estudiar sin internet. Elige la tuya en la [página de descargas](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/releases/latest), que explica la instalación paso a paso:
+
+| Sistema | Versiones |
+|---|---|
+| 🪟 Windows | instalador y portable |
+| 🍎 macOS | disco `.dmg` y portable |
+| 🐧 Linux | paquete `.deb` (Debian, Ubuntu y derivados) y portable `.tar.gz` |
+| 🤖 Android | aplicación `.apk` |
+| 🌐 Cualquiera | [sitio web](https://vladimiracunadev-create.github.io/ai-augmented-learning-and-research-program/), sitio sin conexión (`.zip`) y clases en Markdown |
+
 ## 💻 Herramientas opcionales
 
 El repositorio trae un programa pequeño de terminal para buscar en las clases, calcular en cuántas semanas harías el
@@ -260,7 +272,7 @@ curso y correr los laboratorios. **No hace falta para estudiar.** Requiere Pytho
 python3 run.py plan --hours 6
 ```
 
-Instalación y resto de comandos en [INSTALL.md](INSTALL.md). Las pruebas corren en cada push ([test.yml](.github/workflows/test.yml)).
+Instalación y resto de comandos en [INSTALL.md](INSTALL.md).
 
 ## 🎯 Qué es y qué no es este programa
 

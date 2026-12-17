@@ -39,12 +39,6 @@ Qué tiene hoy el programa y qué le falta para dar por terminada su primera ver
 
 Nada de esta lista se presenta como hecho hasta que exista y se pueda comprobar.
 
-## 📦 Release pendiente
-
-> 📦 **RELEASE 0.1.0 — por crear.** Todavía no existe ni etiqueta ni release. Cuando la persona responsable del proyecto lo decida, se creará el RELEASE 0.1.0 con **todos los contenidos** (clases, soluciones, documentación, prácticas, plantillas, el PDF completo y el sitio en HTML), en las versiones para las plataformas que ella resuelva. Hasta entonces el programa se mantiene en 0.1.0, en construcción.
-
-El PDF con todos los contenidos se genera con `scripts/crear_pdf.py` (ver [ARQUITECTURA](ARQUITECTURA.md)) y se adjuntará al release; no se versiona en el repositorio.
-
 ## 🛤️ El camino dentro de 0.1.0
 
 ```mermaid

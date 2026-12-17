@@ -24,7 +24,7 @@ from xml.sax.saxutils import escape
 RAIZ = Path(__file__).resolve().parents[1]
 EXCLUIDOS = {"AGENTS.md", "PROMPT-MAESTRO.md"}
 # Lo que `paper-init` y las plantillas copian a los textos de otras personas no lleva imagen.
-EXCLUIR_PREFIJOS = ("templates/publication/markdown/", "templates/publication/latex/")
+EXCLUIR_PREFIJOS = ("templates/publication/markdown/", "templates/publication/latex/", "empaquetado/")
 EXCLUIR_PLANTILLAS = {f"templates/{n}.md" for n in (
     "AI-DISCLOSURE", "CONTRIBUTOR-ROLES", "DEFENSE", "EVIDENCE", "LEARNING-LOG", "LITERATURE",
     "MANUSCRIPT", "PEER-RESPONSE", "PROTOCOL", "VENUE-CHECKLIST")}

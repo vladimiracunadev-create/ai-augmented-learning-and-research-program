@@ -1,9 +1,11 @@
 """Prepara el sitio web del programa a partir de los mismos .md del repositorio.
 
-Uso: python web/preparar.py   -> deja dist/sitio/ con docs/ y mkdocs.yml
+Uso: python web/preparar.py                -> deja dist/sitio/ con docs/ y mkdocs.yml
+     python web/preparar.py --sin-conexion -> igual, pero el sitio se puede abrir desde una carpeta, sin servidor ni internet
 Solo usa la biblioteca estándar. MkDocs se ejecuta después (ver web/README.md).
 """
 import json
+import sys
 import posixpath
 import re
 import shutil
@@ -169,6 +171,7 @@ nav: {nav}
 
 
 def main() -> None:
+    sin_conexion = "--sin-conexion" in sys.argv
     if OUT.exists():
         shutil.rmtree(OUT)
     docs = OUT / "docs"
@@ -185,8 +188,10 @@ def main() -> None:
         else:
             shutil.copy2(p, destino)
     shutil.copy2(ROOT / "web" / "buscador.js", docs / "assets" / "buscador.js")
-    (OUT / "mkdocs.yml").write_text(
-        CONFIG.format(site=SITE, repo=REPO, nav=json.dumps(navegacion(), ensure_ascii=False)), encoding="utf-8")
+    config = CONFIG.format(site=SITE, repo=REPO, nav=json.dumps(navegacion(), ensure_ascii=False))
+    if sin_conexion:
+        config = config.replace("site_url: " + SITE, "site_url: \"\"\nuse_directory_urls: false").replace("  - search:\n      lang: es\n", "  - search:\n      lang: es\n  - offline\n")
+    (OUT / "mkdocs.yml").write_text(config, encoding="utf-8")
     print(f"{len(fuentes)} archivos preparados en {OUT}")
 
 

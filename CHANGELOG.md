@@ -28,7 +28,7 @@
 
 
 ## 0.1.0 — Versión inicial (en construcción)
-- **RELEASE 0.1.0 por crear** (no existe aún): se publicará con todos los contenidos y el PDF completo, en las versiones para las plataformas que resuelva la persona responsable.
+- Release 0.1.0 con el PDF completo y las versiones para Windows (instalador y portable), macOS, Linux (.deb y portable), Android y sitio sin conexión; ver [descargas](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program/releases/latest).
 - Figura SVG en cada página .md (generador `scripts/generar_figuras.py` y prueba), PDF completo con `scripts/crear_pdf.py` y glosario ampliado con los términos de los bloques 42 a 44.
 - Bloque 42 (5 clases): construir una carrera, con los caminos posibles, postular a un cargo, mentores y redes, elegir dónde ir y el dinero de una vida de investigación.
 - Bloque 43 (5 clases): cómo se reparte el reconocimiento, con el efecto Mateo, la suerte y el azar, los premios (incluidas las reglas del Nobel, leídas en su fuente oficial), los sesgos y un plan honesto a cinco años.
